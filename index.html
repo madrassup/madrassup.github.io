@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هوية مدرس آب · Madrassup</title>
+<meta name="claude:search" content="موقع يعرض الهوية البصرية لتطبيق مدرس آب Madrassup لإدارة المدارس والمعاهد، بالعربية والفرنسية. يتصفح الزائر الشعار والألوان والخطوط وأيقونة التطبيق وقوالب التسويق، ويتفاعل مع البومة التميمة بحالاتها المختلفة: تشرح وفرحانة وزعلانة ومتحمسة وغاضبة. أشبه بدليل هوية تفاعلي أو brand guidelines website بألوان بنية وبرتقالية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+@font-face{font-family:Elgharib;src:url(a/elgharib-500.ttf?v=3) format("truetype");font-weight:400 500;font-display:swap}
+@font-face{font-family:Elgharib;src:url(a/elgharib-700.ttf?v=3) format("truetype");font-weight:600 800;font-display:swap}
+:root{color-scheme:light dark;
+--brown:#754426;--warm:#B87A4B;--cream:#F7E5C5;--orange:#F39A28;--navy:#263D4A;--off:#FBF8F2;
+--ok:#328565;--warn:#D99A28;--bad:#CF5E52;
+--bg:light-dark(#FBF8F2,#263D4A);--ink:light-dark(#263D4A,#FBF8F2);--head:light-dark(#754426,#F7E5C5);
+--soft:light-dark(#F7E5C5,rgba(247,229,197,.09));--card:light-dark(#fff,rgba(251,248,242,.06));--line:light-dark(rgba(117,68,38,.16),rgba(247,229,197,.16));--mute:light-dark(rgba(38,61,74,.72),rgba(251,248,242,.72))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Elgharib,"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+[lang=fr]{font-family:"IBM Plex Sans",system-ui,sans-serif;direction:ltr;text-align:left;line-height:1.55}
+h1,h2,h3{font-weight:700;line-height:1.15;color:var(--head);margin:0}
+h2{font-size:clamp(32px,5vw,48px)}
+h3{font-size:22px}
+p{margin:0}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;position:relative}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:40px}
+.sh [lang=fr]{font-size:20px;font-weight:600;color:var(--warm)}
+.lead{font-size:19px;max-width:62ch;color:var(--mute);margin-top:12px}
+.fr-note{font-size:15px;color:var(--mute);margin-top:6px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand img{height:44px}
+.brand .wm{height:26px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline-start:auto}
+.links a{flex:none;padding:8px 12px;border-radius:99px;color:var(--ink);text-decoration:none;font-size:15px}
+.links a:hover,.links a.on{background:var(--soft);color:var(--head)}
+@media(max-width:720px){.brand .wm{display:none}}
+
+/* hero */
+.hero{background:var(--cream);color:var(--navy);padding:56px 0 0;overflow:hidden}
+.hero h1{color:var(--brown)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .eyebrow{display:inline-block;font-size:16px;font-weight:700;color:var(--brown);background:var(--off);border-radius:99px;padding:4px 16px;margin-bottom:18px}
+.hero .lock{display:flex;align-items:center;gap:18px}
+@media(max-width:520px){.hero .lock{flex-wrap:wrap}.hero .lock .sep{display:none}}
+.hero h1{font-size:clamp(46px,6.2vw,78px);line-height:1.1;flex:none}
+.hero h1 span{color:var(--orange)}
+.hero .lock .sep{width:3px;height:64px;border-radius:3px;background:var(--orange)}
+.hero .wmk{width:clamp(150px,16vw,215px)}
+.hero .tag{font-size:clamp(19px,2vw,22px);line-height:1.7;max-width:40ch;margin-top:22px;color:var(--navy)}
+.hero .tag-fr{font-size:15px;line-height:1.6;margin-top:12px;padding-top:12px;border-top:1px solid rgba(117,68,38,.2);color:var(--brown);max-width:46ch;text-align:right}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--brown);color:var(--off);text-decoration:none;font-weight:700;font-size:17px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--brown);box-shadow:inset 0 0 0 2px var(--brown)}
+.stage{position:relative;height:clamp(340px,40vw,480px);display:grid;place-items:end center}
+.stage .sun{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:var(--off);bottom:-14%;left:50%;translate:-50% 0}
+.stage .sun2{position:absolute;width:22%;aspect-ratio:1;border-radius:50%;background:var(--orange);opacity:.9;top:10%;left:6%;animation:float 6s ease-in-out infinite}
+.stage .owl{position:relative;width:min(66%,340px);z-index:2;margin-bottom:6%}
+.bubble{position:absolute;z-index:3;top:4%;right:2%;max-width:230px;background:var(--navy);color:var(--off);padding:12px 16px;border-radius:18px 18px 4px 18px;font-size:17px;box-shadow:0 10px 30px rgba(38,61,74,.25);min-height:52px;transition:opacity .3s}
+.bubble[lang=fr]{font-size:15px;border-radius:18px 18px 18px 4px}
+.spark{position:absolute;z-index:1;color:var(--orange);animation:twinkle 2.4s ease-in-out infinite}
+.plane{position:absolute;z-index:1;width:54px;color:var(--warm);animation:fly 9s linear infinite}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stage{height:400px}.bubble{right:0}}
+
+/* owl animations */
+.a-float{animation:float 4.5s ease-in-out infinite}
+.a-happy{animation:hop 1.1s cubic-bezier(.3,.7,.4,1) infinite;transform-origin:50% 100%}
+.a-excited{animation:jump 1.4s ease-in-out infinite;transform-origin:50% 100%}
+.a-sad{animation:droop 4s ease-in-out infinite;transform-origin:50% 100%}
+.a-explain{animation:talk 2.2s ease-in-out infinite;transform-origin:50% 100%}
+.a-angry{animation:shake 2.6s ease-in-out infinite;transform-origin:50% 100%}
+.a-wave{animation:wave 3s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes hop{0%,100%{transform:translateY(0) scale(1.03,.97)}40%{transform:translateY(-22px) scale(.98,1.03)}70%{transform:translateY(0) scale(1.04,.96)}}
+@keyframes jump{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-34px) rotate(-6deg)}55%{transform:translateY(-10px) rotate(5deg)}75%{transform:translateY(0) scale(1.04,.96)}}
+@keyframes droop{0%,100%{transform:rotate(-2deg) translateY(2px)}50%{transform:rotate(3deg) translateY(8px) scale(.99,.97)}}
+@keyframes talk{0%,100%{transform:rotate(0)}20%{transform:rotate(-3deg)}40%{transform:rotate(2deg) translateY(-3px)}60%{transform:rotate(-1deg)}}
+@keyframes shake{0%,55%,100%{transform:translateX(0)}60%{transform:translateX(-8px) rotate(-2deg)}65%{transform:translateX(8px) rotate(2deg)}70%{transform:translateX(-6px)}75%{transform:translateX(6px)}80%{transform:translateX(-3px)}85%{transform:translateX(0)}}
+@keyframes wave{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg) translateY(-6px)}50%{transform:rotate(3deg)}75%{transform:rotate(-2deg) translateY(-4px)}}
+@keyframes twinkle{50%{transform:scale(.5) rotate(45deg);opacity:.4}}
+@keyframes fly{0%{transform:translate(0,0) rotate(-8deg);opacity:0}10%{opacity:1}50%{transform:translate(-160px,-60px) rotate(6deg)}90%{opacity:1}100%{transform:translate(-320px,10px) rotate(-6deg);opacity:0}}
+@keyframes pop{from{transform:scale(.6) translateY(20px);opacity:0}}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(260px) rotate(200deg);opacity:0}}
+@keyframes orbit{from{transform:rotate(0) translateX(var(--r)) rotate(0)}to{transform:rotate(360deg) translateX(var(--r)) rotate(-360deg)}}
+.pop{animation:pop .5s cubic-bezier(.3,1.5,.5,1)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+/* brief */
+.brief{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.promise{background:var(--brown);color:var(--off);border-radius:28px;padding:32px;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:18px}
+.promise h3{color:var(--cream)}
+.promise .k{font-size:15px;color:var(--orange);font-weight:700}
+.promise img{position:absolute;width:150px;left:-10px;bottom:-16px;opacity:.95}
+.promise .txt{max-width:calc(100% - 120px)}
+.brief .copy p+p{margin-top:16px}
+.brief .copy .big{font-size:clamp(22px,2.6vw,28px);color:var(--head);line-height:1.5}
+@media(max-width:820px){.brief{grid-template-columns:1fr}}
+
+/* users */
+.users{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.user{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.user:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(117,68,38,.14)}
+.ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--soft);color:var(--brown)}
+:root[data-theme=dark] .ic{color:var(--cream)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ic{color:var(--cream)}}
+.ic svg{width:30px;height:30px}
+.user .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.chip{font-size:14px;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--head)}
+.note{margin-top:22px;display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:18px;background:var(--soft)}
+.note img{width:64px;flex:none}
+@media(max-width:980px){.users{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.users{grid-template-columns:1fr}}
+
+/* mascot */
+.mascot{background:var(--cream);color:var(--navy)}
+.mascot h2,.mascot h3{color:var(--brown)}
+.mascot .lead{color:var(--navy)}
+.moods{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.mstage{position:relative;background:var(--off);border-radius:32px;height:min(520px,92vw);display:grid;place-items:end center;overflow:hidden}
+.mstage img{width:min(74%,400px);margin-bottom:8%;position:relative;z-index:2}
+.mstage .floor{position:absolute;bottom:7%;width:46%;height:22px;border-radius:50%;background:rgba(117,68,38,.12)}
+.mstage .mb{position:absolute;top:22px;right:22px;left:22px;z-index:3;background:var(--brown);color:var(--off);border-radius:18px;padding:12px 18px;font-size:18px}
+.mstage .mb [lang=fr]{font-size:15px;color:var(--cream);display:block}
+.fx{position:absolute;inset:0;pointer-events:none;z-index:1}
+.fx i{position:absolute;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.tab{min-height:48px;padding:0 18px;border-radius:14px;border:2px solid var(--brown);background:transparent;color:var(--brown);font-weight:700;display:flex;align-items:center;gap:8px}
+.tab img{width:30px}
+.tab[aria-selected=true]{background:var(--brown);color:var(--off)}
+.mdesc{background:var(--off);border-radius:22px;padding:22px}
+.mdesc h3{margin-bottom:8px}
+.mdesc .use{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.mdesc .use span{background:var(--cream);color:var(--brown);border-radius:99px;padding:2px 12px;font-size:15px}
+.rule{margin-top:18px;display:flex;gap:14px;align-items:center;background:var(--navy);color:var(--off);border-radius:20px;padding:18px 22px}
+.rule b{color:var(--orange)}
+.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:44px}
+.gallery button{background:var(--off);border:0;border-radius:22px;padding:14px 10px 10px;display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--brown);font-weight:700;transition:transform .25s}
+.gallery button:hover{transform:translateY(-6px) rotate(-1deg)}
+.gallery img{height:110px;object-fit:contain}
+@media(max-width:900px){.moods{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* personality */
+.dark{background:var(--navy);color:var(--off)}
+.dark h2,.dark h3{color:var(--cream)}
+.dark .lead{color:rgba(251,248,242,.78)}
+.traits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.trait{border-radius:24px;padding:24px;background:rgba(251,248,242,.06);border:1px solid rgba(247,229,197,.14)}
+.trait .dot{width:44px;height:44px;border-radius:50%;margin-bottom:16px}
+.trait [lang=fr]{font-size:14px;color:var(--orange);font-weight:600}
+.tone{margin-top:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:var(--cream);color:var(--navy);border-radius:26px;padding:22px 26px}
+.tone img{width:110px}
+.tone h3{color:var(--brown)}
+.say{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.say div{border-radius:14px;padding:10px 14px;font-size:16px}
+.say .y{background:rgba(50,133,101,.14);color:#1f5c44}
+.say .n{background:rgba(207,94,82,.14);color:#8f3229}
+@media(max-width:900px){.traits{grid-template-columns:repeat(2,minmax(0,1fr))}.tone{grid-template-columns:1fr}.say{grid-template-columns:1fr}}
+
+/* logo */
+.logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.lg{border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:240px;border:1px solid var(--line)}
+.lg .cap{font-size:15px;opacity:.85}
+.lg.main{grid-column:span 3;grid-row:span 2;background:var(--card);align-items:center;justify-content:center;text-align:center}
+.lg.main img.o{width:min(260px,70%)}
+.lg.main img.w{width:min(340px,86%)}
+.lg.c2{grid-column:span 3}
+.lg.c1{grid-column:span 3}
+.arwm{font-size:clamp(48px,6vw,72px);font-weight:700;color:var(--brown);line-height:1.1}
+.arwm span{color:var(--orange)}
+.bil{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center}
+.bil .sep{width:2px;align-self:stretch;background:var(--orange);border-radius:2px}
+.var-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.var{border-radius:24px;padding:22px;display:flex;align-items:center;gap:14px;min-height:150px}
+.var img.o{width:84px}
+.var img.w{width:min(190px,100%)}
+@media(max-width:900px){.logos{grid-template-columns:1fr}.lg.main,.lg.c1,.lg.c2{grid-column:auto;grid-row:auto}.var-row{grid-template-columns:1fr}}
+
+/* app icon */
+.icons{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.phone{width:min(340px,100%);margin:0 auto;aspect-ratio:9/18;border-radius:46px;background:var(--navy);padding:14px;box-shadow:0 30px 60px rgba(38,61,74,.3)}
+.screen{height:100%;border-radius:34px;background:linear-gradient(var(--warm),var(--brown));padding:44px 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:18px 12px}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:var(--off);font-family:"IBM Plex Sans",sans-serif}
+.app i{width:100%;aspect-ratio:1;border-radius:22%;background:rgba(251,248,242,.22);display:block}
+.app.me i{background:var(--cream);display:grid;place-items:center;overflow:hidden;animation:pop 1s 1s both cubic-bezier(.3,1.5,.5,1)}
+.app.me img{width:86%;margin-top:12%}
+.ai{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ai figure{margin:0;text-align:center;font-size:15px}
+.ai .sq{aspect-ratio:1;border-radius:24%;display:grid;place-items:center;overflow:hidden;box-shadow:0 10px 24px rgba(38,61,74,.18);transition:transform .3s}
+.ai .sq:hover{transform:scale(1.06) rotate(-3deg)}
+.ai .sq img{width:84%;margin-top:14%}
+.sizes{display:flex;align-items:end;gap:18px;margin-top:24px;flex-wrap:wrap}
+.sizes div{border-radius:24%;background:var(--brown);display:grid;place-items:center;overflow:hidden}
+.sizes img{width:84%;margin-top:14%}
+.dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.dd div{border-radius:16px;padding:12px 16px;font-size:16px}
+@media(max-width:820px){.icons{grid-template-columns:1fr}}
+
+/* colours */
+.pal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.sw{border:0;padding:0;border-radius:24px;overflow:hidden;text-align:start;background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--ink);transition:transform .25s}
+.sw:hover{transform:translateY(-6px)}
+.sw .c{height:150px;position:relative}
+.sw .c em{position:absolute;bottom:10px;inset-inline-start:12px;font-style:normal;font-size:13px;padding:2px 10px;border-radius:99px;background:rgba(251,248,242,.85);color:var(--navy);opacity:0;transition:opacity .2s;font-family:"IBM Plex Sans",sans-serif}
+.sw:hover .c em,.sw.cp .c em{opacity:1}
+.sw .t{padding:14px 14px 16px;display:flex;flex-direction:column;gap:2px}
+.sw .t b{font-size:18px;color:var(--head)}
+.sw code{font:600 15px "IBM Plex Sans",monospace;direction:ltr;text-align:start}
+.sw small{font-size:14px;color:var(--mute)}
+.ratio{display:flex;height:34px;border-radius:12px;overflow:hidden;margin-top:18px}
+.ratio div{display:grid;place-items:center;font:600 13px "IBM Plex Sans",sans-serif;color:var(--off)}
+@media(max-width:1000px){.pal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.pal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* functional demo */
+.func{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:64px}
+.fc{display:flex;flex-direction:column;gap:14px}
+.fcr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center}
+.fcr .s{border-radius:16px;padding:14px;color:#fff;font-weight:700;display:flex;flex-direction:column}
+.fcr .s code{font:500 13px "IBM Plex Sans",sans-serif;opacity:.9;direction:ltr;text-align:start}
+.dphone{width:min(360px,100%);margin:0 auto;border-radius:40px;background:var(--navy);padding:12px;box-shadow:0 30px 60px rgba(38,61,74,.3)}
+.dscreen{border-radius:30px;background:var(--off);color:var(--navy);padding:18px;min-height:560px;display:flex;flex-direction:column;gap:10px}
+.dtop{display:flex;align-items:center;gap:10px}
+.dtop img{width:70px;transition:transform .3s}
+.dtop .m{flex:1;background:var(--cream);border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:15px;line-height:1.4}
+.dtop .m [lang=fr]{font-size:12px;display:block;color:var(--brown)}
+.dh{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--brown);margin-top:4px}
+.dh small{font:500 12px "IBM Plex Sans",sans-serif;color:var(--warm)}
+.st{display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 1px 0 rgba(117,68,38,.1)}
+.st .nm{flex:1;font-size:15px}
+.st .seg{display:flex;gap:4px}
+.st .seg button{width:38px;height:38px;border-radius:10px;border:0;background:var(--cream);color:var(--brown);display:grid;place-items:center;padding:0}
+.st .seg button svg{width:18px;height:18px}
+.st .seg button.on.p{background:var(--ok);color:#fff}
+.st .seg button.on.l{background:var(--warn);color:#fff}
+.st .seg button.on.a{background:var(--bad);color:#fff}
+.sum{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.sum span{border-radius:99px;padding:2px 10px;color:#fff;display:flex;align-items:center;gap:4px}
+.send{margin-top:auto;min-height:48px;border-radius:14px;border:0;background:var(--orange);color:var(--navy);font-weight:700;font-size:17px}
+.toast{background:var(--ok);color:#fff;border-radius:12px;padding:8px 12px;font-size:14px;text-align:center}
+@media(max-width:860px){.func{grid-template-columns:1fr}}
+
+/* type */
+.typ{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;overflow:hidden}
+.tcard .lbl{font-size:15px;color:var(--warm);font-weight:700}
+.tbig{font-size:clamp(90px,14vw,170px);line-height:1;color:var(--head);font-weight:700;margin:10px 0}
+.tbig span{color:var(--orange)}
+.alpha{font-size:30px;line-height:1.5;color:var(--head);word-break:break-all}
+.scale{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.scale div{display:flex;align-items:baseline;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.scale code{font:500 13px "IBM Plex Sans",sans-serif;color:var(--warm);flex:none;width:86px;direction:ltr;text-align:start}
+.tester{width:100%;margin-top:14px;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.wts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.wts button{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--brown);background:none;color:var(--head)}
+.wts button.on{background:var(--brown);color:var(--off)}
+@media(max-width:860px){.typ{grid-template-columns:1fr}}
+
+/* icons */
+.icset{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}
+.icset div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:15px;transition:transform .25s}
+.icset div:hover{transform:translateY(-4px)}
+.icset div:hover .ic{background:var(--orange);color:var(--navy)}
+.icset small{font:500 12px "IBM Plex Sans",sans-serif;color:var(--mute)}
+.shapes{display:flex;gap:18px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.shapes svg{width:64px;height:64px}
+@media(max-width:900px){.icset{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* marketing */
+.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.post{aspect-ratio:1;border-radius:28px;overflow:hidden;position:relative;padding:30px;display:flex;flex-direction:column;justify-content:space-between;transition:background .4s}
+.post.t0{background:var(--cream);color:var(--navy)}
+.post.t1{background:var(--brown);color:var(--off)}
+.post.t2{background:var(--navy);color:var(--off)}
+.post .pt{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.15;max-width:12ch;position:relative;z-index:2}
+.post .pt[lang=fr]{font-size:clamp(24px,3.3vw,34px)}
+.post .ps{font-size:17px;max-width:24ch;margin-top:10px;position:relative;z-index:2}
+.post .ps[lang=fr]{font-size:15px}
+.post .po{position:absolute;width:52%;bottom:-2%;left:-2%;z-index:1}
+.post[data-l=fr] .po{left:auto;right:-2%}
+.post .pw{width:130px;position:relative;z-index:2}
+.post .pb{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:end}
+.post .pill{background:var(--orange);color:var(--navy);border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.ctl button{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.ctl button.on{border-color:var(--orange);background:var(--soft)}
+.prof{border-radius:28px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.prof .ph{background:var(--brown);color:var(--off);padding:26px;display:flex;gap:16px;align-items:center;position:relative;overflow:hidden}
+.prof .ph img{width:96px}
+.prof .ph h3{color:var(--off);font-size:26px}
+.prof .ph p{color:var(--cream)}
+.prof .pbd{padding:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.prof .pbd div{background:var(--soft);border-radius:16px;padding:14px}
+.prof .pbd b{display:block;color:var(--head)}
+.prof .pf{padding:0 24px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.mk{grid-template-columns:1fr}}
+
+/* motion */
+.story{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.scr{position:relative;aspect-ratio:16/10;border-radius:28px;overflow:hidden;background:var(--cream)}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity .6s;display:grid;place-items:end center}
+.scene.on{opacity:1}
+.scene img{width:30%;margin-bottom:4%;position:relative;z-index:2}
+.scene .cap{position:absolute;top:6%;right:6%;left:6%;z-index:3;font-size:clamp(20px,3vw,32px);font-weight:700;color:var(--brown);line-height:1.2}
+.scene .cap [lang=fr]{font-size:clamp(14px,1.8vw,18px);display:block;color:var(--navy);font-weight:600}
+.s1{background:var(--cream)}.s2{background:var(--warm)}.s3{background:var(--navy)}.s4{background:var(--brown)}
+.s2 .cap,.s3 .cap,.s4 .cap{color:var(--off)}
+.s2 .cap [lang=fr],.s3 .cap [lang=fr],.s4 .cap [lang=fr]{color:var(--cream)}
+.paper{position:absolute;top:0;width:34px;height:44px;background:#fff;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.12);z-index:1}
+.paper::after{content:"";position:absolute;inset:8px 6px;background:repeating-linear-gradient(var(--line) 0 2px,transparent 2px 7px)}
+.scene.on .paper{animation:fall 3.2s linear infinite}
+.mini{position:absolute;z-index:1;width:30%;aspect-ratio:9/16;max-height:70%;background:var(--off);border-radius:18px;left:8%;bottom:10%;padding:10px;display:flex;flex-direction:column;gap:6px;box-shadow:0 14px 30px rgba(38,61,74,.25)}
+.mini i{display:block;height:14px;border-radius:6px;background:var(--cream)}
+.mini i:nth-child(2){background:var(--ok);width:70%}.mini i:nth-child(3){background:var(--warn);width:50%}.mini i:nth-child(4){background:var(--bad);width:35%}
+.scene.on .mini{animation:pop .8s .3s both cubic-bezier(.3,1.5,.5,1)}
+.orb{position:absolute;left:50%;top:56%;z-index:1}
+.orb span{position:absolute;--r:min(26vw,190px);margin:-18px -50px;background:var(--orange);color:var(--navy);border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px;white-space:nowrap}
+.scene.on .orb span{animation:orbit 12s linear infinite}
+.s4 .wmk2{position:absolute;bottom:8%;left:50%;translate:-50% 0;width:min(50%,320px);z-index:3}
+.s4 img.o4{margin-bottom:18%}
+.steps{display:flex;flex-direction:column;gap:10px}
+.stp{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;text-align:start;border:0;border-radius:18px;padding:12px;background:rgba(251,248,242,.06);color:var(--off);position:relative;overflow:hidden}
+.stp .n{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(247,229,197,.14);font-weight:700;font-family:"IBM Plex Sans",sans-serif}
+.stp b{display:block;font-size:18px}
+.stp small{font:500 13px "IBM Plex Sans",sans-serif;color:var(--cream);opacity:.8}
+.stp.on{background:var(--cream);color:var(--navy)}
+.stp.on .n{background:var(--orange);color:var(--navy)}
+.stp.on small{color:var(--brown)}
+.stp .bar{position:absolute;bottom:0;right:0;height:4px;background:var(--orange);width:0}
+.stp.on .bar{animation:grow 4.5s linear forwards}
+.paused .stp.on .bar{animation-play-state:paused}
+@keyframes grow{to{width:100%}}
+.mrules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.mrules div{border-radius:18px;padding:16px 18px;background:rgba(251,248,242,.06);border:1px solid rgba(247,229,197,.14)}
+.mrules b{color:var(--orange)}
+@media(max-width:900px){.story{grid-template-columns:1fr}.mrules{grid-template-columns:1fr}}
+
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rcol{border-radius:28px;padding:28px;position:relative;overflow:hidden}
+.rcol.do{background:rgba(50,133,101,.1);border:2px solid var(--ok)}
+.rcol.no{background:rgba(207,94,82,.1);border:2px solid var(--bad)}
+.rcol h3{display:flex;align-items:center;gap:10px}
+.rcol.do h3{color:var(--ok)}.rcol.no h3{color:var(--bad)}
+.rcol ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px;max-width:calc(100% - 110px)}
+.rcol li{display:flex;gap:10px;align-items:start}
+.rcol li svg{flex:none;width:22px;height:22px;margin-top:4px}
+.rcol img{position:absolute;width:130px;bottom:-10px;left:6px}
+.deliv{margin-top:22px;background:var(--soft);border-radius:26px;padding:24px 28px}
+.deliv ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.deliv li{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:10px 14px}
+.deliv li a{color:inherit;text-decoration:none}
+.deliv li svg{width:22px;height:22px;color:var(--ok);flex:none}
+@media(max-width:860px){.rules{grid-template-columns:1fr}.deliv ol{grid-template-columns:1fr}.rcol ul{max-width:none;padding-bottom:90px}}
+
+/* footer */
+footer{background:var(--brown);color:var(--off);padding:56px 0 0;overflow:hidden}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+footer h2{color:var(--cream)}
+footer p{color:var(--cream);margin-top:10px}
+footer img.o{width:200px}
+footer .wl{width:200px;margin-top:22px}
+footer .bot{grid-column:1/-1;border-top:1px solid rgba(247,229,197,.2);padding:16px 0;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--cream)}
+
+/* guide owl */
+#guide{position:fixed;z-index:50;bottom:14px;left:14px;display:flex;align-items:end;gap:6px;pointer-events:none}
+#guide img{width:76px;pointer-events:auto;cursor:pointer;filter:drop-shadow(0 8px 14px rgba(38,61,74,.25))}
+#guide .gb{background:var(--navy);color:var(--off);padding:10px 14px;border-radius:16px 16px 16px 4px;font-size:15px;max-width:220px;line-height:1.45;margin-bottom:58px;opacity:0;transform:translateY(8px);transition:.35s;box-shadow:0 10px 24px rgba(38,61,74,.25)}
+#guide .gb.show{opacity:1;transform:none}
+#guide .gb [lang=fr]{font-size:12px;display:block;color:var(--cream)}
+@media(max-width:600px){#guide img{width:64px}#guide .gb{margin-bottom:40px;max-width:170px;font-size:14px}}
+:root[data-theme=dark] #guide .gb{background:var(--cream);color:var(--navy)}
+:root[data-theme=dark] #guide .gb [lang=fr]{color:var(--brown)}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+.lang{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;background:var(--brown);color:var(--off)!important;text-decoration:none;font:600 14px "IBM Plex Sans",sans-serif;direction:ltr}
+.lang:hover{background:var(--orange);color:var(--navy)!important}
+.lang svg{width:16px;height:16px}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="مدرس آب"><img src="a/owl-logo.webp" alt=""><img class="wm" src="a/wordmark.webp" alt="Madrassup"></a>
+  <div class="links" id="links">
+    <a href="#brief">الفكرة</a><a href="#users">المستخدمون</a><a href="#owl">البومة</a><a href="#personality">الشخصية</a><a href="#logo">الشعار</a><a href="#icon">الأيقونة</a><a href="#colors">الألوان</a><a href="#type">الخطوط</a><a href="#icons">العناصر</a><a href="#marketing">التسويق</a><a href="#motion">الحركة</a><a href="#rules">القواعد</a>
+  </div>
+  <a class="lang" id="lang" href="fr.html" hreflang="fr" lang="fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>Français</a>
+</div></nav>
+
+<header class="hero" id="top" data-owl="happy" data-tip="أهلاً! أنا بومة مدرس آب، رفيقتكم في الجولة|Bienvenue ! Je suis votre guide.">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">دليل الهوية البصرية · <span lang="fr" style="display:inline">Brand book</span></span>
+      <div class="lock"><h1>مدرس <span>آب</span></h1><div class="sep"></div><img class="wmk" src="a/wordmark.webp" alt="Madrassup"></div>
+      <p class="tag">منصة رقمية تنقل المدارس والمعاهد في موريتانيا<br>من الورق إلى الشاشة، بالعربية والفرنسية.</p>
+      <p class="tag-fr" lang="fr">Gestion des écoles et instituts, en arabe et en français.</p>
+      <div class="cta"><a class="btn" href="#owl">تعرّف على البومة</a><a class="btn alt" href="#colors">الألوان والخطوط</a></div>
+    </div>
+    <div class="stage">
+      <div class="sun"></div><div class="sun2"></div>
+      <svg class="spark" style="top:22%;right:8%;width:30px" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+      <svg class="spark" style="top:46%;left:4%;width:20px;animation-delay:.8s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+      <svg class="spark" style="top:58%;right:4%;width:16px;animation-delay:1.4s;color:var(--warm)" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+      <svg class="plane" style="top:30%;right:0" viewBox="0 0 48 48"><path fill="currentColor" d="M44 4 4 21l14 5 3 14 7-10 10 7z" opacity=".9"/><path fill="var(--cream)" d="m18 26 26-22-16 26z"/></svg>
+      <img class="owl a-wave" id="heroOwl" src="a/owl-logo.webp" alt="بومة مدرس آب تلوّح">
+      <div class="bubble" id="heroBubble">مرحباً بكم!</div>
+    </div>
+  </div>
+</header>
+
+<section id="brief" data-owl="explain" data-tip="الفكرة ببساطة: من الورق إلى نظام رقمي سريع|Du papier au numérique.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>ملخص المشروع</h2></div><span lang="fr">The brief · Le projet</span></div>
+    <div class="brief">
+      <div class="copy rv">
+        <p class="big">مدرس آب منصة رقمية ثنائية اللغة لإدارة المدارس الخاصة والمعاهد التربوية والمهنية ومراكز التكوين واللغات في موريتانيا.</p>
+        <p>تنقل المنصة المؤسسات من التسيير الورقي التقليدي إلى نظام رقمي عصري، سهل وسريع، بالعربية والفرنسية.</p>
+        <p lang="fr">Madrassup accompagne le passage d’une administration papier vers un système numérique moderne, simple et rapide, en arabe et en français.</p>
+      </div>
+      <div class="promise rv">
+        <div class="txt"><div class="k">وعد العلامة · <span lang="fr" style="display:inline">La promesse</span></div><h3>إدارة يومية أكثر تنظيماً وترابطاً وسهولة في الوصول.</h3></div>
+        <div class="txt"><div class="k">التموضع · <span lang="fr" style="display:inline">Positionnement</span></div><p>رصانة أكاديمية تلتقي بتجربة رقمية ودودة.</p><p lang="fr" style="color:var(--cream);font-size:15px;margin-top:4px">La confiance académique rencontre une expérience numérique chaleureuse.</p></div>
+        <img class="a-explain" src="a/owl-explain.webp" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="users" style="padding-top:20px" data-owl="excited" data-tip="أربع فئات، وتجربة واحدة متناسقة!|Quatre parcours, une seule marque.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>منصة واحدة، أربع رحلات</h2><p class="lead">صلاحيات وشاشات مختلفة لكل فئة، بهوية واحدة متماسكة.</p></div><span lang="fr">Une plateforme, quatre parcours</span></div>
+    <div class="users" id="usersGrid"></div>
+    <div class="note rv"><img class="a-explain" src="a/owl-explain.webp" alt=""><p>تلاميذ المدارس لا يملكون حسابات؛ التواصل يتم مع ولي الأمر فقط. أما طلبة المعاهد فيتابعون حساباتهم مباشرة.<br><span lang="fr" style="font-size:14px;display:block">Les élèves des écoles n’ont pas de compte : le suivi passe par le parent.</span></p></div>
+  </div>
+</section>
+
+<section id="owl" class="mascot" data-owl="wink" data-tip="هذه أنا بكل حالاتي، جرّبوا الأزرار!|Essayez mes humeurs !">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>شخصية البومة</h2><p class="lead">البومة هي العنصر الأساسي في الهوية والشخصية البصرية الأولى. نحافظ على شكلها المميز، عينيها المعبرتين، ألوانها البنية والكريمية، وربطة العنق البرتقالية.</p></div><span lang="fr">La mascotte · Hibou</span></div>
+    <div class="moods">
+      <div class="mstage rv" id="mstage">
+        <div class="mb" id="mbub"></div>
+        <div class="fx" id="mfx"></div>
+        <div class="floor"></div>
+        <img id="mimg" src="a/owl-explain.webp" alt="">
+      </div>
+      <div class="rv">
+        <div class="tabs" role="tablist" id="mtabs"></div>
+        <div class="mdesc" id="mdesc"></div>
+        <div class="rule"><img src="a/owl-logo.webp" alt="" style="width:56px"><div><b>قاعدة البومة:</b> ودودة لا طفولية، ومهنية لا متعالية.<span lang="fr" style="display:block;font-size:14px;color:var(--cream)">Amicale, pas enfantine. Professionnelle, pas distante.</span></div></div>
+      </div>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section id="personality" class="dark" data-owl="explain" data-tip="نتكلم بوضوح وطمأنينة، بلا تعقيد|Clair, rassurant, direct.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>شخصية العلامة</h2><p class="lead">أربع صفات تقود كل قرار تصميمي، من الشاشة إلى المنشور.</p></div><span lang="fr" style="color:var(--orange)">Personnalité de marque</span></div>
+    <div class="traits" id="traits"></div>
+    <div class="tone rv">
+      <img class="a-explain" src="a/owl-explain.webp" alt="">
+      <div>
+        <h3>نبرة الصوت</h3>
+        <p>واضحة، مطمئنة، مفيدة ومباشرة. نتجنب المزاح المبالغ فيه والمصطلحات التقنية المعقدة.</p>
+        <p lang="fr" style="font-size:15px">Ton de voix : clair, rassurant, utile et direct.</p>
+        <div class="say">
+          <div class="y">✓ تم تسجيل حضور الفصل بنجاح.</div>
+          <div class="n">✗ واو!! الحضور اتسجل يا بطل 🎉🎉</div>
+          <div class="y" lang="fr">✓ Paiement reçu. Merci !</div>
+          <div class="n" lang="fr">✗ Transaction API 200 OK validée.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="logo" data-owl="happy" data-tip="الشعار الكامل: البومة مع الاسم باللغتين|Logo principal bilingue.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>نظام الشعار</h2><p class="lead">نستخدم البومة الملونة مع الاسم ثنائي اللغة كتوقيع أساسي حيثما سمحت المساحة.</p></div><span lang="fr">Système de logo</span></div>
+    <div class="logos">
+      <div class="lg main rv">
+        <img class="o a-float" src="a/owl-logo.webp" alt="بومة مدرس آب">
+        <div class="bil"><img class="w" src="a/wordmark.webp" alt="Madrassup"><div class="sep"></div><div class="arwm">مدرس <span>آب</span></div></div>
+        <div class="cap">الشعار الرئيسي · <span lang="fr" style="display:inline">Logo principal</span></div>
+      </div>
+      <div class="lg c1 rv" style="background:var(--card)"><img src="a/wordmark.webp" alt="Madrassup" style="width:min(320px,100%)"><div class="cap">الاسم اللاتيني · <span lang="fr" style="display:inline">Wordmark latin</span></div></div>
+      <div class="lg c2 rv" style="background:var(--card)"><div class="arwm">مدرس <span>آب</span></div><div class="cap">الاسم العربي · <span lang="fr" style="display:inline">Wordmark arabe</span></div></div>
+    </div>
+    <div class="var-row">
+      <div class="var rv" style="background:var(--cream)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark.webp" alt="Madrassup"></div>
+      <div class="var rv" style="background:var(--brown)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark-light.webp" alt="Madrassup"></div>
+      <div class="var rv" style="background:var(--navy)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark-light.webp" alt="Madrassup"></div>
+    </div>
+    <p class="fr-note">النسخ المعتمدة: الشعار الكامل، الاسم اللاتيني، الاسم العربي، البومة وحدها، ونسخ الخلفيات الفاتحة والداكنة. <span lang="fr" style="display:inline">Versions claires et sombres.</span></p>
+  </div>
+</section>
+
+<section id="icon" style="background:var(--soft)" data-owl="excited" data-tip="أيقونة واضحة حتى في أصغر حجم!|Lisible même en petit.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>أيقونة التطبيق</h2><p class="lead">البومة وحدها في المنتصف، بخلفية بسيطة ودون نص صغير، لتبقى واضحة على أصغر المقاسات.</p></div><span lang="fr">Icône d’application</span></div>
+    <div class="icons">
+      <div class="rv">
+        <div class="ai">
+          <figure><div class="sq" style="background:var(--cream)"><img src="a/owl-logo.webp" alt=""></div><figcaption>فاتحة · <span lang="fr" style="display:inline">Claire</span></figcaption></figure>
+          <figure><div class="sq" style="background:var(--brown)"><img src="a/owl-logo.webp" alt=""></div><figcaption>داكنة · <span lang="fr" style="display:inline">Sombre</span></figcaption></figure>
+          <figure><div class="sq" style="background:var(--navy)"><img src="a/owl-logo.webp" alt=""></div><figcaption>تباين · <span lang="fr" style="display:inline">Contraste</span></figcaption></figure>
+        </div>
+        <div class="sizes" id="sizes"></div>
+        <div class="dd">
+          <div style="background:rgba(50,133,101,.14)">✓ البومة وحدها، في المنتصف، خلفية بسيطة.</div>
+          <div style="background:rgba(207,94,82,.14)">✗ رموز إضافية، خطوط رفيعة، ظلال معقدة أو عنصر ثانٍ.</div>
+        </div>
+      </div>
+      <div class="phone rv"><div class="screen" id="homescreen"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="colors" data-owl="explain" data-tip="اضغطوا على أي لون لنسخ رمزه|Cliquez pour copier.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>نظام الألوان</h2><p class="lead">بنّي البومة للثقة، والبرتقالي للحركة والفعل، والكحلي للعمق والتباين. اضغط على اللون لنسخ رمزه.</p></div><span lang="fr">Système de couleurs</span></div>
+    <div class="pal" id="pal"></div>
+    <div class="ratio rv" aria-label="نسب استخدام الألوان">
+      <div style="flex:40;background:var(--off);color:var(--navy);box-shadow:inset 0 0 0 1px var(--line)">40%</div>
+      <div style="flex:20;background:var(--cream);color:var(--brown)">20%</div>
+      <div style="flex:18;background:var(--brown)">18%</div>
+      <div style="flex:10;background:var(--warm)">10%</div>
+      <div style="flex:7;background:var(--navy)">7%</div>
+      <div style="flex:5;background:var(--orange);color:var(--navy)">5%</div>
+    </div>
+    <p class="fr-note">نسب استخدام مقترحة: الخلفيات الفاتحة تتصدر، والبرتقالي يُحفظ لأزرار الفعل والتنبيه للأهم.</p>
+
+    <div class="func">
+      <div class="rv">
+        <h3 style="font-size:30px">الألوان الوظيفية للواجهات</h3>
+        <p class="lead" style="margin-bottom:20px">لا نعتمد على اللون وحده: كل حالة لها اسم وأيقونة واضحة. جرّب تغيير الحضور في الهاتف وراقب البومة.</p>
+        <div class="fc" id="fc"></div>
+      </div>
+      <div class="dphone rv"><div class="dscreen" id="demo"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="type" style="background:var(--soft)" data-owl="explain" data-tip="خط الغريب، واضح ومريح على الشاشات|Une typo lisible sur mobile.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>الخطوط</h2><p class="lead">خط «الغريب حياكم الله طويل» للعربية بوزنين: متوسط وعريض. ويرافقه IBM Plex Sans للنصوص الفرنسية التي تحتاج الحروف المشكولة (é، à، ç).</p></div><span lang="fr">Typographie</span></div>
+    <div class="typ">
+      <div class="tcard rv">
+        <div class="lbl">Elgharib Hayyakum Allah Taweel</div>
+        <div class="tbig">أب <span>ج</span></div>
+        <div class="alpha">ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ٠١٢٣٤٥٦٧٨٩</div>
+        <div class="wts" id="wts"><button class="on" data-w="500">متوسط 500</button><button data-w="700">عريض 700</button></div>
+        <input class="tester" id="tester" value="مدرس آب، إدارة تعليمية ذكية" aria-label="جرّب الخط">
+      </div>
+      <div class="tcard rv">
+        <div class="lbl" lang="fr">IBM Plex Sans · Français</div>
+        <div lang="fr" style="font-size:44px;font-weight:700;color:var(--head);line-height:1.1;margin:12px 0">Madrassup — gestion scolaire</div>
+        <p lang="fr">Une expérience simple, claire et rassurante pour les écoles et les instituts.</p>
+        <div class="scale">
+          <div><code>H1 · 52/700</code><span style="font-size:32px;font-weight:700;color:var(--head)">عنوان رئيسي</span></div>
+          <div><code>H2 · 32/700</code><span style="font-size:24px;font-weight:700;color:var(--head)">عنوان فرعي</span></div>
+          <div><code>Body · 17/500</code><span>نص المحتوى الأساسي</span></div>
+          <div><code>Label · 14/500</code><span style="font-size:14px">تسمية · <span lang="fr" style="display:inline">Libellé</span></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="fr-note">العربية تُحاذى لليمين والفرنسية لليسار، بنفس التسلسل والمسافات والعناصر البصرية. <span lang="fr" style="display:inline">Arabe à droite, français à gauche.</span></p>
+  </div>
+</section>
+
+<section id="icons" data-owl="happy" data-tip="أيقونات بسيطة بخط واحد وزوايا دائرية|Un seul style de trait.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>العناصر البصرية والأيقونات</h2><p class="lead">أشكال دائرية، منحنيات ناعمة، تفاصيل مستوحاة من الريش، ونجوم بريق محدودة. أيقونات بخط واحد وزوايا متناسقة.</p></div><span lang="fr">Éléments graphiques</span></div>
+    <div class="icset" id="icset"></div>
+    <div class="shapes rv" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="var(--cream)"/><circle cx="32" cy="32" r="12" fill="var(--orange)"/></svg>
+      <svg viewBox="0 0 64 64"><path d="M32 4c2 15 13 26 28 28-15 2-26 13-28 28C30 45 19 34 4 32 19 30 30 19 32 4z" fill="var(--orange)"/></svg>
+      <svg viewBox="0 0 64 64"><path d="M10 54C10 26 28 10 54 10 50 34 36 50 10 54z" fill="var(--warm)"/><path d="M12 52 44 20" stroke="var(--cream)" stroke-width="3" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 64 64"><path d="M6 40q13-14 26 0t26 0" stroke="var(--brown)" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 28q13-14 26 0t26 0" stroke="var(--cream)" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 64 64"><path d="M8 26 32 14l24 12-24 12z" fill="var(--brown)"/><path d="M18 31v12q14 8 28 0V31" fill="none" stroke="var(--warm)" stroke-width="4" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 64 64"><path d="M56 8 8 28l18 6 4 18 8-12 12 8z" fill="var(--navy)"/><path d="m26 34 30-26-18 32z" fill="var(--warm)"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="marketing" style="background:var(--soft)" data-owl="excited" data-tip="غيّروا القالب واللغة وشوفوا المنشور يتغير|Changez le modèle !">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>المواد التسويقية</h2><p class="lead">قالب منشور للتواصل الاجتماعي بثلاث خلفيات ولغتين، وبطاقة تعريفية تقدَّم لمديري المدارس والمعاهد.</p></div><span lang="fr">Supports marketing</span></div>
+    <div class="mk">
+      <div class="rv">
+        <div class="ctl" id="pctl"></div>
+        <div class="post t0" id="post" data-l="ar"></div>
+      </div>
+      <div class="rv">
+        <div class="ctl"><span style="align-self:center">البطاقة التعريفية · <span lang="fr" style="display:inline">Fiche de présentation</span></span></div>
+        <div class="prof">
+          <div class="ph"><img class="a-explain" src="a/owl-explain.webp" alt=""><div><h3>مدرس آب لمؤسستكم</h3><p>كل ما تحتاجه المدرسة أو المعهد، في منصة واحدة.</p><p lang="fr" style="font-size:14px">Tout votre établissement, sur une seule plateforme.</p></div></div>
+          <div class="pbd" id="pbd"></div>
+          <div class="pf"><div><b style="color:var(--head)">عربي · Français</b><br><span style="font-size:14px;color:var(--mute)">للمدارس الخاصة، المعاهد، مراكز التكوين واللغات</span></div><img src="a/wordmark.webp" alt="Madrassup" style="width:150px"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="motion" class="dark" data-owl="explain" data-tip="قصة الحركة في أربعة مشاهد|L’histoire en 4 scènes.">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>توجه الموشن جرافيك</h2><p class="lead">نبدأ بمعاناة الورق، ثم التحول الرقمي، ثم الفئات الأربع، ونختم بمنصة واحدة ثنائية اللغة.</p></div><span lang="fr" style="color:var(--orange)">Direction motion</span></div>
+    <div class="story" id="story">
+      <div class="scr rv" id="scr">
+        <div class="scene s1 on">
+          <div class="cap">الأسلوب الورقي<span lang="fr">L’ère du papier</span></div>
+          <div id="papers"></div>
+          <img class="a-sad" src="a/owl-sad.webp" alt="">
+        </div>
+        <div class="scene s2">
+          <div class="cap">التحول الرقمي<span lang="fr">La transition</span></div>
+          <div class="mini"><i></i><i></i><i></i><i></i><i></i></div>
+          <img class="a-explain" src="a/owl-explain.webp" alt="" style="margin-inline-start:30%">
+        </div>
+        <div class="scene s3">
+          <div class="cap">أربع فئات<span lang="fr">Quatre utilisateurs</span></div>
+          <div class="orb" id="orb"></div>
+          <img class="a-excited" src="a/owl-excited.webp" alt="" style="width:26%">
+        </div>
+        <div class="scene s4">
+          <div class="cap">منصة واحدة<span lang="fr">Une seule plateforme</span></div>
+          <img class="o4 a-happy" src="a/owl-happy.webp" alt="" style="width:26%">
+          <img class="wmk2" src="a/wordmark-light.webp" alt="Madrassup">
+        </div>
+      </div>
+      <div>
+        <div class="steps" id="steps"></div>
+        <div class="ctl"><button id="play" style="background:transparent;color:var(--off);border-color:rgba(247,229,197,.3)">إيقاف مؤقت</button></div>
+      </div>
+    </div>
+    <div class="mrules">
+      <div class="rv"><b>انتقالات سلسة</b><br>حركة هادفة، تبدأ ببطء وتنتهي بنعومة.</div>
+      <div class="rv"><b>عرض واجهة واضح</b><br>نُظهر الشاشة الحقيقية وخطوة الاستخدام.</div>
+      <div class="rv"><b>إيماءات محسوبة</b><br>البومة تتحرك لتوصل معنى، لا للزينة. نصوص عربية وفرنسية مقروءة.</div>
+    </div>
+  </div>
+</section>
+
+<section id="rules" data-owl="angry" data-tip="انتبهوا! لا تشوّهوا الشعار ولا تضيفوا ألواناً غريبة|Attention aux erreurs !">
+  <div class="wrap">
+    <div class="sh rv"><div><h2>قواعد الاستخدام</h2></div><span lang="fr">Règles d’usage</span></div>
+    <div class="rules">
+      <div class="rcol do rv"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>افعل · <span lang="fr" style="display:inline">À faire</span></h3>
+        <ul id="dos"></ul><img class="a-happy" src="a/owl-happy.webp" alt=""></div>
+      <div class="rcol no rv"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>تجنّب · <span lang="fr" style="display:inline">À éviter</span></h3>
+        <ul id="donts"></ul><img class="a-angry" src="a/owl-angry.webp" alt=""></div>
+    </div>
+    <div class="deliv rv"><h3>قائمة المخرجات</h3><ol id="deliv"></ol></div>
+  </div>
+</section>
+
+<footer data-owl="happy" data-tip="شكراً لجولتكم معنا! إلى اللقاء|Merci et à bientôt !">
+  <div class="wrap">
+    <div>
+      <h2>مدرسة أذكى، يوماً بعد يوم.</h2>
+      <p lang="fr">Une journée scolaire plus intelligente.</p>
+      <img class="wl" src="a/wordmark-light.webp" alt="Madrassup">
+    </div>
+    <img class="o a-wave" src="a/owl-happy.webp" alt="بومة تودّع">
+    <div class="bot"><span>دليل الهوية · مدرس آب · ٢٠٢٦</span><span lang="fr" style="text-align:start">Madrassup · AR / FR · 2026</span></div>
+  </div>
+</footer>
+
+<div id="guide" aria-live="polite"><img id="gimg" src="a/owl-logo.webp" alt="البومة المرشدة"><div class="gb" id="gb"></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const OWL={explain:'a/owl-explain.webp',happy:'a/owl-happy.webp',excited:'a/owl-excited.webp',sad:'a/owl-sad.webp',angry:'a/owl-angry.webp',wink:'a/owl-logo.webp'};
+const ANIM={explain:'a-explain',happy:'a-happy',excited:'a-excited',sad:'a-sad',angry:'a-angry',wink:'a-wave'};
+const I={
+ admin:'<path d="M3 21h18M5 21V10m14 11V10M3 10l9-6 9 6M9 21v-6h6v6"/>',
+ teach:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>',
+ parent:'<circle cx="9" cy="7" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M14.5 20c.3-2.4 1.5-4 3.5-4s3 1.4 3 4"/>',
+ student:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5M22 9v5"/>',
+ pay:'<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18M16 15h2"/>',
+ report:'<path d="M6 3h9l4 4v14H6z"/><path d="M9 17v-3M12 17v-6M15 17v-4"/>',
+ check:'<path d="m5 12 5 5 9-10"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ x:'<path d="M6 6l12 12M18 6 6 18"/>',
+ cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ grade:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+ bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>'
+};
+const svg=(k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+
+/* users */
+const users=[
+ ['admin','الإدارة والمديرون والمحاسبون','Administration','التنظيم الإداري، الجداول، والمتابعة المالية.',['تنظيم','متابعة','إدارة']],
+ ['teach','الأساتذة والمكوّنون','Enseignants & formateurs','تسجيل الحضور، النقاط، والواجبات بضغطة زر.',['حضور','نقاط','واجبات']],
+ ['parent','أولياء الأمور','Parents','متابعة الأبناء: الحضور، النتائج، والأقساط المدرسية.',['حضور','نتائج','أقساط']],
+ ['student','طلبة المعاهد','Étudiants des instituts','الجداول، الوحدات التكوينية، النتائج والأقساط مباشرة.',['جدول','وحدات','نتائج']]];
+$('#usersGrid').innerHTML=users.map(u=>`<div class="user rv"><div class="ic">${svg(u[0])}</div><h3>${u[1]}</h3><span lang="fr" style="font-size:14px;color:var(--warm);font-weight:600">${u[2]}</span><p>${u[3]}</p><div class="chips">${u[4].map(c=>`<span class="chip">${c}</span>`).join('')}</div></div>`).join('');
+
+/* moods */
+const moods=[
+ {k:'explain',n:'تشرح',fr:'Explique',say:'خلّيني أوريك كيف تسجّل الحضور بخطوتين.',sayfr:'Je vous montre comment faire.',d:'البومة المعلّمة بالنظارة والكتاب والعصا. نستخدمها للإرشاد والشرح وأول استخدام.',use:['شاشات الترحيب','نصائح','شرح ميزة جديدة']},
+ {k:'happy',n:'فرحانة',fr:'Contente',say:'تم! سُجّل الحضور بنجاح.',sayfr:'Présence enregistrée !',d:'فرحة صادقة لنجاح عملية. تظهر مع اللون الأخضر الوظيفي وعلامة التأكيد.',use:['نجاح الدفع','حفظ النقاط','اكتمال مهمة']},
+ {k:'excited',n:'متحمسة',fr:'Enthousiaste',say:'نتائج الفصل صارت جاهزة!',sayfr:'Les résultats sont disponibles !',d:'قفزة وغمزة للإعلانات والأخبار الجيدة. نستخدمها باعتدال في التسويق والإشعارات المهمة.',use:['إطلاق ميزة','منشورات اجتماعية','إعلان نتائج']},
+ {k:'sad',n:'زعلانة',fr:'Triste',say:'ما فيه بيانات هنا بعد… أضف أول فصل.',sayfr:'Rien ici pour le moment.',d:'حزن لطيف لا يحمّل المستخدم الذنب. للحالات الفارغة والغياب وفشل الاتصال.',use:['حالة فارغة','غياب','لا يوجد اتصال']},
+ {k:'angry',n:'معترضة',fr:'Fâchée',say:'انتبه! هذا الإجراء لا يمكن التراجع عنه.',sayfr:'Attention : action irréversible.',d:'تحذير حازم بلا عدائية، مع اللون الأحمر الوظيفي ونص واضح. نادرة الاستخدام.',use:['حذف بيانات','خطأ حرج','قواعد الهوية']},
+ {k:'wink',n:'تغمز',fr:'Clin d’œil',say:'أهلاً بك في مدرس آب!',sayfr:'Bienvenue sur Madrassup !',d:'البومة الرئيسية في الشعار، بربطة العنق والقبعة والطائرة الورقية. للهوية والتوقيع.',use:['الشعار','أيقونة التطبيق','الغلاف']}];
+const fxFor={
+ explain:()=>[0,1,2].map(i=>`<i style="top:${30+i*12}%;right:${10+i*4}%;width:${40-i*8}px;height:6px;border-radius:4px;background:var(--orange);animation:twinkle 1.6s ${i*.3}s infinite"></i>`).join(''),
+ happy:()=>[...Array(10)].map((_,i)=>`<i style="left:${8+i*9}%;top:-20px;width:10px;height:14px;border-radius:3px;background:${['var(--orange)','var(--warm)','var(--ok)','var(--brown)'][i%4]};animation:fall ${2.4+i%3*.5}s ${i*.25}s linear infinite"></i>`).join(''),
+ excited:()=>[...Array(6)].map((_,i)=>`<i style="left:${10+i*15}%;top:${20+(i%3)*18}%;color:var(--orange);animation:twinkle 1.4s ${i*.2}s infinite"><svg width="26" height="26" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg></i>`).join(''),
+ sad:()=>[...Array(8)].map((_,i)=>`<i style="left:${12+i*10}%;top:-10px;width:4px;height:16px;border-radius:4px;background:var(--warm);opacity:.5;animation:fall ${1.6+i%3*.4}s ${i*.2}s linear infinite"></i>`).join(''),
+ angry:()=>`<i style="top:36%;left:12%;width:70px;height:70px;border-radius:50%;background:rgba(207,94,82,.18);animation:twinkle 1s infinite"></i><i style="top:30%;right:12%;width:50px;height:50px;border-radius:50%;background:rgba(207,94,82,.18);animation:twinkle 1s .4s infinite"></i>`,
+ wink:()=>[...Array(4)].map((_,i)=>`<i style="left:${15+i*22}%;top:${30+(i%2)*20}%;color:var(--warm);animation:twinkle 2s ${i*.3}s infinite"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg></i>`).join('')};
+function setMood(k){
+ const m=moods.find(x=>x.k===k);
+ $$('#mtabs .tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
+ const img=$('#mimg'); img.className=''; img.src=OWL[k]; img.alt='البومة '+m.n; void img.offsetWidth; img.className='pop '+ANIM[k];
+ img.addEventListener('animationend',()=>{img.className=ANIM[k]},{once:true});
+ $('#mbub').innerHTML=`${m.say}<span lang="fr">${m.sayfr}</span>`;
+ $('#mfx').innerHTML=fxFor[k]();
+ $('#mdesc').innerHTML=`<h3>${m.n} · <span lang="fr" style="display:inline">${m.fr}</span></h3><p>${m.d}</p><div class="use">${m.use.map(u=>`<span>${u}</span>`).join('')}</div>`;
+}
+$('#mtabs').innerHTML=moods.map(m=>`<button class="tab" role="tab" data-k="${m.k}" aria-selected="false"><img src="${OWL[m.k]}" alt="">${m.n}</button>`).join('');
+$('#mtabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){setMood(b.dataset.k);clearInterval(mt)}});
+$('#gallery').innerHTML=moods.map(m=>`<button data-k="${m.k}"><img class="${ANIM[m.k]}" src="${OWL[m.k]}" alt="">${m.n}<span lang="fr" style="font-size:12px;font-weight:500;text-align:center">${m.fr}</span></button>`).join('');
+$('#gallery').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setMood(b.dataset.k);clearInterval(mt);$('#mstage').scrollIntoView({behavior:'smooth',block:'center'})}});
+setMood('explain');
+let mi=0; const mt=setInterval(()=>{mi=(mi+1)%moods.length;setMood(moods[mi].k)},4200);
+
+/* traits */
+const traits=[['أكاديمية','Académique','موثوقة ومنظمة','var(--orange)'],['مهنية','Professionnelle','فعّالة ويُعتمد عليها','var(--warm)'],['تقنية','Technologique','عصرية وسهلة الاستخدام','var(--orange)'],['إنسانية','Humaine','ودودة وداعمة','var(--warm)']];
+$('#traits').innerHTML=traits.map(t=>`<div class="trait rv"><div class="dot" style="background:${t[3]}"></div><h3>${t[0]}</h3><span lang="fr">${t[1]}</span><p style="margin-top:6px;opacity:.85">${t[2]}</p></div>`).join('');
+
+/* icon sizes & home */
+$('#sizes').innerHTML=[96,64,48,32].map(s=>`<div style="width:${s}px;height:${s}px"><img src="a/owl-logo.webp" alt=""></div>`).join('')+'<span style="font-size:14px;color:var(--mute)">96 · 64 · 48 · 32 px</span>';
+const apps=['Agenda','Notes','Photos','Météo','Mail','Madrassup','Cartes','Horloge','Musique','Réglages','Caméra','Livres'];
+$('#homescreen').innerHTML=apps.map(a=>a==='Madrassup'?`<div class="app me"><i><img src="a/owl-logo.webp" alt=""></i>Madrassup</div>`:`<div class="app"><i></i>${a}</div>`).join('');
+
+/* palette */
+const pal=[['بنّي البومة','Owl brown','#754426','أساسي · الثقة'],['بنّي دافئ','Warm brown','#B87A4B','ثانوي · الدفء'],['كريمي ناعم','Soft cream','#F7E5C5','خلفيات ناعمة'],['برتقالي الطاقة','Energy orange','#F39A28','تمييز · الفعل'],['كحلي رقمي','Digital navy','#263D4A','العمق · التباين'],['أبيض دافئ','Off white','#FBF8F2','اللوحة الأساسية']];
+$('#pal').innerHTML=pal.map(p=>`<button class="sw rv" data-hex="${p[2]}"><div class="c" style="background:${p[2]};${p[2]==='#FBF8F2'?'box-shadow:inset 0 -1px 0 var(--line)':''}"><em>نسخ</em></div><div class="t"><b>${p[0]}</b><small lang="fr">${p[1]}</small><code>${p[2]}</code><small>${p[3]}</small></div></button>`).join('');
+$('#pal').addEventListener('click',async e=>{const b=e.target.closest('.sw');if(!b)return;const em=b.querySelector('em');try{await navigator.clipboard.writeText(b.dataset.hex);em.textContent='تم النسخ ✓'}catch{em.textContent=b.dataset.hex}b.classList.add('cp');guideSay('happy','نسخت اللون '+b.dataset.hex+'|Couleur copiée !');setTimeout(()=>{b.classList.remove('cp');em.textContent='نسخ'},1600)});
+
+/* functional */
+const fcs=[['var(--ok)','#328565','حاضر / نجاح','Présent · Succès','تم تسجيل الحضور، نجاح الدفع، أو اكتمال الإجراء.','check'],['var(--warn)','#D99A28','تنبيه / معلّق','En attente','معلومات ناقصة، دفعة معلقة، أو إجراء يحتاج انتباه.','clock'],['var(--bad)','#CF5E52','غياب / خطأ','Absent · Alerte','غياب، فشل إجراء، أو إشعار حرج.','x']];
+$('#fc').innerHTML=fcs.map(f=>`<div class="fcr"><div class="s" style="background:${f[0]}"><span style="display:flex;gap:6px;align-items:center"><span style="width:20px;height:20px;display:inline-flex">${svg(f[5])}</span>${f[2]}</span><code>${f[1]}</code></div><p>${f[4]}<span lang="fr" style="display:block;font-size:14px;color:var(--mute)">${f[3]}</span></p></div>`).join('');
+const kids=[['أحمد ولد محمد','p'],['مريم بنت سيدي','p'],['عائشة بنت أحمد','l'],['محمد الأمين','p'],['فاطمة بنت عبد الله','a']];
+let sent=false;
+function drawDemo(){
+ const c={p:0,l:0,a:0}; kids.forEach(k=>c[k[1]]++);
+ let mood='happy',msg='الكل حاضر، يوم ممتاز!',fr='Tout le monde est présent !';
+ if(sent){mood='excited';msg='تم إرسال الحضور لأولياء الأمور.';fr='Présences envoyées aux parents.'}
+ else if(c.a>=2){mood='sad';msg=`${c.a} غائبين اليوم… سنُعلم أولياء الأمور.`;fr='Plusieurs absences aujourd’hui.'}
+ else if(c.a===1){mood='explain';msg='غياب واحد. اضغط «إرسال» لإشعار ولي الأمر.';fr='Une absence à signaler.'}
+ else if(c.l){mood='explain';msg='يوجد متأخرون، تأكد قبل الإرسال.';fr='Retards à vérifier.'}
+ $('#demo').innerHTML=`<div class="dtop"><img class="${ANIM[mood]}" src="${OWL[mood]}" alt="البومة ${mood}"><div class="m">${msg}<span lang="fr">${fr}</span></div></div>
+ <div class="dh">الحضور · القسم الخامس<small>Lundi 14 déc.</small></div>
+ <div class="sum"><span style="background:var(--ok)">${svgS('check')} حاضر ${c.p}</span><span style="background:var(--warn)">${svgS('clock')} متأخر ${c.l}</span><span style="background:var(--bad)">${svgS('x')} غائب ${c.a}</span></div>
+ ${kids.map((k,i)=>`<div class="st"><span class="nm">${k[0]}</span><div class="seg">${[['p','check','حاضر'],['l','clock','متأخر'],['a','x','غائب']].map(s=>`<button class="${s[0]} ${k[1]===s[0]?'on':''}" data-i="${i}" data-s="${s[0]}" aria-label="${s[2]}" aria-pressed="${k[1]===s[0]}">${svg(s[1])}</button>`).join('')}</div></div>`).join('')}
+ ${sent?'<div class="toast">✓ تم الإرسال · Envoyé</div>':''}
+ <button class="send" id="sendBtn">إرسال لأولياء الأمور</button>
+ <small style="text-align:center;color:var(--warm);font-size:13px">أسماء تجريبية للعرض فقط</small>`;
+}
+const svgS=k=>`<span style="width:14px;height:14px;display:inline-flex">${svg(k)}</span>`;
+$('#demo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='sendBtn'){sent=true;drawDemo();setTimeout(()=>{sent=false;drawDemo()},3500);return}kids[+b.dataset.i][1]=b.dataset.s;sent=false;drawDemo()});
+drawDemo();
+
+/* type */
+$('#wts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#wts button').forEach(x=>x.classList.toggle('on',x===b));$('#tester').style.fontWeight=b.dataset.w;$('.tbig').style.fontWeight=b.dataset.w});
+
+/* iconography */
+const ics=[['admin','الإدارة','Admin'],['teach','الفصل','Classe'],['pay','الدفع','Paiement'],['report','التقارير','Rapport'],['check','الحضور','Présence'],['grade','النقاط','Notes'],['cal','الجدول','Emploi'],['bell','الإشعارات','Alertes']];
+$('#icset').innerHTML=ics.map(i=>`<div class="rv"><span class="ic">${svg(i[0])}</span>${i[1]}<small>${i[2]}</small></div>`).join('');
+
+/* social post */
+const posts={ar:['يوم دراسي أذكى','أدِر حياة المدرسة كلها من منصة واحدة مترابطة.','حمّل التطبيق'],fr:['Une journée scolaire plus intelligente','Gérez toute la vie de l’école depuis une seule plateforme.','Téléchargez']};
+let pt=0,pl='ar',po='happy';
+function drawPost(){const p=posts[pl],dark=pt>0;const el=$('#post');el.className='post t'+pt;el.dataset.l=pl;el.dir=pl==='ar'?'rtl':'ltr';
+ el.innerHTML=`<div><img class="pw" src="a/${dark?'wordmark-light':'wordmark'}.webp" alt="Madrassup"></div><div><div class="pt" ${pl==='fr'?'lang="fr"':''}>${p[0]}</div><div class="ps" ${pl==='fr'?'lang="fr"':''}>${p[1]}</div></div><div class="pb"><span></span><span class="pill" ${pl==='fr'?'lang="fr"':''}>${p[2]}</span></div><img class="po ${ANIM[po]}" src="${OWL[po]}" alt="">`;}
+$('#pctl').innerHTML=`<button data-t="0" class="on">كريمي</button><button data-t="1">بنّي</button><button data-t="2">كحلي</button><button data-l="ar" class="on">عربي</button><button data-l="fr" lang="fr" style="direction:ltr">Français</button><button data-o="1">غيّر البومة ↻</button>`;
+$('#pctl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.t){pt=+b.dataset.t;$$('#pctl [data-t]').forEach(x=>x.classList.toggle('on',x===b))}
+ if(b.dataset.l){pl=b.dataset.l;$$('#pctl [data-l]').forEach(x=>x.classList.toggle('on',x===b))}
+ if(b.dataset.o){const ks=['happy','excited','explain','wink'];po=ks[(ks.indexOf(po)+1)%ks.length]}
+ drawPost()});
+drawPost();
+$('#pbd').innerHTML=[['الحضور','Présences','بضغطة زر'],['النقاط والنتائج','Notes','لحظياً لأولياء الأمور'],['الأقساط','Frais','متابعة مالية واضحة'],['الجداول','Emplois du temps','للأساتذة والطلبة']].map(x=>`<div><b>${x[0]}</b><span lang="fr" style="font-size:13px;color:var(--warm)">${x[1]}</span><br><span style="font-size:15px">${x[2]}</span></div>`).join('');
+
+/* motion */
+$('#papers').innerHTML=[...Array(7)].map((_,i)=>`<div class="paper" style="left:${8+i*13}%;animation-delay:${i*.45}s !important"></div>`).join('');
+$('#orb').innerHTML=['الإدارة','الأساتذة','الأولياء','الطلبة'].map((t,i)=>`<span style="animation-delay:-${i*3}s !important">${t}</span>`).join('');
+const sc=[['الأسلوب الورقي','L’ère du papier · البومة زعلانة'],['التحول الرقمي','La transition · البومة تشرح'],['أربع فئات','Quatre utilisateurs · البومة متحمسة'],['منصة واحدة','Une plateforme · البومة فرحانة']];
+$('#steps').innerHTML=sc.map((s,i)=>`<button class="stp ${i?'':'on'}" data-i="${i}"><span class="n">0${i+1}</span><span><b>${s[0]}</b><small>${s[1]}</small></span><span class="bar"></span></button>`).join('');
+let si=0,playing=true,stT;
+function go(i){si=i;$$('.scene').forEach((s,j)=>s.classList.toggle('on',j===i));$$('.stp').forEach((s,j)=>{s.classList.remove('on');if(j===i){void s.offsetWidth;s.classList.add('on')}});clearTimeout(stT);if(playing)stT=setTimeout(()=>go((si+1)%4),4500)}
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('.stp');if(b)go(+b.dataset.i)});
+$('#play').addEventListener('click',()=>{playing=!playing;$('#story').classList.toggle('paused',!playing);$('#play').textContent=playing?'إيقاف مؤقت':'تشغيل';if(playing)go(si);else clearTimeout(stT)});
+go(0);
+
+/* rules */
+const tick=(c,k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+$('#dos').innerHTML=['استخدم ملفات الشعار المعتمدة وتبايناً قوياً ومسافات ثابتة.','حافظ على ملامح البومة واجعل لكل حالة في الواجهة اسماً أو أيقونة.','اكتب نصوصاً ثنائية اللغة مقروءة: العربية يميناً والفرنسية يساراً.'].map(t=>`<li>${tick('var(--ok)','check')}${t}</li>`).join('');
+$('#donts').innerHTML=['لا تشوّه الشعار ولا تضف ألواناً غير معتمدة.','لا تستخدم وضعيات زخرفية للبومة تقلل الوضوح.','لا توحِ بأن تلاميذ المدارس يملكون حسابات؛ ولي الأمر هو المسار المعتمد.'].map(t=>`<li>${tick('var(--bad)','x')}${t}</li>`).join('');
+$('#deliv').innerHTML=[['الشعار الرئيسي + الاسم ثنائي اللغة','#logo'],['أيقونة التطبيق','#icon'],['دليل الهوية','#colors'],['قالب منشورات التواصل','#marketing'],['البطاقة التعريفية للمؤسسات','#marketing'],['رموز الألوان والخطوط للواجهة','#type']].map(d=>`<li>${tick('var(--ok)','check')}<a href="${d[1]}">${d[0]}</a></li>`).join('');
+
+/* hero bubble */
+const hb=['مرحباً بكم!|ar','Bienvenue !|fr','من الورق إلى الشاشة|ar','Simple. Rapide. Bilingue.|fr','مدرسة أذكى كل يوم|ar'];let hi=0;
+function heroSay(){const [t,l]=hb[hi].split('|');const b=$('#heroBubble');b.style.opacity=0;setTimeout(()=>{b.textContent=t;l==='fr'?b.setAttribute('lang','fr'):b.removeAttribute('lang');b.style.opacity=1},300);hi=(hi+1)%hb.length}
+heroSay();setInterval(heroSay,3000);
+$('#heroOwl').addEventListener('click',()=>{const o=$('#heroOwl');o.src=OWL.excited;o.className='owl a-excited';setTimeout(()=>{o.src=OWL.wink;o.className='owl a-wave'},2200)});
+
+/* reveal */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>ro.observe(el));
+
+/* guide owl */
+let gT,curSec='';
+function guideSay(k,tip){const g=$('#gimg');g.src=OWL[k];g.className=ANIM[k];const [ar,fr]=tip.split('|');const gb=$('#gb');gb.innerHTML=`${ar}${fr?`<span lang="fr">${fr}</span>`:''}`;gb.classList.add('show');clearTimeout(gT);gT=setTimeout(()=>gb.classList.remove('show'),4200)}
+const secs=$$('[data-owl]');
+const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.target.id!==curSec){curSec=e.target.id||'f';guideSay(e.target.dataset.owl,e.target.dataset.tip);
+ $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -45% 0px'});
+secs.forEach(s=>so.observe(s));
+$('#gimg').addEventListener('click',()=>{const s=secs.find(x=>(x.id||'f')===curSec)||secs[0];guideSay(s.dataset.owl,s.dataset.tip)});
+}
+</script>
+<script>{const l=document.getElementById("lang");l.addEventListener("click",()=>{l.href=l.getAttribute("href").split("#")[0]+location.hash})}</script>
+</body>
+</html>
