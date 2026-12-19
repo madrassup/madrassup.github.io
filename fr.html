@@ -3,13 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Identité Madrassup · مدرس آب</title>
-<meta name="claude:search" content="Site en français présentant l’identité visuelle de Madrassup (مدرس آب), application de gestion des écoles et instituts. On y parcourt le logo, les couleurs, la typographie, l’icône, les supports marketing et le hibou mascotte animé dans ses humeurs : explique, content, triste, enthousiaste, fâché. Un brand book interactif aux tons bruns et orange.">
+<title>Brand book Madrassup</title>
+<meta name="description" content="Guide d’identité visuelle de Madrassup, application de gestion des écoles et instituts en Mauritanie : nom, logo, hibou, couleurs, typographie, interface, contenu et imprimés.">
+<meta name="claude:search" content="Guide d’identité visuelle de Madrassup, application de gestion des écoles et instituts en Mauritanie : nom, logo, hibou, couleurs, typographie, interface, contenu et imprimés.">
+<link rel="icon" href="a/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="a/apple-touch-icon.png">
+<link rel="alternate" hreflang="ar" href="index.html"><link rel="alternate" hreflang="fr" href="fr.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
-<style>
-@font-face{font-family:Elgharib;src:url(a/elgharib-500.ttf?v=3) format("truetype");font-weight:400 500;font-display:swap}
-@font-face{font-family:Elgharib;src:url(a/elgharib-700.ttf?v=3) format("truetype");font-weight:600 800;font-display:swap}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>@font-face{font-family:"Madrassup Arabic UI";src:url(a/madrassup-arabic-500.ttf) format("truetype");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Madrassup Arabic UI";src:url(a/madrassup-arabic-700.ttf) format("truetype");font-weight:600 800;font-display:swap}
+:root{--ar:"Madrassup Arabic UI","IBM Plex Sans Arabic","Noto Sans Arabic",Tahoma,sans-serif;--fr:"IBM Plex Sans","Noto Sans",system-ui,sans-serif}
+:lang(ar){font-family:var(--ar)}:lang(fr){font-family:var(--fr)}
+code,.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;direction:ltr;unicode-bidi:isolate}
+
 :root{color-scheme:light dark;
 --brown:#754426;--warm:#B87A4B;--cream:#F7E5C5;--orange:#F39A28;--navy:#263D4A;--off:#FBF8F2;
 --ok:#328565;--warn:#D99A28;--bad:#CF5E52;
@@ -18,9 +25,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
-[lang=ar]{font-family:Elgharib,"IBM Plex Sans Arabic",sans-serif;direction:rtl;text-align:left;line-height:1.7}
-.ar{font-family:Elgharib,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--font);overflow-x:clip}
+.o{line-height:1.6}
 h1,h2,h3{font-weight:700;line-height:1.15;color:var(--head);margin:0}
 h2{font-size:clamp(32px,5vw,48px)}
 h3{font-size:22px}
@@ -31,7 +37,7 @@ button{font:inherit;cursor:pointer}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 section{padding:88px 0;position:relative}
 .sh{display:flex;justify-content:space-between;align-items:end;gap:16px 40px;flex-wrap:wrap;margin-bottom:40px}
-.sh [lang=ar]{font-size:20px;font-weight:600;color:var(--warm)}
+.sh .o{font-size:20px;font-weight:600;color:var(--warm)}
 .lead{font-size:19px;max-width:62ch;color:var(--mute);margin-top:12px}
 .fr-note{font-size:15px;color:var(--mute);margin-top:6px}
 
@@ -58,7 +64,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .hero .lock .sep{width:3px;height:64px;border-radius:3px;background:var(--orange)}
 .hero .wmk{width:clamp(150px,16vw,215px)}
 .hero .tag{font-size:clamp(19px,2vw,22px);line-height:1.7;max-width:40ch;margin-top:22px;color:var(--navy)}
-.hero .tag-fr{font-size:15px;line-height:1.6;margin-top:12px;padding-top:12px;border-top:1px solid rgba(117,68,38,.2);color:var(--brown);max-width:46ch;text-align:left}
+.hero .tag-fr{font-size:15px;line-height:1.6;margin-top:12px;padding-top:12px;border-top:1px solid rgba(117,68,38,.2);color:var(--brown);max-width:46ch;text-align:start}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--brown);color:var(--off);text-decoration:none;font-weight:700;font-size:17px;transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -68,7 +74,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .stage .sun2{position:absolute;width:22%;aspect-ratio:1;border-radius:50%;background:var(--orange);opacity:.9;top:10%;right:6%;animation:float 6s ease-in-out infinite}
 .stage .owl{position:relative;width:min(66%,340px);z-index:2;margin-bottom:6%}
 .bubble{position:absolute;z-index:3;top:4%;left:2%;max-width:230px;background:var(--navy);color:var(--off);padding:12px 16px;border-radius:18px 18px 18px 4px;font-size:17px;box-shadow:0 10px 30px rgba(38,61,74,.25);min-height:52px;transition:opacity .3s}
-.bubble[lang=ar]{font-size:15px;border-radius:18px 18px 18px 4px}
+.bubble.o{font-size:15px;border-radius:18px 18px 18px 4px}
 .spark{position:absolute;z-index:1;color:var(--orange);animation:twinkle 2.4s ease-in-out infinite}
 .plane{position:absolute;z-index:1;width:54px;color:var(--warm);animation:fly 9s linear infinite}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stage{height:400px}.bubble{left:0}}
@@ -134,7 +140,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .mstage img{width:min(74%,400px);margin-bottom:8%;position:relative;z-index:2}
 .mstage .floor{position:absolute;bottom:7%;width:46%;height:22px;border-radius:50%;background:rgba(117,68,38,.12)}
 .mstage .mb{position:absolute;top:22px;right:22px;left:22px;z-index:3;background:var(--brown);color:var(--off);border-radius:18px;padding:12px 18px;font-size:18px}
-.mstage .mb [lang=ar]{font-size:15px;color:var(--cream);display:block}
+.mstage .mb .o{font-size:15px;color:var(--cream);display:block}
 .fx{position:absolute;inset:0;pointer-events:none;z-index:1}
 .fx i{position:absolute;display:block}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
@@ -160,7 +166,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .traits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .trait{border-radius:24px;padding:24px;background:rgba(251,248,242,.06);border:1px solid rgba(247,229,197,.14)}
 .trait .dot{width:44px;height:44px;border-radius:50%;margin-bottom:16px}
-.trait [lang=ar]{font-size:14px;color:var(--orange);font-weight:600}
+.trait .o{font-size:14px;color:var(--orange);font-weight:600}
 .tone{margin-top:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;background:var(--cream);color:var(--navy);border-radius:26px;padding:22px 26px}
 .tone img{width:110px}
 .tone h3{color:var(--brown)}
@@ -179,7 +185,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .lg.main img.w{width:min(340px,86%)}
 .lg.c2{grid-column:span 3}
 .lg.c1{grid-column:span 3}
-.arwm{font-family:Elgharib,sans-serif;direction:rtl;font-size:clamp(48px,6vw,72px);font-weight:700;color:var(--brown);line-height:1.1}
+.arwm{font-size:clamp(48px,6vw,72px);font-weight:700;color:var(--brown);line-height:1.1}
 .arwm span{color:var(--orange)}
 .bil{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center}
 .bil .sep{width:2px;align-self:stretch;background:var(--orange);border-radius:2px}
@@ -236,7 +242,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .dtop{display:flex;align-items:center;gap:10px}
 .dtop img{width:70px;transition:transform .3s}
 .dtop .m{flex:1;background:var(--cream);border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:15px;line-height:1.4}
-.dtop .m [lang=ar]{font-size:12px;display:block;color:var(--brown)}
+.dtop .m .o{font-size:12px;display:block;color:var(--brown)}
 .dh{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--brown);margin-top:4px}
 .dh small{font:500 12px "IBM Plex Sans",sans-serif;color:var(--warm)}
 .st{display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:8px 10px;box-shadow:0 1px 0 rgba(117,68,38,.1)}
@@ -257,13 +263,13 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .typ{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px}
 .tcard{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px;overflow:hidden}
 .tcard .lbl{font-size:15px;color:var(--warm);font-weight:700}
-.tbig{font-family:Elgharib,sans-serif;font-size:clamp(90px,14vw,170px);line-height:1;color:var(--head);font-weight:700;margin:10px 0}
+.tbig{font-size:clamp(90px,14vw,170px);line-height:1;color:var(--head);font-weight:700;margin:10px 0}
 .tbig span{color:var(--orange)}
-.alpha{font-family:Elgharib,sans-serif;direction:rtl;font-size:30px;line-height:1.5;color:var(--head);word-break:break-all}
+.alpha{font-size:30px;line-height:1.5;color:var(--head);word-break:break-all}
 .scale{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 .scale div{display:flex;align-items:baseline;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:8px}
 .scale code{font:500 13px "IBM Plex Sans",sans-serif;color:var(--warm);flex:none;width:86px;direction:ltr;text-align:start}
-.tester{width:100%;margin-top:14px;font:inherit;font-family:Elgharib,sans-serif;direction:rtl;font-size:22px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.tester{width:100%;margin-top:14px;font:inherit;font-size:22px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
 .wts{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .wts button{min-height:44px;padding:0 16px;border-radius:12px;border:2px solid var(--brown);background:none;color:var(--head)}
 .wts button.on{background:var(--brown);color:var(--off)}
@@ -286,11 +292,11 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .post.t1{background:var(--brown);color:var(--off)}
 .post.t2{background:var(--navy);color:var(--off)}
 .post .pt{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.15;max-width:12ch;position:relative;z-index:2}
-.post .pt[lang=ar]{font-size:clamp(24px,3.3vw,34px)}
+.post .pt.o{font-size:clamp(24px,3.3vw,34px)}
 .post .ps{font-size:17px;max-width:24ch;margin-top:10px;position:relative;z-index:2}
-.post .ps[lang=ar]{font-size:15px}
-.post .po{position:absolute;width:52%;bottom:-2%;left:-2%;z-index:1}
-.post[data-l=fr] .po{left:auto;right:-2%}
+.post .ps.o{font-size:15px}
+.post .po{position:absolute;width:52%;bottom:-2%;right:-2%;z-index:1}
+.post[data-l=ar] .po{right:auto;left:-2%}
 .post .pw{width:130px;position:relative;z-index:2}
 .post .pb{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:end}
 .post .pill{background:var(--orange);color:var(--navy);border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px}
@@ -315,14 +321,14 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:66px}
 .scene.on{opacity:1}
 .scene img{width:30%;margin-bottom:4%;position:relative;z-index:2}
 .scene .cap{position:absolute;top:6%;right:6%;left:6%;z-index:3;font-size:clamp(20px,3vw,32px);font-weight:700;color:var(--brown);line-height:1.2}
-.scene .cap [lang=ar]{font-size:clamp(14px,1.8vw,18px);display:block;color:var(--navy);font-weight:600}
+.scene .cap .o{font-size:clamp(14px,1.8vw,18px);display:block;color:var(--navy);font-weight:600}
 .s1{background:var(--cream)}.s2{background:var(--warm)}.s3{background:var(--navy)}.s4{background:var(--brown)}
 .s2 .cap,.s3 .cap,.s4 .cap{color:var(--off)}
-.s2 .cap [lang=ar],.s3 .cap [lang=ar],.s4 .cap [lang=ar]{color:var(--cream)}
+.s2 .cap .o,.s3 .cap .o,.s4 .cap .o{color:var(--cream)}
 .paper{position:absolute;top:0;width:34px;height:44px;background:#fff;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,.12);z-index:1}
 .paper::after{content:"";position:absolute;inset:8px 6px;background:repeating-linear-gradient(var(--line) 0 2px,transparent 2px 7px)}
 .scene.on .paper{animation:fall 3.2s linear infinite}
-.mini{position:absolute;z-index:1;width:30%;aspect-ratio:9/16;max-height:70%;background:var(--off);border-radius:18px;left:8%;bottom:10%;padding:10px;display:flex;flex-direction:column;gap:6px;box-shadow:0 14px 30px rgba(38,61,74,.25)}
+.mini{position:absolute;z-index:1;width:30%;aspect-ratio:9/16;max-height:70%;background:var(--off);border-radius:18px;right:8%;bottom:10%;padding:10px;display:flex;flex-direction:column;gap:6px;box-shadow:0 14px 30px rgba(38,61,74,.25)}
 .mini i{display:block;height:14px;border-radius:6px;background:var(--cream)}
 .mini i:nth-child(2){background:var(--ok);width:70%}.mini i:nth-child(3){background:var(--warn);width:50%}.mini i:nth-child(4){background:var(--bad);width:35%}
 .scene.on .mini{animation:pop .8s .3s both cubic-bezier(.3,1.5,.5,1)}
@@ -380,315 +386,535 @@ footer .bot{grid-column:1/-1;border-top:1px solid rgba(247,229,197,.2);padding:1
 #guide img{width:76px;pointer-events:auto;cursor:pointer;filter:drop-shadow(0 8px 14px rgba(38,61,74,.25))}
 #guide .gb{background:var(--navy);color:var(--off);padding:10px 14px;border-radius:16px 16px 4px 16px;font-size:15px;max-width:220px;line-height:1.45;margin-bottom:58px;opacity:0;transform:translateY(8px);transition:.35s;box-shadow:0 10px 24px rgba(38,61,74,.25)}
 #guide .gb.show{opacity:1;transform:none}
-#guide .gb [lang=ar]{font-size:12px;display:block;color:var(--cream)}
+#guide .gb .o{font-size:12px;display:block;color:var(--cream)}
 @media(max-width:600px){#guide img{width:64px}#guide .gb{margin-bottom:40px;max-width:170px;font-size:14px}}
 :root[data-theme=dark] #guide .gb{background:var(--cream);color:var(--navy)}
-:root[data-theme=dark] #guide .gb [lang=ar]{color:var(--brown)}
+:root[data-theme=dark] #guide .gb .o{color:var(--brown)}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 .lang{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;background:var(--brown);color:var(--off)!important;text-decoration:none;font:600 14px "IBM Plex Sans",sans-serif;direction:ltr}
 .lang:hover{background:var(--orange);color:var(--navy)!important}
 .lang svg{width:16px;height:16px}
+
+.lang{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;background:var(--brown);color:var(--off)!important;text-decoration:none;font-weight:600;font-size:15px}
+.lang:hover{background:var(--orange);color:var(--navy)!important}
+.lang svg{width:16px;height:16px}
+.brand .wm{height:24px;width:auto}
+.hero .wmk{width:clamp(240px,34vw,420px)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.box h3{margin-bottom:8px}
+.box p+p{margin-top:8px}
+.sub{font-size:24px;margin:48px 0 16px}
+.muted{color:var(--mute)}
+.small{font-size:14px}
+.tag2{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:2px 10px}
+.ok{background:rgba(50,133,101,.14);color:var(--ink)}
+.no{background:rgba(207,94,82,.14);color:var(--ink)}
+.okb{border:2px solid var(--ok)}.nob{border:2px solid var(--bad)}
+.ex{display:flex;flex-direction:column;gap:10px}
+.ex .row{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px}
+.ex .row b{flex:none}
+.ex .row svg{flex:none;width:20px;height:20px;margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-weight:700;color:var(--head);background:var(--soft)}
+.scroll{overflow-x:auto}
+.scroll table{min-width:560px}
+.chip2{display:inline-flex;align-items:center;gap:6px;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700}
+.chip2 svg{width:14px;height:14px}
+/* traits */
+.traits .trait h3{font-size:26px;margin-bottom:4px}
+.trait .what{margin-top:12px;font-size:16px;line-height:1.6}
+.trait .how{margin-top:12px;padding-top:12px;border-top:1px solid rgba(247,229,197,.18);font-size:14px;color:var(--cream)}
+.trait .ic{background:rgba(247,229,197,.12);color:var(--orange);margin-bottom:14px}
+/* name */
+.namebig{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;background:var(--cream);border-radius:28px;padding:40px 20px}
+.namebig img{height:clamp(54px,8vw,92px);width:auto}
+.spell{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.spell div{border-radius:16px;padding:16px;text-align:center;font-family:var(--fr);font-weight:700;font-size:22px;direction:ltr}
+.spell small{display:block;font-weight:500;font-size:13px;margin-top:4px}
+@media(max-width:700px){.spell{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sent{font-size:20px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.sent bdi{background:rgba(243,154,40,.22);border-radius:6px;padding:0 4px}
+/* logo */
+.lockups{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.lk{border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;border:1px solid var(--line);min-height:220px;text-align:center}
+.lk .cap{font-size:15px;opacity:.85}
+.lk .h{display:flex;align-items:center;gap:18px}
+.lk .h .o1{height:110px;width:auto}
+.lk .h .w1{height:46px;width:auto}
+.lk .v{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lk .v .o1{height:130px;width:auto}
+.lk .v .w1{height:34px;width:auto}
+@media(max-width:700px){.lockups{grid-template-columns:1fr}.lk .h .o1{height:76px}.lk .h .w1{height:30px}}
+.var3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.var3>div{border-radius:22px;padding:22px;display:flex;align-items:center;justify-content:center;gap:12px;min-height:130px}
+.var3 .o1{height:70px;width:auto}.var3 .w1{height:28px;width:auto}
+@media(max-width:700px){.var3{grid-template-columns:1fr}}
+.clear{position:relative;display:inline-flex;align-items:center;gap:14px;padding:46px;border:2px dashed var(--orange);border-radius:12px;background:repeating-linear-gradient(45deg,rgba(243,154,40,.08) 0 8px,transparent 8px 16px)}
+.clear .inner{display:flex;align-items:center;gap:14px;background:var(--bg);outline:1px solid var(--line)}
+.clear .o1{height:92px;width:auto}.clear .w1{height:38px;width:auto}
+.clear .x{position:absolute;font:700 14px var(--fr);color:var(--orange)}
+.mis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mis figure{margin:0;border-radius:18px;overflow:hidden;border:2px solid var(--bad);background:var(--card)}
+.mis .pv{height:120px;display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden}
+.mis .pv .o1{height:62px;width:auto}.mis .pv .w1{height:24px;width:auto}
+.mis figcaption{padding:10px 12px;font-size:14px;display:flex;gap:8px;align-items:flex-start;background:rgba(207,94,82,.1)}
+.mis figcaption svg{flex:none;width:18px;height:18px;color:var(--bad);margin-top:3px}
+@media(max-width:900px){.mis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.dl a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--head);text-decoration:none;font-weight:600;font-size:15px}
+.dl a:hover{border-color:var(--orange)}
+.dl a svg{width:18px;height:18px}
+/* icon */
+.adap{position:relative;width:220px;aspect-ratio:1;background:var(--cream);border-radius:8px;margin:auto}
+.adap img{position:absolute;inset:16%;width:68%;height:68%;object-fit:contain}
+.adap .safe{position:absolute;inset:16.7%;border:2px dashed var(--navy);border-radius:50%}
+.adap .keyl{position:absolute;inset:0;border:2px solid var(--line)}
+.splash{width:150px;aspect-ratio:9/19;border-radius:22px;background:var(--cream);border:6px solid var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;margin:auto}
+.splash img.o1{width:56%}.splash img.w1{width:60%}
+/* colours */
+.sw .t .codes{font-size:13px;line-height:1.5;color:var(--mute);direction:ltr;text-align:start}
+.wc td:nth-child(3){font-weight:700;direction:ltr}
+.samp{display:inline-flex;min-width:110px;justify-content:center;padding:6px 10px;border-radius:10px;font-weight:700}
+.chart{display:flex;flex-direction:column;gap:10px}
+.chart .r{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.chart .bar{display:flex;height:26px;border-radius:8px;overflow:hidden}
+.chart .bar span{display:grid;place-items:center;font:700 12px var(--fr);color:#fff;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin-top:12px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+.donut{width:150px;aspect-ratio:1;border-radius:50%;margin:auto;position:relative}
+.donut::after{content:"";position:absolute;inset:26%;border-radius:50%;background:var(--card)}
+/* type */
+.lt{display:flex;flex-direction:column;gap:8px}
+.lt .r{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.lt .r code{font-size:12px;color:var(--warm)}
+.stack{font-size:14px;background:var(--navy);color:var(--off);border-radius:14px;padding:14px;overflow-x:auto;direction:ltr;text-align:left;white-space:pre;margin:8px 0 0}
+/* UI kit */
+.kit{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.kit .st2{display:flex;flex-direction:column;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.b{min-height:44px;padding:0 20px;border-radius:12px;border:0;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:8px;cursor:default}
+.b.p{background:var(--brown);color:var(--off)}
+.b.p.h{background:#5e361e}
+.b.p.a{background:var(--brown);transform:scale(.97);box-shadow:inset 0 2px 0 rgba(0,0,0,.25)}
+.b.p.f{outline:3px solid var(--orange);outline-offset:3px}
+.b.d{background:var(--soft);color:var(--mute);opacity:.7}
+.b.s{background:transparent;color:var(--head);box-shadow:inset 0 0 0 2px var(--brown)}
+.b.c{background:var(--orange);color:var(--navy)}
+.b.e{background:var(--bad);color:#fff}
+.fld{display:flex;flex-direction:column;gap:6px;min-width:220px;flex:1}
+.fld label{font-size:14px;font-weight:700}
+.fld .in{min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:10px 14px;font-size:16px}
+.fld .in.f{border-color:var(--orange);box-shadow:0 0 0 3px rgba(243,154,40,.2)}
+.fld .in.e{border-color:var(--bad)}
+.fld .in.d{opacity:.55;background:var(--soft)}
+.fld .help{font-size:13px;color:var(--mute)}
+.fld .err{font-size:13px;color:var(--bad);font-weight:700;display:flex;gap:6px;align-items:center}
+.alert{display:flex;gap:12px;align-items:flex-start;border-radius:14px;padding:12px 14px;border-inline-start:5px solid;font-size:15px;background:var(--card)}
+.alert svg{flex:none;width:22px;height:22px;margin-top:2px}
+.alert.s{border-color:var(--ok)}.alert.s svg{color:var(--ok)}
+.alert.w{border-color:var(--warn)}.alert.w svg{color:var(--warn)}
+.alert.e{border-color:var(--bad)}.alert.e svg{color:var(--bad)}
+.alert.i{border-color:var(--navy)}.alert.i svg{color:var(--navy)}
+.tok{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.tok div{background:var(--orange);border-radius:3px}
+.rad{display:flex;gap:12px;flex-wrap:wrap}
+.rad div{width:86px;height:64px;background:var(--cream);border:2px solid var(--brown);display:grid;place-items:center;font-size:12px;color:var(--brown);font-family:var(--fr);font-weight:700}
+.shd{display:flex;gap:16px;flex-wrap:wrap}
+.shd div{width:130px;height:80px;border-radius:16px;background:var(--card);display:grid;place-items:center;font-size:13px;font-family:var(--fr)}
+.mirror{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mc{border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.mc .top{display:flex;align-items:center;gap:10px;font-weight:700}
+.mc .top svg{width:20px;height:20px}
+.mc .row{display:flex;align-items:center;gap:10px;border-radius:12px;padding:8px 10px}
+.mc .row .nm{flex:1}
+.mc .prog{height:8px;border-radius:8px;overflow:hidden}
+.mc .prog span{display:block;height:100%;width:68%;background:var(--orange)}
+.mc.l{background:var(--off);color:var(--navy);border:1px solid rgba(117,68,38,.16)}
+.mc.l .row,.mc.l .prog{background:#fff}
+.mc.dk{background:var(--navy);color:var(--off)}
+.mc.dk .row,.mc.dk .prog{background:rgba(251,248,242,.08)}
+@media(max-width:700px){.mirror{grid-template-columns:1fr}}
+/* owl in app */
+.oa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.oa .box{display:flex;flex-direction:column;gap:8px}
+.oa img{height:110px;width:auto;object-fit:contain;align-self:center}
+.oa .m{font-size:13px;color:var(--mute)}
+@media(max-width:900px){.oa{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* imagery */
+.img3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ph{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.ph .pic{height:150px;position:relative;display:grid;place-items:center;overflow:hidden}
+.ph .pic img{height:120px;width:auto}
+.ph .cap2{padding:12px 14px;font-size:14px}
+@media(max-width:800px){.img3{grid-template-columns:1fr}}
+/* messages */
+.msgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wa{background:#efe6d6;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:8px;color:var(--navy)}
+.wa .hd{font-weight:700;font-size:14px;display:flex;gap:8px;align-items:center}
+.wa .hd img{width:28px;height:28px;border-radius:50%;background:var(--cream)}
+.bub{background:#fff;border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.6;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.bub .meta{font:12px var(--fr);color:#7a8a93;text-align:end;margin-top:4px}
+.sms{background:var(--navy);border-radius:20px;padding:14px;color:var(--off);display:flex;flex-direction:column;gap:8px}
+.sms .bub{background:rgba(251,248,242,.12);color:var(--off);box-shadow:none}
+.push{background:var(--soft);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.push .nt{background:var(--card);border-radius:16px;padding:10px 12px;display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;font-size:14px;box-shadow:0 4px 14px rgba(38,61,74,.1)}
+.push .nt img{width:36px;height:36px;border-radius:9px;background:var(--cream)}
+.push .nt b{display:block;font-size:14px}
+@media(max-width:900px){.msgs{grid-template-columns:1fr}}
+/* print */
+.prints{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.pr{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.paper2{background:#fff;color:var(--navy);border-radius:6px;box-shadow:0 10px 28px rgba(38,61,74,.16);overflow:hidden;position:relative;font-size:10px;line-height:1.5}
+.a4{aspect-ratio:210/297;padding:8% 9%;display:flex;flex-direction:column;gap:6%}
+.a4 .lh{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--orange);padding-bottom:6px}
+.a4 .lh img{height:22px;width:auto}
+.a4 .lines i{display:block;height:5px;border-radius:3px;background:#eee8dc;margin:6px 0}
+.a4 .ft{margin-top:auto;border-top:1px solid #eee;padding-top:6px;font-size:8px;color:#8a7a6a;display:flex;justify-content:space-between}
+.bc{display:flex;gap:10px}
+.bc .paper2{aspect-ratio:85/55;flex:1;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.bc .front{background:var(--brown);color:var(--off);align-items:center;justify-content:center}
+.bc .front img.o1{height:44%;width:auto}.bc .front img.w1{height:16%;width:auto}
+.rc table{font-size:9px}.rc th,.rc td{padding:3px 4px}
+.sign{aspect-ratio:3/1;background:var(--brown);border-radius:8px;display:flex;align-items:center;gap:14px;padding:0 6%;color:var(--off)}
+.sign img.o1{height:70%;width:auto}.sign img.w1{height:26%;width:auto}
+.sign .nm2{margin-inline-start:auto;text-align:end;font-size:13px;line-height:1.4}
+@media(max-width:900px){.prints{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prints{grid-template-columns:1fr}}
+.sizes2{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end}
+.sizes2 figure{margin:0;display:flex;flex-direction:column;gap:6px;font-size:13px;align-items:center;text-align:center}
+.sizes2 .fr2{background:var(--cream);border:2px solid var(--brown);border-radius:8px;display:grid;place-items:center;color:var(--brown);font:700 12px var(--fr)}
+/* motion tokens */
+.ease{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ease .box{display:flex;flex-direction:column;gap:8px}
+.track{height:36px;border-radius:10px;background:var(--soft);position:relative;overflow:hidden}
+.track i{position:absolute;top:6px;inset-inline-start:6px;width:24px;height:24px;border-radius:50%;background:var(--orange);animation:mv 2.4s infinite alternate}
+@keyframes mv{to{inset-inline-start:calc(100% - 30px)}}
+@media(max-width:900px){.ease{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tree{font-size:13px;line-height:1.55;background:var(--navy);color:var(--off);border-radius:18px;padding:18px;white-space:pre;overflow-x:auto;direction:ltr;text-align:left}
+.chg{counter-reset:c;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.chg li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;display:flex;gap:10px}
+.chg li::before{counter-increment:c;content:counter(c);flex:none;width:28px;height:28px;border-radius:8px;background:var(--orange);color:var(--navy);display:grid;place-items:center;font:700 13px var(--fr)}
+@media(max-width:800px){.chg{grid-template-columns:1fr}}
+.note2{font-size:14px;color:var(--mute);margin-top:10px}
+
+h1,h2,h3{font-family:var(--fr)}
+.o{text-align:left}
+.tbig,.alpha,.tester,.arwm{font-family:var(--ar)}
 </style>
 </head>
 <body>
-
-<nav><div class="wrap">
-  <a class="lang" id="lang" href="index.html" hreflang="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span lang="ar" style="font-family:Elgharib,sans-serif;font-size:16px">العربية</span></a>
-  <a class="brand" href="#top" aria-label="Madrassup"><img src="a/owl-logo.webp" alt=""><picture><source srcset="a/wordmark-light.webp" media="(prefers-color-scheme: dark)"><img class="wm" src="a/wordmark.webp" alt="Madrassup"></picture></a>
-  <div class="links" id="links">
-    <a href="#brief">Le projet</a><a href="#users">Utilisateurs</a><a href="#owl">Le hibou</a><a href="#personality">Personnalité</a><a href="#logo">Logo</a><a href="#icon">Icône</a><a href="#colors">Couleurs</a><a href="#type">Typographie</a><a href="#icons">Éléments</a><a href="#marketing">Marketing</a><a href="#motion">Motion</a><a href="#rules">Règles</a>
-  </div>
-</div></nav>
-
-<header class="hero" id="top" data-owl="happy" data-tip="Bonjour ! Je suis le hibou de Madrassup, votre guide.|أهلاً بكم في الجولة">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Brand book · <span lang="ar" style="display:inline">دليل الهوية البصرية</span></span>
-      <div class="lock"><h1><img src="a/wordmark.webp" alt="Madrassup" style="width:clamp(190px,25vw,320px)"></h1><div class="sep"></div><span class="ar" lang="ar" style="white-space:nowrap;font-size:clamp(32px,4vw,50px);font-weight:700;color:var(--brown);line-height:1.1">مدرس <span style="color:var(--orange)">آب</span></span></div>
-      <p class="tag">La plateforme numérique qui fait passer les écoles et instituts de Mauritanie du papier à l’écran, en arabe et en français.</p>
-      <p class="tag-fr" lang="ar" style="text-align:left">منصة رقمية لإدارة المدارس والمعاهد، بالعربية والفرنسية.</p>
-      <div class="cta"><a class="btn" href="#owl">Découvrir le hibou</a><a class="btn alt" href="#colors">Couleurs et typographie</a></div>
-    </div>
-    <div class="stage">
-      <div class="sun"></div><div class="sun2"></div>
-      <svg class="spark" style="top:22%;left:8%;width:30px" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
-      <svg class="spark" style="top:46%;right:4%;width:20px;animation-delay:.8s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
-      <svg class="spark" style="top:58%;left:4%;width:16px;animation-delay:1.4s;color:var(--warm)" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
-      <svg class="plane" style="top:30%;right:0" viewBox="0 0 48 48"><path fill="currentColor" d="M44 4 4 21l14 5 3 14 7-10 10 7z" opacity=".9"/><path fill="var(--cream)" d="m18 26 26-22-16 26z"/></svg>
-      <img class="owl a-wave" id="heroOwl" src="a/owl-logo.webp" alt="Le hibou Madrassup salue">
-      <div class="bubble" id="heroBubble">Bienvenue !</div>
-    </div>
-  </div>
-</header>
-
-<section id="brief" data-owl="explain" data-tip="L’idée : passer du papier à un système numérique rapide.|من الورق إلى الرقمي">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Le projet</h2></div><span lang="ar">ملخص المشروع</span></div>
-    <div class="brief">
-      <div class="copy rv">
-        <p class="big">Madrassup est une plateforme numérique bilingue de gestion des écoles privées, des instituts éducatifs et professionnels, des centres de formation et de langues en Mauritanie.</p>
-        <p>La plateforme accompagne le passage d’une administration papier traditionnelle vers un système numérique moderne, simple et rapide, en arabe et en français.</p>
-        <p lang="ar">تنقل المنصة المؤسسات من التسيير الورقي التقليدي إلى نظام رقمي عصري، سهل وسريع.</p>
-      </div>
-      <div class="promise rv">
-        <div class="txt"><div class="k">La promesse · <span lang="ar" style="display:inline">وعد العلامة</span></div><h3 style="font-family:'IBM Plex Sans',sans-serif">Une gestion quotidienne plus organisée, plus connectée et plus accessible.</h3></div>
-        <div class="txt"><div class="k">Positionnement · <span lang="ar" style="display:inline">التموضع</span></div><p>La confiance académique rencontre une expérience numérique chaleureuse.</p><p lang="ar" style="color:var(--cream);font-size:15px;margin-top:4px">رصانة أكاديمية تلتقي بتجربة رقمية ودودة.</p></div>
-        <img class="a-explain" src="a/owl-explain.webp" alt="">
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="users" style="padding-top:20px" data-owl="excited" data-tip="Quatre profils, une seule expérience cohérente !|أربع فئات وتجربة واحدة">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Une plateforme, quatre parcours</h2><p class="lead">Des droits et des écrans différents pour chaque profil, avec une identité unique et cohérente.</p></div><span lang="ar">منصة واحدة، أربع رحلات</span></div>
-    <div class="users" id="usersGrid"></div>
-    <div class="note rv"><img class="a-explain" src="a/owl-explain.webp" alt=""><p>Les élèves des écoles n’ont pas de compte : la communication passe uniquement par le parent. Les étudiants des instituts, eux, suivent leur compte directement.<br><span lang="ar" style="font-size:15px;display:block">تلاميذ المدارس لا يملكون حسابات؛ التواصل مع ولي الأمر فقط.</span></p></div>
-  </div>
-</section>
-
-<section id="owl" class="mascot" data-owl="wink" data-tip="Me voici dans toutes mes humeurs, essayez les boutons !|جرّبوا الأزرار">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Le hibou mascotte</h2><p class="lead">Le hibou est l’élément central de l’identité et le personnage visuel principal. On préserve sa silhouette reconnaissable, ses yeux expressifs, ses tons brun et crème, et son nœud papillon orange.</p></div><span lang="ar">شخصية البومة</span></div>
-    <div class="moods">
-      <div class="mstage rv" id="mstage">
-        <div class="mb" id="mbub"></div>
-        <div class="fx" id="mfx"></div>
-        <div class="floor"></div>
-        <img id="mimg" src="a/owl-explain.webp" alt="">
-      </div>
-      <div class="rv">
-        <div class="tabs" role="tablist" id="mtabs"></div>
-        <div class="mdesc" id="mdesc"></div>
-        <div class="rule"><img src="a/owl-logo.webp" alt="" style="width:56px"><div><b>Règle du hibou :</b> amical, pas enfantin. Professionnel, pas distant.<span lang="ar" style="display:block;font-size:15px;color:var(--cream)">ودودة لا طفولية، ومهنية لا متعالية.</span></div></div>
-      </div>
-    </div>
-    <div class="gallery" id="gallery"></div>
-  </div>
-</section>
-
-<section id="personality" class="dark" data-owl="explain" data-tip="On parle clairement, de façon rassurante et simple.|بوضوح وطمأنينة">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Personnalité de marque</h2><p class="lead">Quatre traits guident chaque décision de design, de l’écran à la publication.</p></div><span lang="ar" style="color:var(--orange)">شخصية العلامة</span></div>
-    <div class="traits" id="traits"></div>
-    <div class="tone rv">
-      <img class="a-explain" src="a/owl-explain.webp" alt="">
-      <div>
-        <h3>Ton de voix</h3>
-        <p>Clair, rassurant, utile et direct. On évite l’humour excessif et le jargon technique compliqué.</p>
-        <p lang="ar" style="font-size:16px">واضحة، مطمئنة، مفيدة ومباشرة.</p>
-        <div class="say">
-          <div class="y">✓ Présences de la classe enregistrées.</div>
-          <div class="n">✗ Waouh !! Présences validées, champion 🎉🎉</div>
-          <div class="y">✓ Paiement reçu. Merci !</div>
-          <div class="n">✗ Transaction API 200 OK validée.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="logo" data-owl="happy" data-tip="Le logo complet : le hibou et le nom dans les deux langues.|الشعار الرئيسي">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Système de logo</h2><p class="lead">Le hibou en couleurs avec le nom bilingue forme la signature principale, partout où l’espace le permet.</p></div><span lang="ar">نظام الشعار</span></div>
-    <div class="logos">
-      <div class="lg main rv">
-        <img class="o a-float" src="a/owl-logo.webp" alt="Le hibou Madrassup">
-        <div class="bil"><img class="w" src="a/wordmark.webp" alt="Madrassup"><div class="sep"></div><div class="arwm">مدرس <span>آب</span></div></div>
-        <div class="cap">Logo principal · <span lang="ar" style="display:inline">الشعار الرئيسي</span></div>
-      </div>
-      <div class="lg c1 rv" style="background:var(--card)"><img src="a/wordmark.webp" alt="Madrassup" style="width:min(320px,100%)"><div class="cap">Logotype latin · <span lang="ar" style="display:inline">الاسم اللاتيني</span></div></div>
-      <div class="lg c2 rv" style="background:var(--card)"><div class="arwm">مدرس <span>آب</span></div><div class="cap">Logotype arabe · <span lang="ar" style="display:inline">الاسم العربي</span></div></div>
-    </div>
-    <div class="var-row">
-      <div class="var rv" style="background:var(--cream)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark.webp" alt="Madrassup"></div>
-      <div class="var rv" style="background:var(--brown)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark-light.webp" alt="Madrassup"></div>
-      <div class="var rv" style="background:var(--navy)"><img class="o" src="a/owl-logo.webp" alt=""><img class="w" src="a/wordmark-light.webp" alt="Madrassup"></div>
-    </div>
-    <p class="fr-note">Versions validées : logo complet bilingue, logotype latin, logotype arabe, hibou seul, et déclinaisons sur fond clair et sombre.</p>
-  </div>
-</section>
-
-<section id="icon" style="background:var(--soft)" data-owl="excited" data-tip="Une icône lisible, même en tout petit !|واضحة في أصغر حجم">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Icône d’application</h2><p class="lead">Le hibou seul, centré, sur un fond simple et sans petit texte, pour rester reconnaissable aux plus petites tailles.</p></div><span lang="ar">أيقونة التطبيق</span></div>
-    <div class="icons">
-      <div class="rv">
-        <div class="ai">
-          <figure><div class="sq" style="background:var(--cream)"><img src="a/owl-logo.webp" alt=""></div><figcaption>Claire</figcaption></figure>
-          <figure><div class="sq" style="background:var(--brown)"><img src="a/owl-logo.webp" alt=""></div><figcaption>Sombre</figcaption></figure>
-          <figure><div class="sq" style="background:var(--navy)"><img src="a/owl-logo.webp" alt=""></div><figcaption>Contraste</figcaption></figure>
-        </div>
-        <div class="sizes" id="sizes"></div>
-        <div class="dd">
-          <div style="background:rgba(50,133,101,.14)">✓ Le hibou seul, centré, sur un fond simple.</div>
-          <div style="background:rgba(207,94,82,.14)">✗ Symboles en plus, contours fins, ombres complexes ou second point focal.</div>
-        </div>
-      </div>
-      <div class="phone rv"><div class="screen" id="homescreen"></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="colors" data-owl="explain" data-tip="Cliquez sur une couleur pour copier son code.|اضغطوا لنسخ اللون">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Système de couleurs</h2><p class="lead">Le brun du hibou pour la confiance, l’orange pour l’action, le bleu nuit pour la profondeur et le contraste. Cliquez sur une couleur pour copier son code.</p></div><span lang="ar">نظام الألوان</span></div>
-    <div class="pal" id="pal"></div>
-    <div class="ratio rv" aria-label="Proportions d’usage des couleurs">
-      <div style="flex:40;background:var(--off);color:var(--navy);box-shadow:inset 0 0 0 1px var(--line)">40%</div>
-      <div style="flex:20;background:var(--cream);color:var(--brown)">20%</div>
-      <div style="flex:18;background:var(--brown)">18%</div>
-      <div style="flex:10;background:var(--warm)">10%</div>
-      <div style="flex:7;background:var(--navy)">7%</div>
-      <div style="flex:5;background:var(--orange);color:var(--navy)">5%</div>
-    </div>
-    <p class="fr-note">Proportions suggérées : les fonds clairs dominent, l’orange est réservé aux boutons d’action et aux alertes importantes.</p>
-
-    <div class="func">
-      <div class="rv">
-        <h3 style="font-size:30px">Couleurs fonctionnelles de l’interface</h3>
-        <p class="lead" style="margin-bottom:20px">On ne s’appuie jamais sur la couleur seule : chaque statut a un libellé et une icône. Modifiez les présences dans le téléphone et regardez le hibou.</p>
-        <div class="fc" id="fc"></div>
-      </div>
-      <div class="dphone rv"><div class="dscreen" id="demo"></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="type" style="background:var(--soft)" data-owl="explain" data-tip="Des typos claires et agréables sur mobile.|خطوط واضحة على الشاشات">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Typographie</h2><p class="lead">IBM Plex Sans pour le français et les textes latins. Pour l’arabe, la police « Elgharib Hayyakum Allah Taweel » en deux graisses : Medium et Bold.</p></div><span lang="ar">الخطوط</span></div>
-    <div class="typ">
-      <div class="tcard rv">
-        <div class="lbl">IBM Plex Sans · Français</div>
-        <div style="font-size:clamp(70px,10vw,130px);font-weight:700;color:var(--head);line-height:1;margin:10px 0">Aa <span style="color:var(--orange)">Éé</span></div>
-        <div style="font-size:26px;line-height:1.5;color:var(--head);word-break:break-all">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz àâçéèêëîïôùûü 0123456789</div>
-        <div class="scale">
-          <div><code>H1 · 52/700</code><span style="font-size:32px;font-weight:700;color:var(--head)">Titre principal</span></div>
-          <div><code>H2 · 32/700</code><span style="font-size:24px;font-weight:700;color:var(--head)">Sous-titre</span></div>
-          <div><code>Body · 17/400</code><span>Texte courant</span></div>
-          <div><code>Label · 14/500</code><span style="font-size:14px;font-weight:500">Libellé</span></div>
-        </div>
-      </div>
-      <div class="tcard rv">
-        <div class="lbl">Elgharib Hayyakum Allah Taweel · Arabe</div>
-        <div class="tbig">أب <span>ج</span></div>
-        <div class="alpha">ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ٠١٢٣٤٥٦٧٨٩</div>
-        <div class="wts" id="wts"><button class="on" data-w="500">Medium 500</button><button data-w="700">Bold 700</button></div>
-        <input class="tester" id="tester" value="مدرس آب، إدارة تعليمية ذكية" aria-label="Essayez la police arabe">
-      </div>
-    </div>
-    <p class="fr-note">L’arabe s’aligne à droite, le français à gauche, avec la même hiérarchie, les mêmes espacements et les mêmes éléments visuels.</p>
-  </div>
-</section>
-
-<section id="icons" data-owl="happy" data-tip="Des icônes simples, un seul trait, des angles arrondis.|أيقونات بخط واحد">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Éléments graphiques et icônes</h2><p class="lead">Formes arrondies, courbes douces, détails inspirés des plumes et étincelles discrètes. Des icônes à trait unique avec des angles cohérents.</p></div><span lang="ar">العناصر البصرية</span></div>
-    <div class="icset" id="icset"></div>
-    <div class="shapes rv" aria-hidden="true">
-      <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="var(--cream)"/><circle cx="32" cy="32" r="12" fill="var(--orange)"/></svg>
-      <svg viewBox="0 0 64 64"><path d="M32 4c2 15 13 26 28 28-15 2-26 13-28 28C30 45 19 34 4 32 19 30 30 19 32 4z" fill="var(--orange)"/></svg>
-      <svg viewBox="0 0 64 64"><path d="M10 54C10 26 28 10 54 10 50 34 36 50 10 54z" fill="var(--warm)"/><path d="M12 52 44 20" stroke="var(--cream)" stroke-width="3" stroke-linecap="round"/></svg>
-      <svg viewBox="0 0 64 64"><path d="M6 40q13-14 26 0t26 0" stroke="var(--brown)" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M6 28q13-14 26 0t26 0" stroke="var(--cream)" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
-      <svg viewBox="0 0 64 64"><path d="M8 26 32 14l24 12-24 12z" fill="var(--brown)"/><path d="M18 31v12q14 8 28 0V31" fill="none" stroke="var(--warm)" stroke-width="4" stroke-linecap="round"/></svg>
-      <svg viewBox="0 0 64 64"><path d="M56 8 8 28l18 6 4 18 8-12 12 8z" fill="var(--navy)"/><path d="m26 34 30-26-18 32z" fill="var(--warm)"/></svg>
-    </div>
-  </div>
-</section>
-
-<section id="marketing" style="background:var(--soft)" data-owl="excited" data-tip="Changez le modèle et la langue de la publication !|غيّروا القالب واللغة">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Supports marketing</h2><p class="lead">Un modèle de publication pour les réseaux sociaux en trois fonds et deux langues, et une fiche de présentation pour les directeurs d’écoles et d’instituts.</p></div><span lang="ar">المواد التسويقية</span></div>
-    <div class="mk">
-      <div class="rv">
-        <div class="ctl" id="pctl"></div>
-        <div class="post t0" id="post" data-l="fr"></div>
-      </div>
-      <div class="rv">
-        <div class="ctl"><span style="align-self:center">Fiche de présentation · <span lang="ar" style="display:inline">البطاقة التعريفية</span></span></div>
-        <div class="prof">
-          <div class="ph"><img class="a-explain" src="a/owl-explain.webp" alt=""><div><h3 style="font-family:'IBM Plex Sans',sans-serif">Madrassup pour votre établissement</h3><p>Tout ce dont l’école ou l’institut a besoin, sur une seule plateforme.</p><p lang="ar" style="font-size:15px">كل ما تحتاجه مؤسستك، في منصة واحدة.</p></div></div>
-          <div class="pbd" id="pbd"></div>
-          <div class="pf"><div><b style="color:var(--head)">Français · <span lang="ar" style="display:inline">عربي</span></b><br><span style="font-size:14px;color:var(--mute)">Écoles privées, instituts, centres de formation et de langues</span></div><img src="a/wordmark.webp" alt="Madrassup" style="width:150px"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="motion" class="dark" data-owl="explain" data-tip="L’histoire du motion en quatre scènes.|القصة في أربعة مشاهد">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Direction motion design</h2><p class="lead">On commence par la lourdeur du papier, puis la transition numérique, puis les quatre profils, et on termine sur une plateforme unique et bilingue.</p></div><span lang="ar" style="color:var(--orange)">توجه الموشن جرافيك</span></div>
-    <div class="story" id="story">
-      <div class="scr rv" id="scr">
-        <div class="scene s1 on">
-          <div class="cap">L’ère du papier<span lang="ar">الأسلوب الورقي</span></div>
-          <div id="papers"></div>
-          <img class="a-sad" src="a/owl-sad.webp" alt="">
-        </div>
-        <div class="scene s2">
-          <div class="cap">La transition<span lang="ar">التحول الرقمي</span></div>
-          <div class="mini" style="left:auto;right:8%"><i></i><i></i><i></i><i></i><i></i></div>
-          <img class="a-explain" src="a/owl-explain.webp" alt="" style="margin-inline-end:30%">
-        </div>
-        <div class="scene s3">
-          <div class="cap">Quatre utilisateurs<span lang="ar">أربع فئات</span></div>
-          <div class="orb" id="orb"></div>
-          <img class="a-excited" src="a/owl-excited.webp" alt="" style="width:26%">
-        </div>
-        <div class="scene s4">
-          <div class="cap">Une seule plateforme<span lang="ar">منصة واحدة</span></div>
-          <img class="o4 a-happy" src="a/owl-happy.webp" alt="" style="width:26%">
-          <img class="wmk2" src="a/wordmark-light.webp" alt="Madrassup">
-        </div>
-      </div>
-      <div>
-        <div class="steps" id="steps"></div>
-        <div class="ctl"><button id="play" style="background:transparent;color:var(--off);border-color:rgba(247,229,197,.3)">Pause</button></div>
-      </div>
-    </div>
-    <div class="mrules">
-      <div class="rv"><b>Transitions fluides</b><br>Un mouvement utile, qui démarre et se termine en douceur.</div>
-      <div class="rv"><b>Démonstrations d’interface claires</b><br>On montre le vrai écran et l’étape d’usage.</div>
-      <div class="rv"><b>Gestes mesurés</b><br>Le hibou bouge pour transmettre un sens, pas pour décorer. Textes arabe et français lisibles.</div>
-    </div>
-  </div>
-</section>
-
-<section id="rules" data-owl="angry" data-tip="Attention ! Ne déformez pas le logo, n’ajoutez pas de couleurs.|انتبهوا للأخطاء">
-  <div class="wrap">
-    <div class="sh rv"><div><h2>Règles d’usage</h2></div><span lang="ar">قواعد الاستخدام</span></div>
-    <div class="rules">
-      <div class="rcol do rv"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>À faire</h3>
-        <ul id="dos"></ul><img class="a-happy" src="a/owl-happy.webp" alt=""></div>
-      <div class="rcol no rv"><h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>À éviter</h3>
-        <ul id="donts"></ul><img class="a-angry" src="a/owl-angry.webp" alt=""></div>
-    </div>
-    <div class="deliv rv"><h3>Livrables</h3><ol id="deliv"></ol></div>
-  </div>
-</section>
-
-<footer data-owl="happy" data-tip="Merci pour la visite, à bientôt !|شكراً لكم، إلى اللقاء">
-  <div class="wrap">
-    <div>
-      <h2>Une journée scolaire plus intelligente.</h2>
-      <p lang="ar">مدرسة أذكى، يوماً بعد يوم.</p>
-      <img class="wl" src="a/wordmark-light.webp" alt="Madrassup">
-    </div>
-    <img class="o a-wave" src="a/owl-happy.webp" alt="Le hibou dit au revoir">
-    <div class="bot"><span>Brand book · Madrassup · 2026</span><span lang="ar">دليل الهوية · مدرس آب · ٢٠٢٦</span></div>
-  </div>
-</footer>
-
-<div id="guide" aria-live="polite"><img id="gimg" src="a/owl-logo.webp" alt="Le hibou guide"><div class="gb" id="gb"></div></div>
-
-<script>
-{
+<nav aria-label="Sections du guide"><div class="wrap"><a class="lang" id="lang" href="index.html" hreflang="ar" aria-label="النسخة العربية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span lang="ar" dir="rtl">العربية</span></a><a class="brand" href="#top" aria-label="Madrassup"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><picture><source srcset="a/wordmark-light.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="a/wordmark.svg" alt="Madrassup"></picture></a><div class="links" id="links"><a href="#brief">Le projet</a><a href="#owl">Le hibou</a><a href="#personality">Personnalité</a><a href="#name">Le nom</a><a href="#logo">Logo</a><a href="#icon">Icône</a><a href="#colors">Couleurs</a><a href="#type">Typographie</a><a href="#ui">Interface</a><a href="#content">Contenu</a><a href="#marketing">Marketing et print</a><a href="#motion">Motion</a><a href="#rules">Règles et livrables</a></div></div></nav><header class="hero" id="top" data-owl="happy" data-tip="Bonjour ! Je suis le hibou de Madrassup, votre guide.|أهلاً بكم!">
+<div class="wrap"><div>
+<span class="eyebrow">Brand book · <span class="o " lang="ar" dir="rtl" style="display:inline">دليل الهوية البصرية</span></span>
+<h1 style="margin:6px 0 0"><img class="wmk" src="a/wordmark.svg" alt="Madrassup"></h1>
+<p class="tag">La plateforme numérique qui fait passer les écoles et instituts de Mauritanie du papier à l’écran, en arabe et en français.</p>
+<p class="o tag-fr" lang="ar" dir="rtl">منصة رقمية تنقل المدارس والمعاهد في موريتانيا من الورق إلى الشاشة، بالعربية والفرنسية.</p>
+<div class="cta"><a class="btn" href="#owl">Découvrir le hibou</a><a class="btn alt" href="#rules">Livrables et fichiers</a></div>
+</div>
+<div class="stage">
+<div class="sun"></div><div class="sun2"></div>
+<svg class="spark" style="top:22%;inset-inline-end:8%;width:30px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+<svg class="spark" style="top:46%;inset-inline-start:4%;width:20px;animation-delay:.8s" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></svg>
+<svg class="plane" style="top:30%;right:0" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M44 4 4 21l14 5 3 14 7-10 10 7z" opacity=".9"/><path fill="var(--cream)" d="m18 26 26-22-16 26z"/></svg>
+<img class="owl a-wave" id="heroOwl" src="a/owl-logo.webp" alt="Le hibou Madrassup fait un clin d’œil, entouré d’une toque et d’un avion en papier">
+<div class="bubble" id="heroBubble" aria-live="polite"></div>
+</div></div></header><section id="brief" data-owl="explain" data-tip="L’idée : passer du papier à un système numérique rapide.|من الورق إلى الرقمي.">
+<div class="wrap"><div class="sh rv"><div><h2>Le projet</h2></div><span class="o " lang="ar" dir="rtl">ملخص المشروع</span></div>
+<div class="brief">
+<div class="copy rv">
+<p class="big">Madrassup est une plateforme numérique bilingue de gestion des écoles privées, des instituts éducatifs et professionnels, et des centres de formation et de langues en Mauritanie.</p>
+<p>La plateforme fait passer les établissements d’une gestion papier traditionnelle à un système numérique moderne, simple et rapide, en arabe et en français.</p>
+<p class="o " lang="ar" dir="rtl">تنقل المنصة المؤسسات من التسيير الورقي التقليدي إلى نظام رقمي عصري، سهل وسريع، بالعربية والفرنسية.</p>
+</div>
+<div class="promise rv">
+<div class="txt"><div class="k">La promesse · <span class="o " lang="ar" dir="rtl" style="display:inline">وعد العلامة</span></div><h3>Une gestion quotidienne plus organisée, plus connectée et plus accessible.</h3></div>
+<div class="txt"><div class="k">Positionnement · <span class="o " lang="ar" dir="rtl" style="display:inline">التموضع</span></div><p>La rigueur académique rencontre une expérience numérique chaleureuse.</p><p class="o " lang="ar" dir="rtl" style="color:var(--cream);font-size:15px;margin-top:4px">رصانة أكاديمية تلتقي بتجربة رقمية ودودة.</p></div>
+<img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette">
+</div></div>
+<div class="sub rv" style="margin-top:56px"><h3>Une plateforme, quatre parcours</h3></div>
+<div class="users" id="usersGrid"></div>
+<div class="note rv"><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"><p>Les élèves des écoles n’ont pas de compte : la communication passe uniquement par le parent. Les étudiants des instituts suivent leur compte directement.<span class="o " lang="ar" dir="rtl" style="font-size:14px;display:block">تلاميذ المدارس لا يملكون حسابات؛ التواصل يتم مع ولي الأمر فقط. أما طلبة المعاهد فيتابعون حساباتهم مباشرة.</span></p></div>
+</div></section><section id="owl" class="mascot" data-owl="wink" data-tip="Me voici dans toutes mes humeurs, essayez les boutons !|جرّبوا الأزرار!">
+<div class="wrap"><div class="sh rv"><div><h2>Le hibou mascotte</h2><p class="lead">Le hibou est l’élément central de l’identité et le personnage visuel principal. On préserve sa silhouette reconnaissable, ses yeux expressifs, ses tons brun et crème et son nœud papillon orange.</p></div><span class="o " lang="ar" dir="rtl">البومة</span></div>
+<div class="moods">
+<div class="mstage rv" id="mstage"><div class="mb" id="mbub" aria-live="polite"></div><div class="fx" id="mfx"></div><div class="floor"></div><img id="mimg" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"></div>
+<div class="rv"><div class="tabs" role="tablist" id="mtabs"></div><div class="mdesc" id="mdesc"></div>
+<div class="rule"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo" style="width:48px"><div><b>Règle du hibou :</b> amical, pas enfantin. Professionnel, pas distant.<span class="o " lang="ar" dir="rtl" style="display:block;font-size:14px;color:var(--cream)">ودودة لا طفولية، ومهنية لا متعالية.</span></div></div>
+</div></div>
+<div class="gallery" id="gallery"></div>
+</div></section><section id="personality" class="dark" data-owl="explain" data-tip="Quatre traits guident tout ce que nous écrivons et dessinons.|أربع صفات.">
+<div class="wrap"><div class="sh rv"><div><h2>Personnalité de marque</h2><p class="lead">Quatre traits guident chaque décision de design et d’écriture, de l’écran de l’application à la publication.</p></div><span class="o " lang="ar" dir="rtl">شخصية العلامة</span></div>
+<div class="traits"><div class="trait rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></svg></span><h3>Académique</h3><span class="o " lang="ar" dir="rtl">أكاديمية</span><p class="what"><b>Crédible et structurée.</b> Nous parlons avec la précision d’un enseignant : informations exactes, termes pédagogiques clairs, contenus bien ordonnés.</p><p class="how">À l’écran : titres clairs, chiffres et résultats exacts, aucune exagération.</p></div><div class="trait rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Professionnelle</h3><span class="o " lang="ar" dir="rtl">مهنية</span><p class="what"><b>Fiable et efficace.</b> Nous respectons le temps du directeur, de l’enseignant et du parent : chaque écran remplit une tâche, en un minimum d’étapes.</p><p class="how">À l’écran : confirmation après chaque action, messages d’erreur qui donnent la solution.</p></div><div class="trait rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><h3>Technologique</h3><span class="o " lang="ar" dir="rtl">تقنية</span><p class="what"><b>Moderne et intuitive.</b> Une technologie moderne cachée derrière une expérience simple : pas de jargon, pas de réglages compliqués.</p><p class="how">À l’écran : mouvement utile, chargement rapide, bon fonctionnement sur les téléphones modestes.</p></div><div class="trait rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><h3>Humaine</h3><span class="o " lang="ar" dir="rtl">إنسانية</span><p class="what"><b>Amicale et bienveillante.</b> Nous parlons aux gens avec douceur et respect, nous rassurons le parent sans le blâmer ; le hibou accompagne, il ne juge pas.</p><p class="how">À l’écran : ton poli, rappels de paiement bienveillants, le hibou fâché n’apparaît jamais aux parents.</p></div></div>
+<div class="tone rv"><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"><div>
+<h3>Ton de voix</h3>
+<p>Clair, rassurant, utile et direct. Nous évitons l’humour excessif et le jargon technique compliqué.</p>
+<div class="say">
+<div class="y">✓ Présences de la classe enregistrées.</div>
+<div class="n">✗ Waouh ! Présences validées, champion 🎉🎉</div>
+<div class="y">✓ Paiement reçu. Merci.</div>
+<div class="n">✗ Transaction effectuée : API 200 OK.</div>
+</div></div></div>
+</div></section><section id="name" data-owl="explain" data-tip="Un seul nom : Madrassup, avec un seul M majuscule.|اسم واحد.">
+<div class="wrap"><div class="sh rv"><div><h2>Le nom de marque</h2><p class="lead">Un seul nom est validé : Madrassup, en lettres latines. Il n’existe pas de version arabe du nom.</p></div><span class="o " lang="ar" dir="rtl">اسم العلامة</span></div>
+<div class="namebig rv"><img src="a/wordmark.svg" alt="Madrassup"></div>
+<div class="spell rv"><div class="ok okb"><span  style="">Madrassup</span><small>✓ Correct</small></div><div class="no nob"><span  style="">MadrassUp</span><small>✗ U majuscule au milieu</small></div><div class="no nob"><span  style="">MADRASSUP</span><small>✗ Tout en majuscules</small></div><div class="no nob"><span lang=ar dir=rtl style="font-family:var(--ar)">مدرس آب</span><small>✗ Transcription arabe</small></div></div>
+<div class="grid2" style="margin-top:28px">
+<div class="rv"><h3 class="sub" style="margin-top:0">Règles d’écriture du nom</h3><div class="ex"><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Le nom s’écrit toujours en lettres latines : Madrassup.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Seul le M est en majuscule, le reste en minuscules, même dans un titre.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>On ne traduit pas le nom, on ne le transcrit pas et on ne le décline pas.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Dans un texte arabe, le nom est isolé en sens gauche-droite, avec une espace avant et après ; la ponctuation arabe (، ؛ ؟ .) le suit directement.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Dans le code et l’interface, on utilise <code>&lt;bdi dir="ltr"&gt;</code> ou les marques d’isolement Unicode (U+2066 … U+2069) pour éviter l’inversion de la phrase.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>En français : « l’application Madrassup », « avec Madrassup ». Pas d’article devant le nom seul (pas « le Madrassup »).</div></div></div></div>
+<div class="rv"><h3 class="sub" style="margin-top:0">Le nom dans une phrase arabe</h3><div class="ex"><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><div class="sent" lang="ar" dir="rtl" style="font-family:var(--ar);background:transparent;border:0;padding:0">سجّل حضور طلابك عبر تطبيق <bdi dir="ltr">Madrassup</bdi>.</div><div class="small muted">Une espace avant le nom, le point arabe juste après.</div></div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><div class="sent" lang="ar" dir="rtl" style="font-family:var(--ar);background:transparent;border:0;padding:0">هل جرّبت <bdi dir="ltr">Madrassup</bdi>؟ إنه متوفر الآن.</div><div class="small muted">Le point d’interrogation arabe « ؟ » se place après le nom.</div></div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><div class="sent" lang="ar" dir="rtl" style="font-family:var(--ar);background:transparent;border:0;padding:0">مع <bdi dir="ltr">Madrassup</bdi>، صار التسيير أسهل.</div><div class="small muted">La virgule arabe « ، » après le nom, puis une espace.</div></div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div><div class="sent" lang="ar" dir="rtl" style="font-family:var(--ar);background:transparent;border:0;padding:0">سجّل حضور طلابك بـMadrassup.</div><div class="small muted">On n’accole jamais de préposition ni d’article arabe au nom. On écrit « عبر تطبيق Madrassup » ou « في Madrassup ».</div></div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div><div class="sent" lang="ar" dir="rtl" style="font-family:var(--ar);background:transparent;border:0;padding:0">تطبيق مدرس آب / تطبيق «مدرساب»</div><div class="small muted">On n’écrit jamais le nom en lettres arabes.</div></div></div></div></div>
+</div></div></section><section id="logo" data-owl="happy" data-tip="Le logo : le hibou + Madrassup, rien d’autre.|البومة + Madrassup.">
+<div class="wrap"><div class="sh rv"><div><h2>Système de logo</h2><p class="lead">Le logo associe uniquement le hibou et le nom Madrassup, sans autre texte. La version horizontale est prioritaire quand l’espace le permet.</p></div><span class="o " lang="ar" dir="rtl">نظام الشعار</span></div>
+<div class="lockups">
+<div class="lk rv" style="background:var(--card)"><div class="h"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div><div class="cap">Logo principal (horizontal)</div></div>
+<div class="lk rv" style="background:var(--card)"><div class="v"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div><div class="cap">Logo vertical</div></div>
+<div class="lk rv" style="background:var(--card)"><img src="a/wordmark.svg" alt="Madrassup" style="width:min(300px,90%)"><div class="cap">Nom seul (espaces horizontaux étroits)</div></div>
+<div class="lk rv" style="background:var(--card)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><div class="cap">Hibou seul (icône, photo de profil)</div></div>
+</div>
+<div class="var3">
+<div class="rv" style="background:var(--cream)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div>
+<div class="rv" style="background:var(--brown)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark-light.svg" alt="Madrassup"></div>
+<div class="rv" style="background:var(--navy)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark-light.svg" alt="Madrassup"></div>
+</div>
+<p class="note2">Sur fond clair : le nom en brun. Sur brun et bleu nuit : le nom en blanc cassé. La partie « up » reste toujours orange.</p>
+<h3 class="sub">Zone de protection et taille minimale</h3>
+<div class="grid2">
+<div class="box rv" style="display:flex;flex-direction:column;align-items:center;gap:14px">
+<div class="clear"><span class="x" style="top:12px;left:50%;translate:-50% 0">X</span><span class="x" style="bottom:12px;left:50%;translate:-50% 0">X</span><span class="x" style="left:16px;top:50%;translate:0 -50%">X</span><span class="x" style="right:16px;top:50%;translate:0 -50%">X</span><div class="inner"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div>
+<p class="small">X = hauteur du « M » du nom. On laisse au moins X de chaque côté, sans texte, image ni bord.</p></div>
+<div class="box rv"><div class="scroll"><table><thead><tr><th>Version</th><th>Écran</th><th>Impression</th></tr></thead><tbody><tr><td>Logo horizontal (hibou + nom)</td><td class="mono">120 px</td><td class="mono">30 mm</td></tr><tr><td>Logo vertical</td><td class="mono">80 px</td><td class="mono">22 mm</td></tr><tr><td>Nom seul</td><td class="mono">80 px</td><td class="mono">20 mm</td></tr><tr><td>Hibou seul</td><td class="mono">24 px</td><td class="mono">8 mm</td></tr></tbody></table></div>
+<p class="note2">En dessous de ces tailles, on utilise le hibou seul à la place du logo complet.</p></div>
+</div>
+<h3 class="sub">Utilisations interdites</h3>
+<div class="mis"><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;transform:scaleX(1.6)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Étirer ou écraser le logo</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;filter:hue-rotate(160deg)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Changer les couleurs du logo</figcaption></figure><figure class="rv"><div class="pv" style="background:repeating-linear-gradient(45deg,#B87A4B 0 6px,#F39A28 6px 12px,#263D4A 12px 18px)"><div style="display:flex;align-items:center;gap:8px;"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Le poser sur un fond chargé</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;transform:rotate(-14deg)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Faire pivoter le logo</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;filter:drop-shadow(4px 6px 0 #263D4A)"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Ajouter ombres ou effets</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;opacity:.35"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Réduire l’opacité</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;flex-direction:row-reverse"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Inverser hibou et nom</figcaption></figure><figure class="rv"><div class="pv" style=""><div style="display:flex;align-items:center;gap:8px;gap:60px"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div></div><figcaption><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Modifier l’espace entre hibou et nom</figcaption></figure></div>
+<h3 class="sub">Fichiers du logo</h3>
+<p class="muted">Le nom Madrassup est fourni en SVG vectoriel (redessiné aux couleurs validées), et toutes les versions existent en PNG à fond transparent.</p>
+<div class="dl"><a href="downloads/logo/madrassup-logo-horizontal.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Logo horizontal PNG</a><a href="downloads/logo/madrassup-logo-horizontal-light.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Horizontal fond sombre PNG</a><a href="downloads/logo/madrassup-logo-vertical.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Logo vertical PNG</a><a href="downloads/logo/madrassup-wordmark.svg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Nom SVG</a><a href="downloads/logo/madrassup-wordmark-light.svg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Nom clair SVG</a><a href="downloads/logo/madrassup-mascot-mark.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Hibou seul PNG</a></div>
+<div class="alert w rv" style="margin-top:16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg><div>Le hibou est une illustration en dégradés : il ne peut pas être converti automatiquement en SVG de qualité. Il faut le redessiner en vectoriel (Illustrator ou Figma) avant les grands formats d’impression et l’animation Lottie. Les PNG actuels font 625 px de haut.</div></div>
+</div></section><section id="icon" style="background:var(--soft)" data-owl="excited" data-tip="Une icône lisible, même toute petite !|واضحة في أصغر حجم.">
+<div class="wrap"><div class="sh rv"><div><h2>Icône d’application</h2><p class="lead">Le hibou seul, centré, sans éléments décoratifs ni texte, sur un fond uni, pour rester lisible aux plus petites tailles.</p></div><span class="o " lang="ar" dir="rtl">أيقونة التطبيق</span></div>
+<div class="icons">
+<div class="rv">
+<div class="ai">
+<figure><div class="sq" style="background:var(--cream)"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"></div><figcaption>Claire (principale)</figcaption></figure>
+<figure><div class="sq" style="background:var(--brown)"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"></div><figcaption>Sombre</figcaption></figure>
+<figure><div class="sq" style="background:var(--navy)"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"></div><figcaption>Mode sombre</figcaption></figure>
+</div>
+<div class="sizes" id="sizes"></div>
+</div>
+<div class="phone rv"><div class="screen" id="homescreen"></div></div>
+</div>
+<div class="grid3" style="margin-top:32px">
+<div class="box rv"><h3>iOS</h3><div class="scroll"><table style="min-width:0"><tbody><tr><td class="mono">1024×1024</td><td>App Store</td></tr><tr><td class="mono">180×180</td><td>iPhone @3x</td></tr><tr><td class="mono">120×120</td><td>iPhone @2x</td></tr><tr><td class="mono">167×167</td><td>iPad Pro</td></tr><tr><td class="mono">152×152</td><td>iPad @2x</td></tr><tr><td class="mono">87×87</td><td>Réglages @3x</td></tr><tr><td class="mono">80×80</td><td>Spotlight @2x</td></tr><tr><td class="mono">60×60</td><td>Notifications @3x</td></tr></tbody></table></div><p class="note2">Un fichier 1024 sans coins arrondis ni transparence : le système arrondit lui-même.</p></div>
+<div class="box rv"><h3>Android</h3><div class="scroll"><table style="min-width:0"><tbody><tr><td class="mono">512×512</td><td>Google Play</td></tr><tr><td class="mono">192×192</td><td>xxxhdpi</td></tr><tr><td class="mono">144×144</td><td>xxhdpi</td></tr><tr><td class="mono">96×96</td><td>xhdpi</td></tr><tr><td class="mono">72×72</td><td>hdpi</td></tr><tr><td class="mono">48×48</td><td>mdpi</td></tr></tbody></table></div>
+<div class="adap" style="margin-top:16px"><div class="keyl"></div><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><div class="safe"></div></div>
+<p class="note2">Icône adaptative : calque avant (hibou) et calque arrière (crème) de 108 dp. Le hibou reste dans le cercle de sécurité de 66 dp (pointillés), avec une version monochrome pour Android 13.</p></div>
+<div class="box rv"><h3>Web et écran de démarrage</h3><div class="scroll"><table style="min-width:0"><tbody><tr><td class="mono">favicon.ico</td><td>16 · 32 · 48</td></tr><tr><td class="mono">apple-touch-icon.png</td><td>180</td></tr><tr><td class="mono">icon-192.png / icon-512.png</td><td>192 · 512 (PWA)</td></tr><tr><td class="mono">icon-maskable-512.png</td><td>512 maskable</td></tr></tbody></table></div>
+<div class="splash" style="margin-top:16px"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark.svg" alt="Madrassup"></div>
+<p class="note2">Écran de démarrage : fond crème, hibou centré, nom en dessous. Sur Android 12 et plus, seul le hibou apparaît dans un cercle de 192 dp.</p></div>
+</div>
+<div class="dl"><a href="downloads/icons/ios/AppIcon-1024.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Icônes iOS</a><a href="downloads/icons/android/play-store-512.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Icône Google Play</a><a href="downloads/icons/android/mipmap-anydpi-v26/ic_launcher.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Icône adaptative</a><a href="downloads/icons/web/favicon.ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Favicon</a><a href="downloads/splash/splash-1290x2796.png"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Écran de démarrage</a></div>
+<p class="note2">Toutes les tailles sont dans le dossier downloads/icons du dépôt.</p>
+</div></section><section id="colors" data-owl="explain" data-tip="Cliquez sur une couleur pour copier son code.|اضغطوا للنسخ.">
+<div class="wrap"><div class="sh rv"><div><h2>Système de couleurs</h2><p class="lead">Six couleurs de marque et trois couleurs fonctionnelles pour les statuts. Chaque couleur a un nom et ses codes HEX, RGB et CMYK. Cliquez pour copier le code.</p></div><span class="o " lang="ar" dir="rtl">نظام الألوان</span></div>
+<div class="pal" id="pal"><button class="sw rv" data-hex="#754426"><div class="c" style="background:#754426;"><em>Copier</em></div><div class="t"><b>Brun hibou</b><small lang="en" dir="ltr" style="text-align:start">Owl Brown</small><code>#754426</code><div class="codes">RGB 117, 68, 38<br>CMYK 0 42 68 54</div><small>Principale · confiance</small></div></button><button class="sw rv" data-hex="#B87A4B"><div class="c" style="background:#B87A4B;"><em>Copier</em></div><div class="t"><b>Brun chaud</b><small lang="en" dir="ltr" style="text-align:start">Warm Brown</small><code>#B87A4B</code><div class="codes">RGB 184, 122, 75<br>CMYK 0 34 59 28</div><small>Secondaire · chaleur</small></div></button><button class="sw rv" data-hex="#F7E5C5"><div class="c" style="background:#F7E5C5;"><em>Copier</em></div><div class="t"><b>Crème douce</b><small lang="en" dir="ltr" style="text-align:start">Soft Cream</small><code>#F7E5C5</code><div class="codes">RGB 247, 229, 197<br>CMYK 0 7 20 3</div><small>Fonds doux</small></div></button><button class="sw rv" data-hex="#F39A28"><div class="c" style="background:#F39A28;"><em>Copier</em></div><div class="t"><b>Orange énergie</b><small lang="en" dir="ltr" style="text-align:start">Energy Orange</small><code>#F39A28</code><div class="codes">RGB 243, 154, 40<br>CMYK 0 37 84 5</div><small>Accent · action</small></div></button><button class="sw rv" data-hex="#263D4A"><div class="c" style="background:#263D4A;"><em>Copier</em></div><div class="t"><b>Bleu nuit</b><small lang="en" dir="ltr" style="text-align:start">Digital Navy</small><code>#263D4A</code><div class="codes">RGB 38, 61, 74<br>CMYK 49 18 0 71</div><small>Profondeur · contraste</small></div></button><button class="sw rv" data-hex="#FBF8F2"><div class="c" style="background:#FBF8F2;box-shadow:inset 0 -1px 0 var(--line)"><em>Copier</em></div><div class="t"><b>Blanc cassé</b><small lang="en" dir="ltr" style="text-align:start">Off White</small><code>#FBF8F2</code><div class="codes">RGB 251, 248, 242<br>CMYK 0 1 4 2</div><small>Fond principal</small></div></button><button class="sw rv" data-hex="#328565"><div class="c" style="background:#328565;"><em>Copier</em></div><div class="t"><b>Vert succès</b><small lang="en" dir="ltr" style="text-align:start">Success</small><code>#328565</code><div class="codes">RGB 50, 133, 101<br>CMYK 62 0 24 48</div><small>Présent · succès</small></div></button><button class="sw rv" data-hex="#D99A28"><div class="c" style="background:#D99A28;"><em>Copier</em></div><div class="t"><b>Jaune alerte</b><small lang="en" dir="ltr" style="text-align:start">Warning</small><code>#D99A28</code><div class="codes">RGB 217, 154, 40<br>CMYK 0 29 82 15</div><small>En attente · retard</small></div></button><button class="sw rv" data-hex="#CF5E52"><div class="c" style="background:#CF5E52;"><em>Copier</em></div><div class="t"><b>Rouge erreur</b><small lang="en" dir="ltr" style="text-align:start">Alert</small><code>#CF5E52</code><div class="codes">RGB 207, 94, 82<br>CMYK 0 55 60 19</div><small>Absent · erreur</small></div></button></div>
+<p class="note2">Les valeurs CMYK sont une conversion approximative depuis l’écran. Demander une épreuve à l’imprimeur avant tout gros tirage.</p>
+<div class="ratio rv" aria-label="Proportions d’usage des couleurs">
+<div style="flex:40;background:var(--off);color:var(--navy);box-shadow:inset 0 0 0 1px var(--line)">40%</div><div style="flex:20;background:var(--cream);color:var(--brown)">20%</div><div style="flex:18;background:var(--brown)">18%</div><div style="flex:10;background:var(--warm)">10%</div><div style="flex:7;background:var(--navy)">7%</div><div style="flex:5;background:var(--orange);color:var(--navy)">5%</div></div>
+<p class="note2">Proportions suggérées : les fonds clairs dominent, l’orange est réservé aux boutons d’action et aux alertes importantes.</p>
+<h3 class="sub">Contrastes selon les WCAG</h3>
+<div class="box rv"><div class="scroll"><table class="wc"><thead><tr><th>Exemple</th><th>Combinaison</th><th>Ratio</th><th>Résultat</th></tr></thead><tbody><tr><td><span class="samp" style="color:#754426;background:#FBF8F2;box-shadow:inset 0 0 0 1px var(--line)">Aa Texte</span></td><td>Texte brun sur blanc cassé</td><td>7.59:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AAA</span></td></tr><tr><td><span class="samp" style="color:#263D4A;background:#FBF8F2;box-shadow:inset 0 0 0 1px var(--line)">Aa Texte</span></td><td>Texte bleu nuit sur blanc cassé</td><td>10.72:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AAA</span></td></tr><tr><td><span class="samp" style="color:#754426;background:#F7E5C5;">Aa Texte</span></td><td>Texte brun sur crème</td><td>6.50:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AA</span></td></tr><tr><td><span class="samp" style="color:#FBF8F2;background:#263D4A;">Aa Texte</span></td><td>Texte clair sur bleu nuit</td><td>10.72:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AAA</span></td></tr><tr><td><span class="samp" style="color:#FBF8F2;background:#754426;">Aa Texte</span></td><td>Texte clair sur brun</td><td>7.59:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AAA</span></td></tr><tr><td><span class="samp" style="color:#263D4A;background:#F39A28;">Aa Texte</span></td><td>Texte bleu nuit sur orange (boutons d’action)</td><td>5.12:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AA</span></td></tr><tr><td><span class="samp" style="color:#F39A28;background:#FFFFFF;box-shadow:inset 0 0 0 1px var(--line)">Aa Texte</span></td><td>Texte orange sur blanc</td><td>2.22:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--bad) 16%,transparent)">Refusé pour le texte</span></td></tr><tr><td><span class="samp" style="color:#F39A28;background:#FBF8F2;box-shadow:inset 0 0 0 1px var(--line)">Aa Texte</span></td><td>Texte orange sur blanc cassé</td><td>2.09:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--bad) 16%,transparent)">Refusé pour le texte</span></td></tr><tr><td><span class="samp" style="color:#B87A4B;background:#FBF8F2;box-shadow:inset 0 0 0 1px var(--line)">Aa Texte</span></td><td>Texte brun chaud sur blanc cassé</td><td>3.34:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--warn) 16%,transparent)">AA grands textes seulement</span></td></tr><tr><td><span class="samp" style="color:#FFFFFF;background:#328565;">Aa Texte</span></td><td>Texte blanc sur vert succès</td><td>4.49:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--warn) 16%,transparent)">AA grands textes seulement</span></td></tr><tr><td><span class="samp" style="color:#FFFFFF;background:#CF5E52;">Aa Texte</span></td><td>Texte blanc sur rouge erreur</td><td>3.91:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--warn) 16%,transparent)">AA grands textes seulement</span></td></tr><tr><td><span class="samp" style="color:#263D4A;background:#D99A28;">Aa Texte</span></td><td>Texte bleu nuit sur jaune alerte</td><td>4.65:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--ok) 16%,transparent)">AA</span></td></tr><tr><td><span class="samp" style="color:#FFFFFF;background:#D99A28;">Aa Texte</span></td><td>Texte blanc sur jaune alerte</td><td>2.44:1</td><td><span class="chip2" style="background:color-mix(in srgb,var(--bad) 16%,transparent)">Refusé pour le texte</span></td></tr></tbody></table></div>
+<div class="ex" style="margin-top:14px">
+<div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>L’orange n’est jamais utilisé comme couleur de texte sur blanc ou blanc cassé (2,1:1 seulement). On l’utilise en fond de bouton ou de badge, avec un texte bleu nuit (5,1:1).</div></div>
+<div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Sur les couleurs fonctionnelles : toujours du texte bleu nuit sur le jaune. Le blanc sur vert ou rouge seulement pour des libellés gras de 18 px et plus ; les petits textes restent en bleu nuit avec une icône colorée.</div></div>
+<div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Minimum : 4,5:1 pour le texte courant, 3:1 pour les grands textes, les bordures de champs et les icônes.</div></div>
+</div></div>
+<div class="func">
+<div class="rv"><h3 style="font-size:30px">Couleurs fonctionnelles de l’interface</h3>
+<p class="lead" style="margin-bottom:20px">Jamais la couleur seule : chaque statut a un libellé et une icône. Modifiez les présences dans le téléphone et observez le hibou.</p>
+<div class="fc" id="fc"></div></div>
+<div class="dphone rv"><div class="dscreen" id="demo"></div></div>
+</div>
+<h3 class="sub">Couleurs des graphiques et tableaux</h3>
+<div class="grid2">
+<div class="box rv"><h3>Présences par classe</h3><div class="chart" id="chart"></div>
+<div class="legend"><span><i style="background:var(--ok)"></i>Présent</span><span><i style="background:var(--warn)"></i>Retard</span><span><i style="background:var(--bad)"></i>Absent</span><span><i style="background:var(--navy)"></i>Absence justifiée</span></div>
+<p class="note2">Données fictives, pour l’exemple.</p></div>
+<div class="box rv"><h3>Paiements du mois</h3>
+<div class="donut" style="background:conic-gradient(var(--ok) 0 62%,var(--warn) 62% 84%,var(--bad) 84% 94%,var(--warm) 94% 100%)" role="img" aria-label="Payé 62 %, en attente 22 %, en retard 10 %, exonéré 6 %"></div>
+<div class="legend" style="justify-content:center"><span><i style="background:var(--ok)"></i>Payé 62 %</span><span><i style="background:var(--warn)"></i>En attente 22 %</span><span><i style="background:var(--bad)"></i>En retard 10 %</span><span><i style="background:var(--warm)"></i>Exonéré 6 %</span></div>
+<p class="note2">Pour les séries sans statut, on suit cet ordre : brun hibou, orange, bleu nuit, brun chaud, crème. La valeur est toujours écrite sur le graphique ou à côté.</p></div>
+</div>
+</div></section><section id="type" style="background:var(--soft)" data-owl="explain" data-tip="Des typos claires et agréables sur petit écran.|الخطوط.">
+<div class="wrap"><div class="sh rv"><div><h2>Typographie</h2><p class="lead">Pour l’arabe : la police « Elgharib Hayyakum Allah Taweel » en deux graisses, Medium et Bold. Pour le français : IBM Plex Sans, car la police arabe ne contient pas les lettres accentuées (é, à, ç).</p></div><span class="o " lang="ar" dir="rtl">الخطوط</span></div>
+<div class="typ">
+<div class="tcard rv"><div class="lbl">Elgharib Hayyakum Allah Taweel · Arabe</div>
+<div class="tbig" lang="ar" dir="rtl">أب <span>ج</span></div>
+<div class="alpha" lang="ar" dir="rtl">ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي 0123456789</div>
+<div class="wts" id="wts"><button class="on" data-w="500">Medium 500</button><button data-w="700">Bold 700</button></div>
+<input class="tester" id="tester" lang="ar" dir="rtl" value="إدارة تعليمية ذكية مع Madrassup" aria-label="Essayez la police arabe"></div>
+<div class="tcard rv"><div class="lbl">IBM Plex Sans · Français</div>
+<div lang="fr" dir="ltr" style="font-family:var(--fr);font-size:clamp(64px,9vw,110px);font-weight:700;color:var(--head);line-height:1;margin:10px 0;text-align:left">Aa <span style="color:var(--orange)">Éé</span></div>
+<div lang="fr" dir="ltr" style="font-family:var(--fr);font-size:20px;line-height:1.5;color:var(--head);word-break:break-all;text-align:left">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz àâçéèêëîïôùûü 0123456789</div>
+<div class="scale">
+<div><code>H1 · 52/1.1</code><span style="font-size:32px;font-weight:700;color:var(--head)">Titre principal</span></div>
+<div><code>H2 · 32/1.2</code><span style="font-size:24px;font-weight:700;color:var(--head)">Sous-titre</span></div>
+<div><code>Body · 16/1.7</code><span>Texte courant</span></div>
+<div><code>Label · 14/1.5</code><span style="font-size:14px;font-weight:600">Libellé</span></div></div></div>
+</div>
+<h3 class="sub">Licence et polices de secours</h3>
+<div class="grid2">
+<div class="box rv"><h3>Licence de la police arabe</h3>
+<p>Les métadonnées du fichier indiquent la licence SIL Open Font License, avec les droits du « Ministère des Médias » et d’Ahmed Alaa Elgharib (ALMASBAK Type Foundry, almasbak.com). La licence OFL autorise l’usage commercial et l’intégration dans les applications et sites web.</p>
+<div class="alert w" style="margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg><div>Le fichier provient d’un site de diffusion (alfont), pas du créateur. Avant le lancement, demander une confirmation écrite de la licence au créateur ou à l’ayant droit. Comme la police a été modifiée (correction de l’espace avant « في »), la version modifiée a été renommée « Madrassup Arabic UI », comme l’exige la licence OFL.</div></div>
+<p class="note2">IBM Plex Sans et IBM Plex Sans Arabic sont sous licence OFL et gratuits via Google Fonts.</p></div>
+<div class="box rv"><h3>Polices de secours (fallback)</h3>
+<p>Si la police principale ne se charge pas, l’appareil affiche la suivante dans la liste :</p>
+<pre class="stack">/* Arabic */
+font-family: "Madrassup Arabic UI", "IBM Plex Sans Arabic",
+             "Noto Sans Arabic", Tahoma, sans-serif;
+/* Français / Latin */
+font-family: "IBM Plex Sans", "Noto Sans", system-ui,
+             -apple-system, "Segoe UI", Roboto, sans-serif;</pre></div>
+</div>
+<h3 class="sub">Test des petites tailles</h3>
+<div class="box rv"><div class="lt"><div class="r" style="font-weight:700"><span></span><span>Elgharib · interligne 1,7</span><span>IBM Plex Sans Arabic · interligne 1,6</span></div><div class="r"><code>11px</code><span lang="ar" dir="rtl" style="font-family:'Madrassup Arabic UI';font-size:11px;line-height:1.7">أحمد ولد محمد · حاضر · 15/20 · في القسم</span><span lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:11px;line-height:1.6">أحمد ولد محمد · حاضر · 15/20 · في القسم</span></div><div class="r"><code>12px</code><span lang="ar" dir="rtl" style="font-family:'Madrassup Arabic UI';font-size:12px;line-height:1.7">أحمد ولد محمد · حاضر · 15/20 · في القسم</span><span lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;line-height:1.6">أحمد ولد محمد · حاضر · 15/20 · في القسم</span></div><div class="r"><code>13px</code><span lang="ar" dir="rtl" style="font-family:'Madrassup Arabic UI';font-size:13px;line-height:1.7">أحمد ولد محمد · حاضر · 15/20 · في القسم</span><span lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:13px;line-height:1.6">أحمد ولد محمد · حاضر · 15/20 · في القسم</span></div><div class="r"><code>14px</code><span lang="ar" dir="rtl" style="font-family:'Madrassup Arabic UI';font-size:14px;line-height:1.7">أحمد ولد محمد · حاضر · 15/20 · في القسم</span><span lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:14px;line-height:1.6">أحمد ولد محمد · حاضر · 15/20 · في القسم</span></div><div class="r"><code>16px</code><span lang="ar" dir="rtl" style="font-family:'Madrassup Arabic UI';font-size:16px;line-height:1.7">أحمد ولد محمد · حاضر · 15/20 · في القسم</span><span lang="ar" dir="rtl" style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:16px;line-height:1.6">أحمد ولد محمد · حاضر · 15/20 · في القسم</span></div></div>
+<div class="ex" style="margin-top:16px">
+<div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Elgharib pour les titres et textes de 14 px et plus, avec un interligne de 1,6 à 1,8, car ses lettres ont de longues hampes.</div></div>
+<div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Dans les tableaux, chiffres et libellés de moins de 14 px, on utilise IBM Plex Sans Arabic avec un interligne de 1,5 : plus lisible en petit.</div></div>
+<div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Chiffres : on utilise 0123456789 dans les deux langues, comme c’est l’usage en Mauritanie.</div></div>
+<div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Aucun texte arabe sous 12 px.</div></div>
+</div></div>
+</div></section><section id="ui" data-owl="explain" data-tip="Composants : le même aspect sur chaque écran.|الواجهة.">
+<div class="wrap"><div class="sh rv"><div><h2>Composants d’interface</h2><p class="lead">Boutons, champs, cartes, tableaux et alertes, avec leurs états : normal, pressé, focus, désactivé et erreur.</p></div><span class="o " lang="ar" dir="rtl">مكوّنات الواجهة</span></div>
+<div class="box rv"><h3>Boutons</h3><div class="kit"><div class="st2"><span class="b p">Enregistrer</span><span>Normal</span></div><div class="st2"><span class="b p h">Enregistrer</span><span>Survol</span></div><div class="st2"><span class="b p a">Enregistrer</span><span>Pressé</span></div><div class="st2"><span class="b p f">Enregistrer</span><span>Focus</span></div><div class="st2"><span class="b d">Enregistrer</span><span>Désactivé</span></div></div><div class="kit" style="margin-top:16px"><div class="st2"><span class="b p">Enregistrer</span><span>Principal</span></div><div class="st2"><span class="b s">Annuler</span><span>Secondaire</span></div><div class="st2"><span class="b c">Envoyer</span><span>Action forte</span></div><div class="st2"><span class="b e">Supprimer</span><span>Suppression</span></div></div><p class="note2">Hauteur minimale 44 px, un seul bouton principal par écran.</p></div>
+<div class="box rv" style="margin-top:16px"><h3>Champs</h3><div class="kit"><div class="fld"><label>Téléphone du parent</label><div class="in"><span class="mono">22 33 44 55</span></div><span class="help">Normal</span></div>
+<div class="fld"><label>Téléphone du parent</label><div class="in f"><span class="mono">22 33 44 5|</span></div><span class="help">Focus</span></div>
+<div class="fld"><label>Téléphone du parent</label><div class="in e"><span class="mono">22 33</span></div><span class="err"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></svg>Numéro incomplet : 8 chiffres requis.</span></div>
+<div class="fld"><label>Téléphone du parent</label><div class="in d"><span class="mono">—</span></div><span class="help">Désactivé</span></div></div><p class="note2">Champ de 48 px, saisie en 16 px ; le message d’erreur donne la solution, la couleur rouge ne suffit pas.</p></div>
+<div class="grid2" style="margin-top:16px"><div class="box rv"><h3>Alertes</h3><div class="ex"><div class="alert s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><div><b>Enregistré.</b> Les présences de la 5e année sont enregistrées.</div></div>
+<div class="alert w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Paiement en attente.</b> La mensualité de décembre n’est pas encore réglée.</div></div>
+<div class="alert e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><div><b>Envoi impossible.</b> Vérifiez la connexion puis réessayez.</div></div>
+<div class="alert i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><div><b>Information.</b> Les résultats sont clôturés le 20 décembre.</div></div></div></div><div class="box rv"><h3>Tableaux et cartes</h3><div class="scroll"><table><thead><tr><th>Élève</th><th>Classe</th><th>Présence</th><th>Frais</th></tr></thead><tbody>
+<tr><td>Mariem Mint Sidi</td><td>5A</td><td><span class="chip2" style="background:rgba(50,133,101,.16)"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Présente</span></td><td><span class="chip2" style="background:rgba(50,133,101,.16)">Payé</span></td></tr>
+<tr><td>Aïcha Mint Ahmed</td><td>5A</td><td><span class="chip2" style="background:rgba(217,154,40,.2)"><span style="color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>En retard</span></td><td><span class="chip2" style="background:rgba(217,154,40,.2)">En attente</span></td></tr>
+<tr><td>Mohamed Lemine</td><td>5B</td><td><span class="chip2" style="background:rgba(207,94,82,.16)"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Absent</span></td><td><span class="chip2" style="background:rgba(50,133,101,.16)">Payé</span></td></tr>
+</tbody></table></div><p class="note2">Données fictives. Badges : fond clair de la couleur du statut, texte bleu nuit, icône colorée.</p></div></div>
+<h3 class="sub">Espacements, rayons et ombres</h3>
+<div class="grid3">
+<div class="box rv"><h3>Grille de 4 px</h3><div class="tok"><div style="width:4px;height:4px" title="4"></div><div style="width:8px;height:8px" title="8"></div><div style="width:12px;height:12px" title="12"></div><div style="width:16px;height:16px" title="16"></div><div style="width:24px;height:24px" title="24"></div><div style="width:32px;height:32px" title="32"></div><div style="width:48px;height:48px" title="48"></div><div style="width:64px;height:64px" title="64"></div></div><p class="note2 mono">4 · 8 · 12 · 16 · 24 · 32 · 48 · 64</p><p class="note2">Marge d’écran 16 px, 12 à 16 entre les cartes, 32 à 48 entre les sections.</p></div>
+<div class="box rv"><h3>Rayons</h3><div class="rad"><div style="border-radius:8px">Petits champs<br>8</div><div style="border-radius:12px">Boutons<br>12</div><div style="border-radius:16px">Cartes<br>16</div><div style="border-radius:24px">Fenêtres<br>24</div><div style="border-radius:32px">Badges<br>pill</div></div></div>
+<div class="box rv"><h3>Ombres</h3><div class="shd"><div style="box-shadow:0 1px 2px rgba(38,61,74,.12)">1 · carte</div><div style="box-shadow:0 6px 18px rgba(38,61,74,.14)">2 · menu</div><div style="box-shadow:0 18px 40px rgba(38,61,74,.22)">3 · fenêtre</div></div><p class="note2">Ombres douces teintées bleu nuit, trois niveaux maximum.</p></div>
+</div>
+<h3 class="sub">Sens droite-gauche (RTL) et mode sombre</h3>
+<div class="grid2"><div class="mirror rv"><div class="mc l" dir="rtl" lang="ar" style="font-family:var(--ar)"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الحضور · القسم الخامس</div><div class="row"><span class="nm">مريم بنت سيدي</span><span style="color:var(--ok);width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="prog"><span></span></div><small style="opacity:.75">الوضع الفاتح · من اليمين لليسار</small></div><div class="mc l" dir="ltr" lang="fr" style="font-family:var(--fr)"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Présences · 5e année</div><div class="row"><span class="nm">Mariem Mint Sidi</span><span style="color:var(--ok);width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="prog"><span></span></div><small style="opacity:.75">Mode clair · gauche à droite</small></div><div class="mc dk" dir="rtl" lang="ar" style="font-family:var(--ar)"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>الحضور · القسم الخامس</div><div class="row"><span class="nm">مريم بنت سيدي</span><span style="color:var(--ok);width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="prog"><span></span></div><small style="opacity:.75">الوضع الداكن · من اليمين لليسار</small></div><div class="mc dk" dir="ltr" lang="fr" style="font-family:var(--fr)"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Présences · 5e année</div><div class="row"><span class="nm">Mariem Mint Sidi</span><span style="color:var(--ok);width:20px;height:20px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span></div><div class="prog"><span></span></div><small style="opacity:.75">Mode sombre · gauche à droite</small></div></div><div class="ex rv"><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>On inverse : l’ordre des éléments, les flèches retour et suivant, les flèches dans les boutons, la barre de progression, les menus latéraux.</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>On n’inverse pas : le logo, le hibou, les chiffres, l’horloge, la coche ✓, les boutons de lecture vidéo, les graphiques temporels.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>On utilise les propriétés logiques CSS (margin-inline-start au lieu de margin-left) pour que l’interface s’inverse seule.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Mode sombre : fond bleu nuit #263D4A, texte blanc cassé #FBF8F2, cartes avec un voile clair de 6 %, l’orange reste identique pour les actions.</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>En mode sombre, pas de brun #754426 pour le texte : contraste trop faible sur le bleu nuit.</div></div></div></div>
+</div></section><section id="content" style="background:var(--soft)" data-owl="happy" data-tip="Quand j’apparais dans l’app, et comment on écrit aux gens.|المحتوى.">
+<div class="wrap"><div class="sh rv"><div><h2>Le hibou dans l’app et le contenu</h2><p class="lead">Quand le hibou apparaît ou non, le style des images et les modèles de messages.</p></div><span class="o " lang="ar" dir="rtl">البومة داخل التطبيق والمحتوى</span></div>
+<div class="oa"><div class="box rv"><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"><h3>Chargement</h3><p class="small">Petit hibou (48 px) avec une légère respiration, seulement si le chargement dépasse 2 secondes.</p></div><div class="box rv"><img class="a-sad" src="a/owl-sad.webp" alt="Le hibou triste, une larme sur la joue"><h3>Erreur et hors connexion</h3><p class="small">Le hibou triste, avec la solution et un bouton « Réessayer ». L’erreur vient du système, pas de l’utilisateur.</p></div><div class="box rv"><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"><h3>Page vide</h3><p class="small">Le hibou explique ce qui apparaîtra ici, avec un bouton de première étape (ex. : ajouter une classe).</p></div><div class="box rv"><img class="a-happy" src="a/owl-happy.webp" alt="Le hibou content lève les ailes"><h3>Succès</h3><p class="small">Le hibou content avec un message court, qui disparaît après 2 secondes. Pas après chaque enregistrement ordinaire.</p></div></div>
+<div class="grid2" style="margin-top:16px">
+<div class="ex rv"><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Un seul hibou par écran au maximum, entre 48 et 160 px.</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Le hibou n’apparaît pas dans les tableaux, formulaires, bulletins et factures.</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Le hibou ne cache jamais un bouton ou une information et ne bouge pas pendant la saisie.</div></div></div>
+<div class="box rv" style="border:2px solid var(--bad)"><h3 style="display:flex;gap:10px;align-items:center"><img src="a/owl-angry.webp" alt="Le hibou fâché, regard sévère" style="height:48px;width:auto">Quand le hibou fâché n’apparaît jamais</h3><div class="ex"><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Rappels de paiement ou de frais en retard aux parents</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Notifications d’absence et de retard</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Résultats et notes, même faibles</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Tout message à un parent ou un étudiant</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Erreurs de saisie (numéro incomplet, champ vide)</div></div></div>
+<p class="note2">Le hibou fâché est réservé à la confirmation de suppression définitive dans l’espace administration et aux règles d’identité pour les designers.</p></div>
+</div>
+<h3 class="sub">Style d’illustration et photos</h3>
+<div class="img3"><div class="ph rv" style="border:2px solid var(--ok)"><div class="pic" style="background:var(--cream)"><img src="a/owl-happy.webp" alt="Le hibou content lève les ailes" style=""></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Illustrations plates dans le style du hibou</b><span class="muted">Formes arrondies, dégradés doux, couleurs de la marque uniquement.</span></div></div><div class="ph rv" style="border:2px solid var(--ok)"><div class="pic" style="background:var(--cream)"><img src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette" style=""></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Photos réelles d’écoles mauritaniennes</b><span class="muted">Lumière naturelle, tons chauds, accord écrit des parents avant de photographier un mineur.</span></div></div><div class="ph rv" style="border:2px solid var(--ok)"><div class="pic" style="background:var(--cream)"><img src="a/owl-excited.webp" alt="Le hibou enthousiaste saute et fait un clin d’œil" style=""></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Captures d’écran réelles de l’application</b><span class="muted">Dans un cadre de téléphone simple, avec des données et des noms fictifs.</span></div></div><div class="ph rv" style="border:2px solid var(--bad)"><div class="pic" style="background:var(--soft)"><img src="a/owl-sad.webp" alt="Le hibou triste, une larme sur la joue" style="filter:grayscale(.6) opacity(.7)"></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Photos de stock de classes étrangères</b><span class="muted">Elles ne ressemblent pas à l’environnement de nos utilisateurs.</span></div></div><div class="ph rv" style="border:2px solid var(--bad)"><div class="pic" style="background:var(--soft)"><img src="a/owl-angry.webp" alt="Le hibou fâché, regard sévère" style="filter:grayscale(.6) opacity(.7)"></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Mélanger 3D ou clipart avec le hibou</b><span class="muted">Cela casse l’unité du style.</span></div></div><div class="ph rv" style="border:2px solid var(--bad)"><div class="pic" style="background:var(--soft)"><img src="a/owl-sad.webp" alt="Le hibou triste, une larme sur la joue" style="filter:grayscale(.6) opacity(.7)"></div><div class="cap2"><b style="display:flex;gap:6px;align-items:center"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Visages d’enfants sans accord, filtres forts</b><span class="muted">La vie privée d’abord, des couleurs naturelles toujours.</span></div></div></div>
+<h3 class="sub">Modèles WhatsApp, SMS et notifications</h3>
+<div class="msgs"><div class="wa rv"><div class="hd"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo">WhatsApp</div><div class="bub">Bonjour, nous vous informons de l’absence de votre fils <b>Mohamed Lemine</b> ce lundi 15 décembre en 1re heure. Renseignements : 22 33 44 55.<br>École Ennour · via Madrassup<div class="meta">08:15 ✓✓</div></div><div class="bub">Petit rappel : la mensualité de décembre de votre fille <b>Mariem</b> (3 000 MRU) n’est pas encore réglée. Vous pouvez payer dans l’application ou à l’administration. Merci de votre collaboration.<div class="meta">10:02 ✓✓</div></div></div>
+<div class="sms rv"><div class="hd" style="font-weight:700;font-size:14px">SMS</div><div class="bub">Madrassup : Absence de Mohamed Lemine le 15/12, 1re heure. École Ennour.</div><div class="bub" dir="rtl" lang="ar" style="font-family:var(--ar)">Madrassup: غياب محمد الأمين اليوم 15/12 عن الحصة 1. مدرسة النور.</div><small style="opacity:.8">SMS en arabe : 70 caractères par message. En français : 160.</small></div>
+<div class="push rv"><div class="hd" style="font-weight:700;font-size:14px">Notifications</div><div class="nt"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><div><b>Résultats du 1er trimestre disponibles</b>Consultez les résultats de Mariem.</div></div><div class="nt"><img src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><div><b>Paiement reçu</b>Mensualité de décembre : 3 000 MRU. Merci.</div></div><small class="muted">Titre de moins de 40 caractères, texte de moins de 90.</small></div></div>
+<p class="note2">Noms et numéros fictifs, pour l’exemple.</p>
+<div class="ex rv" style="margin-top:12px"><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Arabe : arabe standard simplifié, compris par tous. Pas de hassanya dans les messages écrits officiels.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Français : toujours le vouvoiement, des phrases courtes.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>Chaque message commence par une salutation ou le nom de l’école, cite l’élève et la date, et se termine par un moyen de contact.</div></div><div class="row ok"><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div>On envoie le message dans la langue choisie par le parent ; les deux langues ensemble seulement pour les SMS urgents.</div></div><div class="row no"><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span><div>Ni menace ni reproche dans les messages de paiement, pas de majuscules partout, pas de points d’exclamation répétés.</div></div></div>
+</div></section><section id="icons" data-owl="happy" data-tip="Des icônes simples, un seul trait, des angles arrondis.|الأيقونات.">
+<div class="wrap"><div class="sh rv"><div><h2>Éléments graphiques et icônes</h2><p class="lead">Formes arrondies, courbes douces, détails inspirés des plumes, étincelles discrètes. Icônes à trait unique de 2 px, aux angles arrondis.</p></div><span class="o " lang="ar" dir="rtl">العناصر البصرية والأيقونات</span></div>
+<div class="icset" id="icset"></div>
+</div></section><section id="marketing" data-owl="excited" data-tip="Changez le modèle et la langue de la publication !|التسويق.">
+<div class="wrap"><div class="sh rv"><div><h2>Marketing et imprimés</h2><p class="lead">Modèle de publication en trois fonds et deux langues, fiche de présentation, formats des réseaux sociaux et modèles d’imprimés.</p></div><span class="o " lang="ar" dir="rtl">المواد التسويقية والمطبوعات</span></div>
+<div class="mk">
+<div class="rv"><div class="ctl" id="pctl"></div><div class="post t0" id="post"></div></div>
+<div class="rv"><div class="ctl"><span style="align-self:center">Fiche de présentation pour les directeurs</span></div>
+<div class="prof"><div class="ph"><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette"><div><h3>Madrassup pour votre établissement</h3><p>Tout ce dont l’école ou l’institut a besoin, sur une seule plateforme.</p><p class="o " lang="ar" dir="rtl" style="font-size:14px">كل ما تحتاجه المدرسة أو المعهد، في منصة واحدة.</p></div></div>
+<div class="pbd" id="pbd"></div>
+<div class="pf"><div><b style="color:var(--head)">Français · عربي</b><br><span style="font-size:14px;color:var(--mute)">Écoles privées, instituts, centres de formation et de langues</span></div><img src="a/wordmark.svg" alt="Madrassup" style="width:150px"></div></div></div>
+</div>
+<h3 class="sub">Formats des réseaux sociaux</h3>
+<div class="box rv"><div class="sizes2"><figure class="rv"><div class="fr2" style="width:72px;height:120px">1080×1920</div>WhatsApp · Statut</figure><figure class="rv"><div class="fr2" style="width:39px;height:39px">500×500</div>WhatsApp · Profil</figure><figure class="rv"><div class="fr2" style="width:72px;height:87px">1080×1350</div>Facebook · Publication</figure><figure class="rv"><div class="fr2" style="width:79px;height:46px">1200×630</div>Facebook · Lien</figure><figure class="rv"><div class="fr2" style="width:104px;height:46px">1640×624</div>Facebook · Couverture</figure><figure class="rv"><div class="fr2" style="width:72px;height:87px">1080×1350</div>Instagram · Publication</figure><figure class="rv"><div class="fr2" style="width:72px;height:72px">1080×1080</div>Instagram · Carré</figure><figure class="rv"><div class="fr2" style="width:72px;height:120px">1080×1920</div>Instagram · Story et Reels</figure></div><p class="note2">On garde une marge de sécurité de 120 px en haut et en bas des statuts et stories, pour que le nom et les boutons ne cachent pas le texte.</p></div>
+<h3 class="sub">Modèles d’imprimés</h3>
+<div class="prints">
+<div class="pr rv"><div class="paper2 a4"><div class="lh"><img src="a/wordmark.svg" alt="Madrassup"><span>Nouakchott</span></div><div><b style="font-size:12px">Objet : …</b><div class="lines"><i></i><i></i><i style="width:80%"></i><i></i><i style="width:60%"></i></div></div><div class="ft"><span>contact@madrassup.mr</span><span>+222 00 00 00 00</span></div></div><b>Papier à en-tête (A4)</b><span class="muted">Logo en haut, filet orange, coordonnées en pied de page.</span></div>
+<div class="pr rv"><div class="bc"><div class="paper2 front"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark-light.svg" alt="Madrassup"></div><div class="paper2" style="font-size:9px"><b style="font-size:11px">Nom complet</b><span>Fonction</span><span class="mono" style="font-size:9px;text-align:start">+222 00 00 00 00<br>nom@madrassup.mr</span></div></div><b>Carte de visite (85×55 mm)</b><span class="muted">Recto : hibou et nom sur brun. Verso : coordonnées.</span></div>
+<div class="pr rv"><div class="paper2 a4" style="aspect-ratio:1/1.3"><div class="lh"><img src="a/wordmark.svg" alt="Madrassup"><b>Reçu de paiement · <span class="o " lang="ar" dir="rtl" style="display:inline">إيصال دفع</span></b></div><div style="font-size:10px"><div>N° de reçu: <span class="mono">R-2026-0142</span></div><div>Élève: Mariem Mint Sidi</div><div>Montant: <b class="mono">3000 MRU</b></div><div style="margin-top:6px"><span class="chip2" style="background:rgba(50,133,101,.16);font-size:9px">✓ Payé</span></div></div><div class="ft"><span>Signature</span><span class="mono">15/12/2026</span></div></div><b>Facture et reçu</b><span class="muted">Bilingue, statut avec icône et texte.</span></div>
+<div class="pr rv"><div class="paper2 a4 rc"><div class="lh"><img src="a/wordmark.svg" alt="Madrassup"><b>Bulletin de notes · <span class="o " lang="ar" dir="rtl" style="display:inline">كشف النقاط</span></b></div><table><thead><tr><th>Matière · المادة</th><th>Note</th><th>Moy.</th></tr></thead><tbody><tr><td>Mathématiques · الرياضيات</td><td class="mono">15,5</td><td class="mono">14</td></tr><tr><td>Français · الفرنسية</td><td class="mono">13,5</td><td class="mono">12</td></tr><tr><td>Langue arabe · اللغة العربية</td><td class="mono">16</td><td class="mono">15</td></tr><tr><td>Sciences · العلوم</td><td class="mono">17</td><td class="mono">15</td></tr></tbody></table><div class="ft"><span>Moyenne générale: <b class="mono">15.5/20</b></span><span>1er trimestre</span></div></div><b>Bulletin bilingue</b><span class="muted">Matières dans les deux langues, chiffres en Plex.</span></div>
+<div class="pr rv" style="grid-column:span 2"><div class="sign"><img class="o1" src="a/owl-mark.webp" alt="Le hibou Madrassup, symbole du logo"><img class="w1" src="a/wordmark-light.svg" alt="Madrassup"><div class="nm2">École privée Ennour<br><small style="opacity:.8">Gérée avec <bdi dir="ltr">Madrassup</bdi></small></div></div><b>Enseigne d’école</b><span class="muted">Le nom de l’école domine ; le logo Madrassup est plus petit, comme partenaire technique.</span></div>
+</div>
+<p class="note2">Noms et données fictifs, pour l’exemple.</p>
+</div></section><section id="motion" class="dark" data-owl="explain" data-tip="L’histoire du motion en quatre scènes.|الحركة.">
+<div class="wrap"><div class="sh rv"><div><h2>Motion et motion design</h2><p class="lead">On commence par la lourdeur du papier, puis la transition numérique, puis les quatre profils, et on termine sur une plateforme unique et bilingue.</p></div><span class="o " lang="ar" dir="rtl">الحركة والموشن جرافيك</span></div>
+<div class="story" id="story">
+<div class="scr rv" id="scr">
+<div class="scene s1 on"><div class="cap">L’ère du papier<span class="o " lang="ar" dir="rtl">الأسلوب الورقي</span></div><div id="papers"></div><img class="a-sad" src="a/owl-sad.webp" alt="Le hibou triste, une larme sur la joue"></div>
+<div class="scene s2"><div class="cap">La transition<span class="o " lang="ar" dir="rtl">التحول الرقمي</span></div><div class="mini"><i></i><i></i><i></i><i></i><i></i></div><img class="a-explain" src="a/owl-explain.webp" alt="Le hibou explique, avec lunettes, livre et baguette" style="margin-inline-start:30%"></div>
+<div class="scene s3"><div class="cap">Quatre profils<span class="o " lang="ar" dir="rtl">أربع فئات</span></div><div class="orb" id="orb"></div><img class="a-excited" src="a/owl-excited.webp" alt="Le hibou enthousiaste saute et fait un clin d’œil" style="width:26%"></div>
+<div class="scene s4"><div class="cap">Une seule plateforme<span class="o " lang="ar" dir="rtl">منصة واحدة</span></div><img class="o4 a-happy" src="a/owl-happy.webp" alt="Le hibou content lève les ailes" style="width:26%"><img class="wmk2" src="a/wordmark-light.svg" alt="Madrassup"></div>
+</div>
+<div><div class="steps" id="steps"></div><div class="ctl"><button id="play" style="background:transparent;color:var(--off);border-color:rgba(247,229,197,.3)">Pause</button></div></div>
+</div>
+<h3 class="sub" style="color:var(--cream)">Durées et courbes d’accélération</h3>
+<div class="ease" style="color:var(--navy)"><div class="box rv"><h3>Rapide</h3><span class="mono" style="font-size:15px">120–200 ms</span><span class="mono small muted">cubic-bezier(.2,0,0,1)</span><div class="track"><i style="animation-timing-function:cubic-bezier(.2,0,0,1);animation-duration:1.2s"></i></div><span class="small">Boutons, interrupteurs, couleurs</span></div><div class="box rv"><h3>Transition</h3><span class="mono" style="font-size:15px">250–350 ms</span><span class="mono small muted">cubic-bezier(.2,0,0,1)</span><div class="track"><i style="animation-timing-function:cubic-bezier(.2,0,0,1);animation-duration:2s"></i></div><span class="small">Ouverture de pages et fenêtres</span></div><div class="box rv"><h3>Entrée / sortie</h3><span class="mono" style="font-size:15px">200 / 150 ms</span><span class="mono small muted">ease-out / ease-in</span><div class="track"><i style="animation-timing-function:ease-out;animation-duration:1.6s"></i></div><span class="small">Alertes et menus</span></div><div class="box rv"><h3>Hibou</h3><span class="mono" style="font-size:15px">400–800 ms</span><span class="mono small muted">cubic-bezier(.3,1.5,.5,1)</span><div class="track"><i style="animation-timing-function:cubic-bezier(.3,1.5,.5,1);animation-duration:2.4s"></i></div><span class="small">Gestes du hibou, léger rebond</span></div></div>
+<div class="mrules">
+<div class="rv"><b>Format dans l’application</b><br>Lottie (JSON) pour les animations du hibou, moins de 150 Ko par fichier. Le hibou doit d’abord être redessiné en vectoriel.</div>
+<div class="rv"><b>Format pour le marketing</b><br>Vidéo MP4 (H.264) en 1080 p, et WebM pour le web. Pas de GIF.</div>
+<div class="rv"><b>Réduction des animations</b><br>On respecte le réglage « Réduire les animations » : les boucles s’arrêtent, les transitions restent courtes.</div>
+</div>
+</div></section><section id="rules" data-owl="angry" data-tip="Attention ! Ne déformez pas le logo et n’écrivez pas le nom en arabe.|انتبهوا!">
+<div class="wrap"><div class="sh rv"><div><h2>Règles et livrables</h2></div><span class="o " lang="ar" dir="rtl">القواعد والمخرجات</span></div>
+<div class="rules">
+<div class="rcol do rv"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="28" height="28"><path d="m5 12 5 5 9-10"/></svg>À faire</h3><ul><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Utiliser les fichiers de logo validés, un contraste fort et des espacements constants.</li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Toujours écrire Madrassup, avec seulement le M en majuscule.</li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Garder le hibou reconnaissable et donner à chaque statut un libellé ou une icône.</li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span>Écrire des textes bilingues lisibles : l’arabe à droite, le français à gauche.</li></ul><img class="a-happy" src="a/owl-happy.webp" alt="Le hibou content lève les ailes"></div>
+<div class="rcol no rv"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="28" height="28"><path d="M6 6l12 12M18 6 6 18"/></svg>À éviter</h3><ul><li><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Ne pas écrire le nom en arabe, ne pas déformer le logo, ne pas ajouter de couleurs non validées.</li><li><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Ne pas utiliser le hibou fâché dans les messages aux parents et aux étudiants.</li><li><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Ne pas utiliser l’orange comme couleur de texte sur fond clair.</li><li><span style="color:var(--bad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Ne pas laisser entendre que les élèves ont un compte : le suivi passe par le parent.</li></ul><img class="a-angry" src="a/owl-angry.webp" alt="Le hibou fâché, regard sévère"></div>
+</div>
+<div class="deliv rv"><h3>Livrables</h3><ol><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#logo">Logo principal (hibou + Madrassup), versions horizontale et verticale</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#logo">Nom en SVG et toutes les versions en PNG transparent</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#icon">Icônes iOS, Android, web et écran de démarrage</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#colors">Couleurs : HEX, RGB, CMYK, contrastes et graphiques</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#type">Typographie : licence, secours et petites tailles</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#ui">Composants, espacements, RTL et mode sombre</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#content">Règles du hibou dans l’app et modèles de messages</a></li><li><span style="color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><a href="#marketing">Modèle de publication, fiche et imprimés</a></li><li><span style="color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><a href="#logo">Hibou vectoriel (SVG/AI), à fournir par l’illustrateur</a></li><li><span style="color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><a href="#motion">Fichiers Lottie du hibou, après vectorisation</a></li><li><span style="color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><a href="#rules">Fichier Figma des composants et modèles (à construire depuis ce guide)</a></li><li><span style="color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><a href="#type">Confirmation écrite de la licence de la police arabe</a></li></ol><p class="note2">✓ prêt dans ce guide et le dépôt · horloge : demande le travail d’un designer ou d’un tiers.</p></div>
+<div class="grid2" style="margin-top:22px">
+<div class="rv"><h3 class="sub" style="margin-top:0">Arborescence et noms de fichiers</h3><pre class="tree">madrassup.github.io/
+├── index.html                 # Brand book (AR)
+├── fr.html                    # Brand book (FR)
+├── CHANGELOG.md
+├── a/                         # Site assets (webp, svg, fonts)
+└── downloads/
+    ├── logo/
+    │   ├── madrassup-logo-horizontal.png
+    │   ├── madrassup-logo-horizontal-light.png
+    │   ├── madrassup-logo-vertical.png
+    │   ├── madrassup-logo-vertical-light.png
+    │   ├── madrassup-wordmark.svg / .png
+    │   ├── madrassup-wordmark-light.svg / .png
+    │   └── madrassup-mascot-mark.png
+    ├── mascot/                # owl-explain, happy, excited, sad, angry (.png)
+    ├── icons/
+    │   ├── ios/               # AppIcon-1024 … AppIcon-20
+    │   ├── android/           # play-store-512, mipmap-*/ic_launcher*.png,
+    │   │                      # mipmap-anydpi-v26/ic_launcher.xml
+    │   └── web/               # favicon.ico, apple-touch-icon, icon-192/512
+    ├── splash/                # splash-1290x2796, splash-1080x1920, android12
+    └── fonts/                 # Madrassup Arabic UI (500, 700), LICENSE-NOTE</pre>
+<p class="note2">Sources ouvertes : code du site (HTML et CSS) dans le dépôt, nom en SVG. Le fichier Figma n’existe pas encore et se construit à partir de ce guide.</p>
+<div class="dl"><a href="https://github.com/madrassup/madrassup.github.io"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>Dépôt GitHub</a></div></div>
+<div class="rv"><h3 class="sub" style="margin-top:0">Ce qui a changé dans cette version</h3><ol class="chg"><li>Nom arabe supprimé partout : seul Madrassup est retenu.</li><li>Logo = hibou + Madrassup ; le « wordmark arabe » est supprimé.</li><li>Nouvelle section sur l’écriture du nom et son usage dans une phrase arabe.</li><li>« المشكولة » corrigé en « الحروف ذات العلامات » (lettres accentuées).</li><li>Phrase finale harmonisée : « يوم دراسي أذكى » = « Une journée scolaire plus intelligente ».</li><li>Les quatre traits écrits clairement, avec explication et application.</li><li>Texte alternatif pour toutes les images : en arabe dans la version arabe, en français dans la version française ; les images décoratives des boutons sont masquées aux lecteurs d’écran.</li><li>Relecture de la concordance AR/FR, de l’orthographe et de la ponctuation.</li><li>Zone de protection et tailles minimales.</li><li>Exemples d’utilisations interdites du logo.</li><li>SVG du nom et PNG transparents de toutes les versions.</li><li>Icônes iOS, Android adaptative, favicon et écran de démarrage.</li><li>Codes HEX, RGB et CMYK avec un nom par couleur.</li><li>Tableau de contrastes WCAG ; l’orange refusé comme texte sur blanc.</li><li>Couleurs des graphiques de présence et de paiement.</li><li>Note sur la licence de la police arabe.</li><li>Polices de secours arabe et français.</li><li>Test des petites tailles et de l’interligne.</li><li>Composants d’interface et leurs états.</li><li>Grille d’espacement, rayons et ombres.</li><li>Règles RTL et mode sombre.</li><li>Règles d’apparition du hibou dans l’app.</li><li>Quand ne jamais utiliser le hibou fâché.</li><li>Style d’illustration et de photo, avec exemples.</li><li>Modèles WhatsApp, SMS, notifications et langue des messages.</li><li>Imprimés : en-tête, carte de visite, reçu, bulletin, enseigne.</li><li>Formats des réseaux sociaux.</li><li>Durées, courbes et formats de livraison du motion.</li><li>Liste des livrables et arborescence.</li></ol></div>
+</div>
+</div></section><footer data-owl="happy" data-tip="Merci pour la visite, à bientôt !|شكراً!">
+<div class="wrap"><div><h2>Une journée scolaire plus intelligente.</h2><p class="o " lang="ar" dir="rtl">يوم دراسي أذكى.</p><img class="wl" src="a/wordmark-light.svg" alt="Madrassup"></div>
+<img class="o a-wave" src="a/owl-happy.webp" alt="Le hibou content lève les ailes">
+<div class="bot"><span>Brand book · Madrassup · 2026</span><span class="o " lang="ar" dir="rtl">دليل الهوية البصرية · النسخة 2</span></div></div></footer>
+<div id="guide" aria-live="polite"><img id="gimg" src="a/owl-logo.webp" alt="Le hibou Madrassup fait un clin d’œil, entouré d’une toque et d’un avion en papier"><div class="gb" id="gb"></div></div>
+<script>{
+const D={"users": [["admin", "Administration et comptables", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الإدارة والمديرون والمحاسبون</span>", "Organisation administrative, emplois du temps et suivi financier.", ["Organiser", "Suivre", "Gérer"]], ["teach", "Enseignants et formateurs", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الأساتذة والمكوّنون</span>", "Présences, notes et devoirs enregistrés en un clic.", ["Présences", "Notes", "Devoirs"]], ["parent", "Parents", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">أولياء الأمور</span>", "Suivi des enfants : présences, résultats et frais de scolarité.", ["Présences", "Résultats", "Frais"]], ["student", "Étudiants des instituts", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">طلبة المعاهد</span>", "Emplois du temps, modules, résultats et frais, en direct.", ["Emploi du temps", "Modules", "Résultats"]]], "moods": [{"k": "explain", "n": "Explique", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">تشرح</span>", "say": "Je vous montre comment saisir les présences en deux étapes.", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">خلّيني أوريك كيف تسجّل الحضور بخطوتين.</span>", "d": "Le hibou enseignant, avec lunettes, livre et baguette. Pour guider, expliquer et accompagner la première utilisation.", "use": ["Écrans d’accueil", "Astuces", "Page vide"], "alt": "Le hibou explique, avec lunettes, livre et baguette"}, {"k": "happy", "n": "Content", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">فرحانة</span>", "say": "C’est fait ! Présences enregistrées.", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">تم! سُجّل الحضور بنجاح.</span>", "d": "Une joie sincère quand une action réussit, avec le vert et la coche de confirmation.", "use": ["Paiement réussi", "Notes enregistrées", "Tâche terminée"], "alt": "Le hibou content lève les ailes"}, {"k": "excited", "n": "Enthousiaste", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">متحمسة</span>", "say": "Les résultats du trimestre sont disponibles !", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">نتائج الفصل صارت جاهزة!</span>", "d": "Un saut et un clin d’œil pour les bonnes nouvelles. Avec modération, en marketing et pour les notifications importantes.", "use": ["Lancement", "Réseaux sociaux", "Résultats publiés"], "alt": "Le hibou enthousiaste saute et fait un clin d’œil"}, {"k": "sad", "n": "Triste", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">زعلانة</span>", "say": "Connexion perdue… nouvel essai en cours.", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">انقطع الاتصال… نحاول مرة أخرى.</span>", "d": "Une tristesse douce qui ne blâme pas l’utilisateur. Pour les erreurs système et les pertes de connexion.", "use": ["Erreur système", "Hors connexion", "Échec du chargement"], "alt": "Le hibou triste, une larme sur la joue"}, {"k": "angry", "n": "Fâché", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">معترضة</span>", "say": "Attention : la suppression définitive est irréversible.", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">انتبه: الحذف النهائي لا يمكن التراجع عنه.</span>", "d": "Un avertissement ferme, sans agressivité. Très rare : seulement pour confirmer une suppression définitive côté administration, jamais face aux parents ou étudiants.", "use": ["Suppression définitive", "Règles d’identité"], "alt": "Le hibou fâché, regard sévère"}, {"k": "wink", "n": "Clin d’œil", "on": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">تغمز</span>", "say": "Bienvenue sur Madrassup !", "so": "<span class=\"o \" lang=\"ar\" dir=\"rtl\">أهلاً بك في Madrassup!</span>", "d": "Le hibou de couverture, avec toque et avion en papier. Pour les visuels marketing et les couvertures ; ce n’est pas le logo.", "use": ["Couvertures", "Bienvenue", "Marketing"], "alt": "Le hibou Madrassup fait un clin d’œil, entouré d’une toque et d’un avion en papier"}], "traits": [], "icsizes": [96, 64, 48, 32], "apps": ["Agenda", "Notes", "Photos", "Météo", "Mail", "Madrassup", "Cartes", "Horloge", "Musique", "Réglages", "Caméra", "Livres"], "fcs": [["var(--ok)", "#328565", "Présent · succès", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">حاضر · نجاح</span>", "Présence enregistrée, paiement réussi ou action terminée.", "check"], ["var(--warn)", "#D99A28", "Retard · en attente", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">متأخر · معلّق</span>", "Information manquante, paiement en attente ou action à vérifier.", "clock"], ["var(--bad)", "#CF5E52", "Absent · erreur", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">غائب · خطأ</span>", "Absence, échec d’une action ou notification importante.", "x"]], "kids": [["Ahmed Ould Mohamed", "p"], ["Mariem Mint Sidi", "p"], ["Aïcha Mint Ahmed", "l"], ["Mohamed Lemine", "p"], ["Fatimetou Mint Abdallah", "a"]], "demo": {"allp": ["Tout le monde est présent, belle journée !"], "sent": "Présences envoyées aux parents.", "many": "{n} absents aujourd’hui : les parents seront prévenus.", "one": "Une absence. Appuyez sur « Envoyer » pour prévenir le parent.", "late": "Des retards : vérifiez avant l’envoi.", "title": "Présences · 5e année", "date": "Lundi 15 décembre", "p": "Présent", "l": "Retard", "a": "Absent", "btn": "Envoyer aux parents", "toast": "✓ Envoyé", "fake": "Noms fictifs, pour l’exemple"}, "chart": [["5A", 82, 10, 5, 3], ["5B", 74, 12, 10, 4], ["6A", 88, 6, 4, 2], ["6B", 69, 14, 12, 5]], "ics": [["admin", "Admin"], ["teach", "Classe"], ["pay", "Paiement"], ["report", "Rapport"], ["check", "Présence"], ["grade", "Notes"], ["cal", "Emploi du temps"], ["bell", "Alertes"]], "posts": {"ar": ["يوم دراسي أذكى", "أدِر حياة المدرسة كلها من منصة واحدة مترابطة.", "حمّل التطبيق"], "fr": ["Une journée scolaire plus intelligente", "Gérez toute la vie de l’école depuis une seule plateforme connectée.", "Téléchargez l’application"]}, "pctl": ["Crème", "Brun", "Bleu nuit", "Changer le hibou ↻"], "pbd": [["Présences", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الحضور</span>", "En un clic"], ["Notes et résultats", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">النقاط والنتائج</span>", "En temps réel pour les parents"], ["Frais de scolarité", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الأقساط</span>", "Suivi financier clair"], ["Emplois du temps", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الجداول</span>", "Pour enseignants et étudiants"]], "orb": ["Administration", "Enseignants", "Parents", "Étudiants"], "steps": [["L’ère du papier", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">الأسلوب الورقي</span>"], ["La transition", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">التحول الرقمي</span>"], ["Quatre profils", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">أربع فئات</span>"], ["Une seule plateforme", "<span class=\"o \" lang=\"ar\" dir=\"rtl\">منصة واحدة</span>"]], "play": ["Pause", "Lecture"], "hb": [["مرحباً بكم!", "ar"], ["Bienvenue !", "fr"], ["من الورق إلى الشاشة", "ar"], ["Simple. Rapide. Bilingue.", "fr"], ["يوم دراسي أذكى", "ar"]], "copy": ["Copier", "Copié ✓", "Couleur copiée :"], "lang": "fr", "alts": {"mark": "Le hibou Madrassup, symbole du logo", "logo": "Le hibou Madrassup fait un clin d’œil, entouré d’une toque et d’un avion en papier", "explain": "Le hibou explique, avec lunettes, livre et baguette", "happy": "Le hibou content lève les ailes", "excited": "Le hibou enthousiaste saute et fait un clin d’œil", "sad": "Le hibou triste, une larme sur la joue", "angry": "Le hibou fâché, regard sévère", "wordmark": "Madrassup"}, "mlabel": "Le hibou"};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const OWL={explain:'a/owl-explain.webp',happy:'a/owl-happy.webp',excited:'a/owl-excited.webp',sad:'a/owl-sad.webp',angry:'a/owl-angry.webp',wink:'a/owl-logo.webp'};
 const ANIM={explain:'a-explain',happy:'a-happy',excited:'a-excited',sad:'a-sad',angry:'a-angry',wink:'a-wave'};
+const ALTK={explain:'explain',happy:'happy',excited:'excited',sad:'sad',angry:'angry',wink:'logo'};
+const altOf=k=>D.alts[ALTK[k]];
 const I={
  admin:'<path d="M3 21h18M5 21V10m14 11V10M3 10l9-6 9 6M9 21v-6h6v6"/>',
  teach:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20l4-4 4 4M7 9h6M7 12h4"/>',
@@ -703,130 +929,120 @@ const I={
  grade:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
  bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>'
 };
-const svg=(k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
-
-const users=[
- ['admin','Administration','الإدارة والمديرون والمحاسبون','Directeurs, gestionnaires et comptables : organisation administrative, emplois du temps et suivi financier.',['Organiser','Suivre','Gérer']],
- ['teach','Enseignants et formateurs','الأساتذة والمكوّنون','Présences, notes et devoirs enregistrés en un clic.',['Présences','Notes','Devoirs']],
- ['parent','Parents','أولياء الأمور','Suivi des enfants : présences, résultats et frais de scolarité.',['Présences','Résultats','Frais']],
- ['student','Étudiants des instituts','طلبة المعاهد','Emplois du temps, modules de formation, résultats et frais, en direct.',['Emploi du temps','Modules','Résultats']]];
-$('#usersGrid').innerHTML=users.map(u=>`<div class="user rv"><div class="ic">${svg(u[0])}</div><h3>${u[1]}</h3><span lang="ar" style="font-size:15px;color:var(--warm);font-weight:600">${u[2]}</span><p>${u[3]}</p><div class="chips">${u[4].map(c=>`<span class="chip">${c}</span>`).join('')}</div></div>`).join('');
-
-const moods=[
- {k:'explain',n:'Explique',ar:'تشرح',say:'Je vous montre comment saisir les présences en deux étapes.',sayar:'خلّيني أوريك كيف تسجّل الحضور.',d:'Le hibou professeur, avec lunettes, livre et baguette. Pour guider, expliquer et accompagner la première utilisation.',use:['Écrans d’accueil','Astuces','Nouvelle fonctionnalité']},
- {k:'happy',n:'Content',ar:'فرحانة',say:'C’est fait ! Présences enregistrées.',sayar:'تم! سُجّل الحضور بنجاح.',d:'Une joie sincère quand une action réussit. Apparaît avec le vert fonctionnel et une coche de confirmation.',use:['Paiement réussi','Notes enregistrées','Tâche terminée']},
- {k:'excited',n:'Enthousiaste',ar:'متحمسة',say:'Les résultats de la classe sont disponibles !',sayar:'نتائج الفصل صارت جاهزة!',d:'Un saut et un clin d’œil pour les annonces et les bonnes nouvelles. À utiliser avec modération, en marketing et pour les notifications importantes.',use:['Lancement','Réseaux sociaux','Résultats publiés']},
- {k:'sad',n:'Triste',ar:'زعلانة',say:'Rien ici pour le moment… Ajoutez votre première classe.',sayar:'ما فيه بيانات هنا بعد.',d:'Une tristesse douce qui ne culpabilise pas l’utilisateur. Pour les états vides, les absences et les pertes de connexion.',use:['État vide','Absence','Hors connexion']},
- {k:'angry',n:'Fâché',ar:'معترضة',say:'Attention ! Cette action est irréversible.',sayar:'انتبه! هذا الإجراء لا يمكن التراجع عنه.',d:'Un avertissement ferme sans agressivité, avec le rouge fonctionnel et un texte clair. Usage rare.',use:['Suppression','Erreur critique','Règles d’identité']},
- {k:'wink',n:'Clin d’œil',ar:'تغمز',say:'Bienvenue sur Madrassup !',sayar:'أهلاً بك في مدرس آب!',d:'Le hibou principal du logo, avec nœud papillon, toque et avion en papier. Pour l’identité et la signature.',use:['Logo','Icône de l’app','Couverture']}];
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
 const star='<path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/>';
+
+/* users */
+$('#usersGrid').innerHTML=D.users.map(u=>`<div class="user rv"><div class="ic">${svg(u[0])}</div><h3>${u[1]}</h3>${u[2]}<p>${u[3]}</p><div class="chips">${u[4].map(c=>`<span class="chip">${c}</span>`).join('')}</div></div>`).join('');
+
+/* moods */
 const fxFor={
- explain:()=>[0,1,2].map(i=>`<i style="top:${30+i*12}%;left:${10+i*4}%;width:${40-i*8}px;height:6px;border-radius:4px;background:var(--orange);animation:twinkle 1.6s ${i*.3}s infinite"></i>`).join(''),
+ explain:()=>[0,1,2].map(i=>`<i style="top:${30+i*12}%;inset-inline-end:${10+i*4}%;width:${40-i*8}px;height:6px;border-radius:4px;background:var(--orange);animation:twinkle 1.6s ${i*.3}s infinite"></i>`).join(''),
  happy:()=>[...Array(10)].map((_,i)=>`<i style="left:${8+i*9}%;top:-20px;width:10px;height:14px;border-radius:3px;background:${['var(--orange)','var(--warm)','var(--ok)','var(--brown)'][i%4]};animation:fall ${2.4+i%3*.5}s ${i*.25}s linear infinite"></i>`).join(''),
- excited:()=>[...Array(6)].map((_,i)=>`<i style="left:${10+i*15}%;top:${20+(i%3)*18}%;color:var(--orange);animation:twinkle 1.4s ${i*.2}s infinite"><svg width="26" height="26" viewBox="0 0 24 24">${star}</svg></i>`).join(''),
+ excited:()=>[...Array(6)].map((_,i)=>`<i style="left:${10+i*15}%;top:${20+(i%3)*18}%;color:var(--orange);animation:twinkle 1.4s ${i*.2}s infinite"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">${star}</svg></i>`).join(''),
  sad:()=>[...Array(8)].map((_,i)=>`<i style="left:${12+i*10}%;top:-10px;width:4px;height:16px;border-radius:4px;background:var(--warm);opacity:.5;animation:fall ${1.6+i%3*.4}s ${i*.2}s linear infinite"></i>`).join(''),
  angry:()=>`<i style="top:36%;left:12%;width:70px;height:70px;border-radius:50%;background:rgba(207,94,82,.18);animation:twinkle 1s infinite"></i><i style="top:30%;right:12%;width:50px;height:50px;border-radius:50%;background:rgba(207,94,82,.18);animation:twinkle 1s .4s infinite"></i>`,
- wink:()=>[...Array(4)].map((_,i)=>`<i style="left:${15+i*22}%;top:${30+(i%2)*20}%;color:var(--warm);animation:twinkle 2s ${i*.3}s infinite"><svg width="20" height="20" viewBox="0 0 24 24">${star}</svg></i>`).join('')};
+ wink:()=>[...Array(4)].map((_,i)=>`<i style="left:${15+i*22}%;top:${30+(i%2)*20}%;color:var(--warm);animation:twinkle 2s ${i*.3}s infinite"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">${star}</svg></i>`).join('')};
+let mt;
 function setMood(k){
- const m=moods.find(x=>x.k===k);
+ const m=D.moods.find(x=>x.k===k);
  $$('#mtabs .tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k));
- const img=$('#mimg'); img.className=''; img.src=OWL[k]; img.alt='Le hibou : '+m.n; void img.offsetWidth; img.className='pop '+ANIM[k];
+ const img=$('#mimg'); img.className=''; img.src=OWL[k]; img.alt=m.alt; void img.offsetWidth; img.className='pop '+ANIM[k];
  img.addEventListener('animationend',()=>{img.className=ANIM[k]},{once:true});
- $('#mbub').innerHTML=`${m.say}<span lang="ar">${m.sayar}</span>`;
+ $('#mbub').innerHTML=`${m.say}${m.so.replace('class="o ','class="o mb2 ')}`;
  $('#mfx').innerHTML=fxFor[k]();
- $('#mdesc').innerHTML=`<h3>${m.n} · <span lang="ar" style="display:inline">${m.ar}</span></h3><p>${m.d}</p><div class="use">${m.use.map(u=>`<span>${u}</span>`).join('')}</div>`;
+ $('#mdesc').innerHTML=`<h3>${m.n} · ${m.on.replace('<span ','<span style="display:inline" ')}</h3><p>${m.d}</p><div class="use">${m.use.map(u=>`<span>${u}</span>`).join('')}</div>`;
 }
-$('#mtabs').innerHTML=moods.map(m=>`<button class="tab" role="tab" data-k="${m.k}" aria-selected="false"><img src="${OWL[m.k]}" alt="">${m.n}</button>`).join('');
+$('#mtabs').innerHTML=D.moods.map(m=>`<button class="tab" role="tab" data-k="${m.k}" aria-selected="false"><img src="${OWL[m.k]}" alt="" aria-hidden="true">${m.n}</button>`).join('');
 $('#mtabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){setMood(b.dataset.k);clearInterval(mt)}});
-$('#gallery').innerHTML=moods.map(m=>`<button data-k="${m.k}"><img class="${ANIM[m.k]}" src="${OWL[m.k]}" alt="">${m.n}<span lang="ar" style="font-size:14px;font-weight:500;text-align:center">${m.ar}</span></button>`).join('');
+$('#gallery').innerHTML=D.moods.map(m=>`<button data-k="${m.k}"><img class="${ANIM[m.k]}" src="${OWL[m.k]}" alt="" aria-hidden="true">${m.n}${m.on.replace('<span ','<span style="font-size:13px;font-weight:500;text-align:center" ')}</button>`).join('');
 $('#gallery').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setMood(b.dataset.k);clearInterval(mt);$('#mstage').scrollIntoView({behavior:'smooth',block:'center'})}});
 setMood('explain');
-let mi=0; const mt=setInterval(()=>{mi=(mi+1)%moods.length;setMood(moods[mi].k)},4200);
+let mi=0; mt=setInterval(()=>{mi=(mi+1)%D.moods.length;setMood(D.moods[mi].k)},4200);
 
-const traits=[['Académique','أكاديمية','Crédible et structurée','var(--orange)'],['Professionnelle','مهنية','Fiable et efficace','var(--warm)'],['Technologique','تقنية','Moderne et intuitive','var(--orange)'],['Humaine','إنسانية','Amicale et bienveillante','var(--warm)']];
-$('#traits').innerHTML=traits.map(t=>`<div class="trait rv"><div class="dot" style="background:${t[3]}"></div><h3 style="font-family:'IBM Plex Sans',sans-serif">${t[0]}</h3><span lang="ar">${t[1]}</span><p style="margin-top:6px;opacity:.85">${t[2]}</p></div>`).join('');
+/* icon */
+$('#sizes').innerHTML=D.icsizes.map(s=>`<div style="width:${s}px;height:${s}px;background:var(--cream)"><img src="a/owl-mark.webp" alt="${D.alts.mark}" style="width:70%;margin:0"></div>`).join('')+'<span style="font-size:14px;color:var(--mute)" class="mono">96 · 64 · 48 · 32 px</span>';
+$('#homescreen').innerHTML=D.apps.map(a=>a==='Madrassup'?`<div class="app me"><i style="background:var(--cream)"><img src="a/owl-mark.webp" alt="${D.alts.mark}" style="width:70%;margin:0"></i>Madrassup</div>`:`<div class="app"><i></i>${a}</div>`).join('');
 
-$('#sizes').innerHTML=[96,64,48,32].map(s=>`<div style="width:${s}px;height:${s}px"><img src="a/owl-logo.webp" alt=""></div>`).join('')+'<span style="font-size:14px;color:var(--mute)">96 · 64 · 48 · 32 px</span>';
-const apps=['Agenda','Notes','Photos','Météo','Mail','Madrassup','Cartes','Horloge','Musique','Réglages','Caméra','Livres'];
-$('#homescreen').innerHTML=apps.map(a=>a==='Madrassup'?`<div class="app me"><i><img src="a/owl-logo.webp" alt=""></i>Madrassup</div>`:`<div class="app"><i></i>${a}</div>`).join('');
+/* palette copy */
+$('#pal').addEventListener('click',async e=>{const b=e.target.closest('.sw');if(!b)return;const em=b.querySelector('em');try{await navigator.clipboard.writeText(b.dataset.hex);em.textContent=D.copy[1]}catch{em.textContent=b.dataset.hex}b.classList.add('cp');guideSay('happy',D.copy[2]+' '+b.dataset.hex+'|');setTimeout(()=>{b.classList.remove('cp');em.textContent=D.copy[0]},1600)});
 
-const pal=[['Brun hibou','بنّي البومة','#754426','Principale · confiance'],['Brun chaud','بنّي دافئ','#B87A4B','Secondaire · chaleur'],['Crème douce','كريمي ناعم','#F7E5C5','Fonds doux'],['Orange énergie','برتقالي الطاقة','#F39A28','Accent · action'],['Bleu nuit','كحلي رقمي','#263D4A','Profondeur · contraste'],['Blanc cassé','أبيض دافئ','#FBF8F2','Fond principal']];
-$('#pal').innerHTML=pal.map(p=>`<button class="sw rv" data-hex="${p[2]}"><div class="c" style="background:${p[2]};${p[2]==='#FBF8F2'?'box-shadow:inset 0 -1px 0 var(--line)':''}"><em>Copier</em></div><div class="t"><b>${p[0]}</b><small lang="ar">${p[1]}</small><code>${p[2]}</code><small>${p[3]}</small></div></button>`).join('');
-$('#pal').addEventListener('click',async e=>{const b=e.target.closest('.sw');if(!b)return;const em=b.querySelector('em');try{await navigator.clipboard.writeText(b.dataset.hex);em.textContent='Copié ✓'}catch{em.textContent=b.dataset.hex}b.classList.add('cp');guideSay('happy','Couleur '+b.dataset.hex+' copiée !|تم النسخ');setTimeout(()=>{b.classList.remove('cp');em.textContent='Copier'},1600)});
-
-const fcs=[['var(--ok)','#328565','Présent · Succès','حاضر / نجاح','Présence enregistrée, paiement réussi ou action terminée.','check'],['var(--warn)','#D99A28','Alerte · En attente','تنبيه / معلّق','Information manquante, paiement en attente ou action à vérifier.','clock'],['var(--bad)','#CF5E52','Absent · Erreur','غياب / خطأ','Absence, échec d’une action ou notification critique.','x']];
-$('#fc').innerHTML=fcs.map(f=>`<div class="fcr"><div class="s" style="background:${f[0]}"><span style="display:flex;gap:6px;align-items:center"><span style="width:20px;height:20px;display:inline-flex">${svg(f[5])}</span>${f[2]}</span><code>${f[1]}</code></div><p>${f[4]}<span lang="ar" style="display:block;font-size:15px;color:var(--mute)">${f[3]}</span></p></div>`).join('');
-const kids=[['Ahmed Ould Mohamed','p'],['Mariem Mint Sidi','p'],['Aïcha Mint Ahmed','l'],['Mohamed Lemine','p'],['Fatimetou Mint Abdallah','a']];
-let sent=false;
+/* functional */
+$('#fc').innerHTML=D.fcs.map(f=>`<div class="fcr"><div class="s" style="background:${f[0]};color:${f[1]==='#D99A28'?'var(--navy)':'#fff'}"><span style="display:flex;gap:6px;align-items:center;font-size:18px"><span style="width:20px;height:20px;display:inline-flex">${svg(f[5])}</span>${f[2]}</span><code style="color:inherit">${f[1]}</code></div><p>${f[4]}${f[3].replace('<span ','<span style="display:block;font-size:14px;color:var(--mute)" ')}</p></div>`).join('');
+const kids=D.kids.map(k=>[...k]); let sent=false; const T=D.demo;
 const svgS=k=>`<span style="width:14px;height:14px;display:inline-flex">${svg(k)}</span>`;
 function drawDemo(){
  const c={p:0,l:0,a:0}; kids.forEach(k=>c[k[1]]++);
- let mood='happy',msg='Tout le monde est présent, belle journée !',ar='الكل حاضر، يوم ممتاز!';
- if(sent){mood='excited';msg='Présences envoyées aux parents.';ar='تم إرسال الحضور لأولياء الأمور.'}
- else if(c.a>=2){mood='sad';msg=`${c.a} absents aujourd’hui… les parents seront prévenus.`;ar='غياب متعدد اليوم.'}
- else if(c.a===1){mood='explain';msg='Une absence. Appuyez sur « Envoyer » pour prévenir le parent.';ar='غياب واحد للإبلاغ.'}
- else if(c.l){mood='explain';msg='Des retards : vérifiez avant l’envoi.';ar='يوجد متأخرون.'}
- $('#demo').innerHTML=`<div class="dtop"><img class="${ANIM[mood]}" src="${OWL[mood]}" alt="Hibou ${mood}"><div class="m">${msg}<span lang="ar" style="display:block;font-size:13px;color:var(--brown)">${ar}</span></div></div>
- <div class="dh">Présences · 5e année<small>Lundi 14 déc.</small></div>
- <div class="sum"><span style="background:var(--ok)">${svgS('check')} Présent ${c.p}</span><span style="background:var(--warn)">${svgS('clock')} Retard ${c.l}</span><span style="background:var(--bad)">${svgS('x')} Absent ${c.a}</span></div>
- ${kids.map((k,i)=>`<div class="st"><span class="nm">${k[0]}</span><div class="seg">${[['p','check','Présent'],['l','clock','Retard'],['a','x','Absent']].map(s=>`<button class="${s[0]} ${k[1]===s[0]?'on':''}" data-i="${i}" data-s="${s[0]}" aria-label="${s[2]}" aria-pressed="${k[1]===s[0]}">${svg(s[1])}</button>`).join('')}</div></div>`).join('')}
- ${sent?'<div class="toast">✓ Envoyé · تم الإرسال</div>':''}
- <button class="send" id="sendBtn">Envoyer aux parents</button>
- <small style="text-align:center;color:var(--warm);font-size:13px">Noms fictifs, pour la démonstration</small>`;
+ let mood='happy',msg=T.allp[0];
+ if(sent){mood='excited';msg=T.sent}
+ else if(c.a>=2){mood='sad';msg=T.many.replace('{n}',c.a)}
+ else if(c.a===1){mood='explain';msg=T.one}
+ else if(c.l){mood='explain';msg=T.late}
+ $('#demo').innerHTML=`<div class="dtop"><img class="${ANIM[mood]}" src="${OWL[mood]}" alt="${altOf(mood)}"><div class="m">${msg}</div></div>
+ <div class="dh">${T.title}<small>${T.date}</small></div>
+ <div class="sum"><span style="background:rgba(50,133,101,.16);color:var(--navy)"><span style="color:var(--ok);display:inline-flex">${svgS('check')}</span> ${T.p} ${c.p}</span><span style="background:rgba(217,154,40,.22);color:var(--navy)"><span style="color:var(--warn);display:inline-flex">${svgS('clock')}</span> ${T.l} ${c.l}</span><span style="background:rgba(207,94,82,.16);color:var(--navy)"><span style="color:var(--bad);display:inline-flex">${svgS('x')}</span> ${T.a} ${c.a}</span></div>
+ ${kids.map((k,i)=>`<div class="st"><span class="nm">${k[0]}</span><div class="seg">${[['p','check',T.p],['l','clock',T.l],['a','x',T.a]].map(s=>`<button class="${s[0]} ${k[1]===s[0]?'on':''}" data-i="${i}" data-s="${s[0]}" aria-label="${k[0]}: ${s[2]}" aria-pressed="${k[1]===s[0]}">${svg(s[1])}</button>`).join('')}</div></div>`).join('')}
+ ${sent?`<div class="toast">${T.toast}</div>`:''}
+ <button class="send" id="sendBtn">${T.btn}</button>
+ <small style="text-align:center;color:var(--warm);font-size:13px">${T.fake}</small>`;
 }
 $('#demo').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='sendBtn'){sent=true;drawDemo();setTimeout(()=>{sent=false;drawDemo()},3500);return}kids[+b.dataset.i][1]=b.dataset.s;sent=false;drawDemo()});
 drawDemo();
 
+/* chart */
+$('#chart').innerHTML=D.chart.map(r=>`<div class="r"><span class="mono">${r[0]}</span><div class="bar"><span style="width:${r[1]}%;background:var(--ok)">${r[1]}%</span><span style="width:${r[2]}%;background:var(--warn);color:var(--navy)">${r[2]}</span><span style="width:${r[3]}%;background:var(--bad)">${r[3]}</span><span style="width:${r[4]}%;background:var(--navy)"></span></div></div>`).join('');
+
+/* type */
 $('#wts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#wts button').forEach(x=>x.classList.toggle('on',x===b));$('#tester').style.fontWeight=b.dataset.w;$('.tbig').style.fontWeight=b.dataset.w});
 
-const ics=[['admin','Admin','الإدارة'],['teach','Classe','الفصل'],['pay','Paiement','الدفع'],['report','Rapport','التقارير'],['check','Présence','الحضور'],['grade','Notes','النقاط'],['cal','Emploi du temps','الجدول'],['bell','Alertes','الإشعارات']];
-$('#icset').innerHTML=ics.map(i=>`<div class="rv"><span class="ic">${svg(i[0])}</span>${i[1]}<small lang="ar" style="font-size:13px">${i[2]}</small></div>`).join('');
+/* icons */
+$('#icset').innerHTML=D.ics.map(i=>`<div class="rv"><span class="ic">${svg(i[0])}</span>${i[1]}</div>`).join('');
 
-const posts={fr:['Une journée scolaire plus intelligente','Gérez toute la vie de l’école depuis une seule plateforme connectée.','Téléchargez l’app'],ar:['يوم دراسي أذكى','أدِر حياة المدرسة كلها من منصة واحدة مترابطة.','حمّل التطبيق']};
-let pt=0,pl='fr',po='happy';
-function drawPost(){const p=posts[pl],dark=pt>0;const el=$('#post');el.className='post t'+pt;el.dataset.l=pl;el.dir=pl==='ar'?'rtl':'ltr';const la=pl==='ar'?'lang="ar"':'';
- el.innerHTML=`<div><img class="pw" src="a/${dark?'wordmark-light':'wordmark'}.webp" alt="Madrassup"></div><div><div class="pt" ${la}>${p[0]}</div><div class="ps" ${la}>${p[1]}</div></div><div class="pb"><span></span><span class="pill" ${la}>${p[2]}</span></div><img class="po ${ANIM[po]}" src="${OWL[po]}" alt="">`;}
-$('#pctl').innerHTML=`<button data-t="0" class="on">Crème</button><button data-t="1">Brun</button><button data-t="2">Bleu nuit</button><button data-l="fr" class="on">Français</button><button data-l="ar" lang="ar">عربي</button><button data-o="1">Changer le hibou ↻</button>`;
+/* post */
+let pt=0,pl=D.lang,po='happy';
+function drawPost(){const p=D.posts[pl],dark=pt>0;const el=$('#post');el.className='post t'+pt;el.dataset.l=pl;el.dir=pl==='ar'?'rtl':'ltr';el.lang=pl;
+ el.innerHTML=`<div><img class="pw" src="a/${dark?'wordmark-light':'wordmark'}.svg" alt="Madrassup"></div><div><div class="pt">${p[0]}</div><div class="ps">${p[1]}</div></div><div class="pb"><span></span><span class="pill">${p[2]}</span></div><img class="po ${ANIM[po]}" src="${OWL[po]}" alt="${altOf(po)}">`;}
+$('#pctl').innerHTML=`<button data-t="0" class="on">${D.pctl[0]}</button><button data-t="1">${D.pctl[1]}</button><button data-t="2">${D.pctl[2]}</button><button data-l="ar" lang="ar" ${pl==='ar'?'class="on"':''}>عربي</button><button data-l="fr" lang="fr" ${pl==='fr'?'class="on"':''}>Français</button><button data-o="1">${D.pctl[3]}</button>`;
 $('#pctl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.t){pt=+b.dataset.t;$$('#pctl [data-t]').forEach(x=>x.classList.toggle('on',x===b))}
  if(b.dataset.l){pl=b.dataset.l;$$('#pctl [data-l]').forEach(x=>x.classList.toggle('on',x===b))}
  if(b.dataset.o){const ks=['happy','excited','explain','wink'];po=ks[(ks.indexOf(po)+1)%ks.length]}
  drawPost()});
 drawPost();
-$('#pbd').innerHTML=[['Présences','الحضور','En un clic'],['Notes et résultats','النقاط','En temps réel pour les parents'],['Frais de scolarité','الأقساط','Suivi financier clair'],['Emplois du temps','الجداول','Pour enseignants et étudiants']].map(x=>`<div><b>${x[0]}</b><span lang="ar" style="font-size:14px;color:var(--warm)">${x[1]}</span><br><span style="font-size:15px">${x[2]}</span></div>`).join('');
+$('#pbd').innerHTML=D.pbd.map(x=>`<div><b>${x[0]}</b>${x[1].replace('<span ','<span style="font-size:13px;color:var(--warm)" ')}<br><span style="font-size:15px">${x[2]}</span></div>`).join('');
 
+/* motion */
 $('#papers').innerHTML=[...Array(7)].map((_,i)=>`<div class="paper" style="left:${8+i*13}%;animation-delay:${i*.45}s !important"></div>`).join('');
-$('#orb').innerHTML=['Administration','Enseignants','Parents','Étudiants'].map((t,i)=>`<span style="animation-delay:-${i*3}s !important">${t}</span>`).join('');
-const sc=[['L’ère du papier','الأسلوب الورقي · hibou triste'],['La transition','التحول الرقمي · hibou qui explique'],['Quatre utilisateurs','أربع فئات · hibou enthousiaste'],['Une seule plateforme','منصة واحدة · hibou content']];
-$('#steps').innerHTML=sc.map((s,i)=>`<button class="stp ${i?'':'on'}" data-i="${i}"><span class="n">0${i+1}</span><span><b>${s[0]}</b><small>${s[1]}</small></span><span class="bar"></span></button>`).join('');
+$('#orb').innerHTML=D.orb.map((t,i)=>`<span style="animation-delay:-${i*3}s !important">${t}</span>`).join('');
+$('#steps').innerHTML=D.steps.map((s,i)=>`<button class="stp ${i?'':'on'}" data-i="${i}"><span class="n mono">0${i+1}</span><span><b>${s[0]}</b>${s[1].replace('<span ','<small ').replace('</span>','</small>')}</span><span class="bar"></span></button>`).join('');
 let si=0,playing=true,stT;
 function go(i){si=i;$$('.scene').forEach((s,j)=>s.classList.toggle('on',j===i));$$('.stp').forEach((s,j)=>{s.classList.remove('on');if(j===i){void s.offsetWidth;s.classList.add('on')}});clearTimeout(stT);if(playing)stT=setTimeout(()=>go((si+1)%4),4500)}
 $('#steps').addEventListener('click',e=>{const b=e.target.closest('.stp');if(b)go(+b.dataset.i)});
-$('#play').addEventListener('click',()=>{playing=!playing;$('#story').classList.toggle('paused',!playing);$('#play').textContent=playing?'Pause':'Lecture';if(playing)go(si);else clearTimeout(stT)});
+$('#play').addEventListener('click',()=>{playing=!playing;$('#story').classList.toggle('paused',!playing);$('#play').textContent=D.play[playing?0:1];if(playing)go(si);else clearTimeout(stT)});
 go(0);
 
-const tick=(c,k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
-$('#dos').innerHTML=['Utiliser les fichiers de logo validés, un contraste fort et des espacements constants.','Garder le hibou reconnaissable et donner à chaque statut d’interface un libellé ou une icône.','Écrire des textes bilingues lisibles : l’arabe à droite, le français à gauche.'].map(t=>`<li>${tick('var(--ok)','check')}${t}</li>`).join('');
-$('#donts').innerHTML=['Ne pas déformer le logo ni ajouter de couleurs non validées.','Ne pas utiliser de poses décoratives du hibou qui nuisent à la clarté.','Ne pas laisser entendre que les élèves des écoles ont un compte : le suivi passe par le parent.'].map(t=>`<li>${tick('var(--bad)','x')}${t}</li>`).join('');
-$('#deliv').innerHTML=[['Logo principal + logotype bilingue','#logo'],['Icône d’application','#icon'],['Charte graphique','#colors'],['Modèle de publication sociale','#marketing'],['Fiche de présentation établissement','#marketing'],['Tokens couleurs et typographie','#type']].map(d=>`<li>${tick('var(--ok)','check')}<a href="${d[1]}">${d[0]}</a></li>`).join('');
-
-const hb=['Bienvenue !|fr','مرحباً بكم!|ar','Du papier à l’écran|fr','Simple. Rapide. Bilingue.|fr','مدرسة أذكى كل يوم|ar'];let hi=0;
-function heroSay(){const [t,l]=hb[hi].split('|');const b=$('#heroBubble');b.style.opacity=0;setTimeout(()=>{b.textContent=t;l==='ar'?b.setAttribute('lang','ar'):b.removeAttribute('lang');b.style.opacity=1},300);hi=(hi+1)%hb.length}
+/* hero bubble */
+let hi=0;
+function heroSay(){const [t,l]=D.hb[hi];const b=$('#heroBubble');b.style.opacity=0;setTimeout(()=>{b.textContent=t;b.lang=l;b.dir=l==='ar'?'rtl':'ltr';b.style.fontFamily=`var(--${l})`;b.style.opacity=1},300);hi=(hi+1)%D.hb.length}
 heroSay();setInterval(heroSay,3000);
 $('#heroOwl').addEventListener('click',()=>{const o=$('#heroOwl');o.src=OWL.excited;o.className='owl a-excited';setTimeout(()=>{o.src=OWL.wink;o.className='owl a-wave'},2200)});
 
-const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.12});
+/* reveal */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.08});
 $$('.rv').forEach(el=>ro.observe(el));
 
+/* guide owl */
 let gT,curSec='';
-function guideSay(k,tip){const g=$('#gimg');g.src=OWL[k];g.className=ANIM[k];const [fr,ar]=tip.split('|');const gb=$('#gb');gb.innerHTML=`${fr}${ar?`<span lang="ar" style="display:block;font-size:13px">${ar}</span>`:''}`;gb.classList.add('show');clearTimeout(gT);gT=setTimeout(()=>gb.classList.remove('show'),4200)}
+function guideSay(k,tip){const g=$('#gimg');g.src=OWL[k];g.alt=altOf(k);g.className=ANIM[k];const [a,b]=tip.split('|');const gb=$('#gb');gb.innerHTML=`${a}${b?`<span class="o" lang="${D.lang==='ar'?'fr':'ar'}" dir="${D.lang==='ar'?'ltr':'rtl'}" style="display:block;font-size:13px">${b}</span>`:''}`;gb.classList.add('show');clearTimeout(gT);gT=setTimeout(()=>gb.classList.remove('show'),4200)}
 const secs=$$('[data-owl]');
 const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.target.id!==curSec){curSec=e.target.id||'f';guideSay(e.target.dataset.owl,e.target.dataset.tip);
  $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -45% 0px'});
 secs.forEach(s=>so.observe(s));
 $('#gimg').addEventListener('click',()=>{const s=secs.find(x=>(x.id||'f')===curSec)||secs[0];guideSay(s.dataset.owl,s.dataset.tip)});
+
+/* language switch keeps section */
+const l=$('#lang');l.addEventListener('click',()=>{l.href=l.getAttribute('href').split('#')[0]+location.hash});
 }
 </script>
-<script>{const l=document.getElementById("lang");l.addEventListener("click",()=>{l.href=l.getAttribute("href").split("#")[0]+location.hash})}</script>
 </body>
 </html>
